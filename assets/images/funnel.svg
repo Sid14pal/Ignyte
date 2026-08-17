@@ -1,5 +1,1 @@
-<svg width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M17.1874 4.6875H32.8124" stroke="#CC9E36" stroke-width="3" stroke-miterlimit="10" stroke-linecap="round"/>
-<path d="M11.5231 29.6875H38.4762" stroke="#CC9E36" stroke-width="3" stroke-miterlimit="10" stroke-linecap="round"/>
-<path d="M20.3123 4.6875V13.8164C20.3121 14.9978 19.9776 16.155 19.3474 17.1543L7.14919 36.4736C4.72634 40.3105 7.48318 45.3125 12.0193 45.3125H37.9802C42.5164 45.3125 45.2732 40.3105 42.8504 36.4736L30.6511 17.1543C30.0213 16.1549 29.6871 14.9977 29.6873 13.8164V4.6875" stroke="#CC9E36" stroke-width="3" stroke-miterlimit="10" stroke-linecap="round"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" fill="none"><path stroke="#CC9E36" stroke-linecap="round" stroke-miterlimit="10" stroke-width="3" d="M17.187 4.688h15.625M11.523 29.688h26.953M20.312 4.688v9.128a6.26 6.26 0 0 1-.965 3.338L7.15 36.474c-2.423 3.837.334 8.839 4.87 8.839H37.98c4.536 0 7.293-5.003 4.87-8.84L30.651 17.155c-.63-1-.964-2.156-.964-3.338V4.688"/></svg>

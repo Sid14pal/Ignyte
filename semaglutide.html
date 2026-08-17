@@ -49,50 +49,14 @@
                                 </a>
                                 <!-- Dropdown Menu Box -->
                                 <div class="ignyte-dropdown-panel" role="menu">
-                                    <div class="ignyte-dropdown-header">Medical Weight Loss</div>
+                                    <div class="ignyte-dropdown-header">INJECTABLE</div>
 
                                     <a href="semaglutide.html" class="ignyte-dropdown-item">
-                                        <div class="ignyte-dropdown-icon">
-                                            <i class="bi bi-capsule"></i>
-                                        </div>
-                                        <div>
-                                            <div class="ignyte-dropdown-title">Semaglutide Program</div>
-                                            <div class="ignyte-dropdown-desc">GLP-1 therapy for effective appetite
-                                                suppression</div>
-                                        </div>
+                                        <div class="ignyte-dropdown-title">SEMAGLUTIDE</div>
                                     </a>
 
                                     <a href="index.html#tirzepatide" class="ignyte-dropdown-item">
-                                        <div class="ignyte-dropdown-icon">
-                                            <i class="bi bi-droplet-half"></i>
-                                        </div>
-                                        <div>
-                                            <div class="ignyte-dropdown-title">Tirzepatide Program</div>
-                                            <div class="ignyte-dropdown-desc">Dual GIP/GLP-1 receptor agonist treatment
-                                            </div>
-                                        </div>
-                                    </a>
-
-                                    <a href="index.html#metabolic" class="ignyte-dropdown-item">
-                                        <div class="ignyte-dropdown-icon">
-                                            <i class="bi bi-heart-pulse"></i>
-                                        </div>
-                                        <div>
-                                            <div class="ignyte-dropdown-title">Metabolic Health</div>
-                                            <div class="ignyte-dropdown-desc">Comprehensive physician lab review &
-                                                tracking</div>
-                                        </div>
-                                    </a>
-
-                                    <a href="index.html#consultation" class="ignyte-dropdown-item">
-                                        <div class="ignyte-dropdown-icon">
-                                            <i class="bi bi-person-bounding-box"></i>
-                                        </div>
-                                        <div>
-                                            <div class="ignyte-dropdown-title">1-on-1 Consultation</div>
-                                            <div class="ignyte-dropdown-desc">Personalized care plan with
-                                                board-certified doctor</div>
-                                        </div>
+                                        <div class="ignyte-dropdown-title">TIRZEPATIDE</div>
                                     </a>
                                 </div>
                             </li>
@@ -201,6 +165,13 @@
                                                 srcset="assets/images/semaglutide-thumb-4.png 1x, assets/images/semaglutide-thumb-4@2x.png 2x"
                                                 alt="Real patient before and after results">
                                         </button>
+                                        <!-- Thumbnail 5 -->
+                                        <button type="button" data-bs-target="#ignyteProdCarousel" data-bs-slide-to="4"
+                                            class="ignyte-prod-thumb-item" aria-label="Slide 5 - Product vial display">
+                                            <img src="assets/images/product-shot-1.png"
+                                                srcset="assets/images/product-shot-1.png 1x, assets/images/product-shot-1@2x.png 2x"
+                                                alt="Semaglutide product vial">
+                                        </button>
                                     </div>
 
                                     <!-- Main Featured Image Display Card (Carousel Inner) -->
@@ -229,7 +200,25 @@
                                                 alt="Real Clinical Transformation Results"
                                                 class="d-block w-100 ignyte-prod-main-img">
                                         </div>
+                                        <div class="carousel-item" data-bs-interval="3000">
+                                            <img src="assets/images/product-shot-1.png"
+                                                srcset="assets/images/product-shot-1.png 1x, assets/images/product-shot-1@2x.png 2x, assets/images/product-shot-1@4x.png 4x"
+                                                alt="Semaglutide Product Vial Display"
+                                                class="d-block w-100 ignyte-prod-main-img">
+                                        </div>
                                     </div>
+
+                                    <!-- Carousel Controls (Mobile Only) -->
+                                    <button class="carousel-control-prev ignyte-prod-carousel-btn ignyte-prod-prev"
+                                        type="button" data-bs-target="#ignyteProdCarousel" data-bs-slide="prev"
+                                        aria-label="Previous">
+                                        <i class="bi bi-chevron-left"></i>
+                                    </button>
+                                    <button class="carousel-control-next ignyte-prod-carousel-btn ignyte-prod-next"
+                                        type="button" data-bs-target="#ignyteProdCarousel" data-bs-slide="next"
+                                        aria-label="Next">
+                                        <i class="bi bi-chevron-right"></i>
+                                    </button>
 
                                 </div>
                             </div>
@@ -275,7 +264,7 @@
                             </p>
 
                             <!-- Pricing & Features Card -->
-                            <div class="ignyte-prod-pricing-card">
+                            <div class="ignyte-prod-pricing-card" id="pricing">
                                 <div class="ignyte-prod-card-top">
                                     <!-- Price Info -->
                                     <div class="ignyte-prod-price-col">
@@ -394,7 +383,8 @@
     <!-- ==========================================================================
                SEMAGLUTIDE BENEFITS SECTION
                ========================================================================== -->
-    <section class="ignyte-semaglutide-benefits box-grid" id="semaglutideBenefits">
+    <section class="ignyte-semaglutide-benefits box-grid" id="benefits">
+        <span id="semaglutideBenefits"></span>
 
         <div class="container position-relative z-2">
             <!-- Section Header -->
@@ -412,7 +402,7 @@
             <!-- 3-Column Features & Visual Showcase -->
             <div class="row align-items-center justify-content-between">
                 <!-- Left Column (3 Features) -->
-                <div class="col-lg-4 col-md-12">
+                <div class="col-lg-4 col-md-12 ignyte-benefits-col-left">
                     <div class="ignyte-benefits-col">
                         <!-- Feature 1: Effective Weight Management -->
                         <div class="ignyte-benefit-item">
@@ -454,7 +444,7 @@
                 </div>
 
                 <!-- Center Column (Two Separate Vials with Golden Glow) -->
-                <div class="col-lg-4 col-md-12">
+                <div class="col-lg-4 col-md-12 ignyte-benefits-col-center">
                     <div class="ignyte-benefits-center-visual">
                         <!-- Central ambient golden glow -->
                         <div class="ignyte-benefits-vials-glow"></div>
@@ -480,7 +470,7 @@
                 </div>
 
                 <!-- Right Column (3 Features) -->
-                <div class="col-lg-4 col-md-12">
+                <div class="col-lg-4 col-md-12 ignyte-benefits-col-right">
                     <div class="ignyte-benefits-col">
                         <!-- Feature 4: Premium Quality Formula -->
                         <div class="ignyte-benefit-item">
@@ -535,7 +525,7 @@
         </div>
     </section>
 
-    <div class="ignyte-section-separator">
+    <div class="ignyte-section-separator ignyte-benefits-why-separator">
         <div class="container">
             <div class="ignyte-section-divider-line"></div>
         </div>
@@ -816,7 +806,7 @@
 
         </div>
     </section>
-    <div class="ignyte-section-separator">
+    <div class="ignyte-section-separator pb-0">
         <div class="container">
             <div class="ignyte-section-divider-line"></div>
         </div>
@@ -825,7 +815,8 @@
     <!-- ==========================================================================
        HEAR FROM OUR HAPPY CLIENTS (TESTIMONIALS) SECTION
        ========================================================================== -->
-    <section class="ignyte-testimonials-section pt-0" id="testimonials">
+    <section class="ignyte-testimonials-section" id="review">
+        <span id="testimonials"></span>
         <div class="container position-relative z-2">
 
             <!-- Top Pill Badge -->
@@ -923,49 +914,8 @@
                         <div class="ignyte-testi-video-wrapper">
                             <video class="ignyte-testi-video" poster="assets/images/testimonial-video-progress.png"
                                 playsinline loop muted autoplay>
-                                <source
-                                    src="https://assets.mixkit.co/videos/preview/mixkit-woman-doing-workout-with-gym-ropes-40960-large.mp4"
-                                    type="video/mp4">
+                                <source src="assets/videos/review.mp4" type="video/mp4">
                             </video>
-                            <div class="ignyte-video-overlay-top">
-                                <div class="ignyte-video-gift-badge">
-                                    <span>FREE GIFT</span>
-                                </div>
-                            </div>
-                            <div class="ignyte-video-header-info">
-                                <div class="ignyte-video-bio-title">BIO AGE PROGRESS</div>
-                                <div class="ignyte-video-sub-link">What is this? &rsaquo;</div>
-                                <div class="ignyte-video-caption-headline">Weighed in at 236 this morning</div>
-                            </div>
-                            <div class="ignyte-video-actions-sidebar">
-                                <div class="ignyte-video-action-btn" title="Message">
-                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF"
-                                        stroke-width="2">
-                                        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
-                                    </svg>
-                                </div>
-                                <div class="ignyte-video-action-btn" title="Like">
-                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="#E54D42">
-                                        <path
-                                            d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z">
-                                        </path>
-                                    </svg>
-                                    <span class="ignyte-video-action-count">30</span>
-                                </div>
-                                <div class="ignyte-video-action-btn" title="More">
-                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF"
-                                        stroke-width="2">
-                                        <circle cx="12" cy="12" r="1"></circle>
-                                        <circle cx="19" cy="12" r="1"></circle>
-                                        <circle cx="5" cy="12" r="1"></circle>
-                                    </svg>
-                                </div>
-                            </div>
-                            <button class="ignyte-video-play-btn" aria-label="Play or Pause Video">
-                                <svg width="26" height="26" viewBox="0 0 24 24" fill="#FFFFFF">
-                                    <polygon points="5 3 19 12 5 21 5 3"></polygon>
-                                </svg>
-                            </button>
                         </div>
                     </div>
 
@@ -1466,15 +1416,20 @@
                                 <strong class="ignyte-gold-disclaimer">Disclaimer:</strong> Results vary based on
                                 individual health,
                                 starting weight, and program adherence. Weight and inch loss are not guaranteed and
-                                require following clinician
+                                require following
+                                clinician
                                 guidance, a reduced-calorie diet, and regular physical activity. Medications are
-                                prescribed at the discretion of
+                                prescribed at the
+                                discretion of
                                 licensed providers and may not be suitable for everyone. Always consult a healthcare
-                                professional before starting
+                                professional before
+                                starting
                                 any weight-loss or longevity program. Clinical references are based on published studies
-                                of GLP-1 therapies
+                                of GLP-1
+                                therapies
                                 combined with lifestyle changes. Pure One MD is not affiliated with, nor does it claim
-                                equivalence to, any
+                                equivalence to,
+                                any
                                 FDA-approved branded medications. All trademarks belong to their respective owners.
                             </p>
                         </div>
@@ -1589,11 +1544,14 @@
                         <strong class="ignyte-gold-disclaimer">Disclaimer:</strong> Results vary based on individual
                         health,
                         starting weight, and program adherence. Weight and inch loss are not guaranteed and require
-                        following clinician
+                        following
+                        clinician
                         guidance, a reduced-calorie diet, and regular physical activity. Medications are prescribed at
-                        the discretion of
+                        the
+                        discretion of
                         licensed providers and may not be suitable for everyone. Always consult a healthcare
-                        professional before starting
+                        professional before
+                        starting
                         any weight-loss or longevity program. Clinical references are based on published studies of
                         GLP-1 therapies
                         combined with lifestyle changes. Pure One MD is not affiliated with, nor does it claim

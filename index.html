@@ -54,17 +54,14 @@
                 </a>
                 <!-- Dropdown Menu Box -->
                 <div class="ignyte-dropdown-panel" role="menu">
+                  <div class="ignyte-dropdown-header">INJECTABLE</div>
 
-                  <a href="#semaglutide" class="ignyte-dropdown-item">
-                    <div>
-                      <div class="ignyte-dropdown-title">Semaglutide</div>
-                    </div>
+                  <a href="semaglutide.html" class="ignyte-dropdown-item">
+                    <div class="ignyte-dropdown-title">SEMAGLUTIDE</div>
                   </a>
 
                   <a href="#tirzepatide" class="ignyte-dropdown-item">
-                    <div>
-                      <div class="ignyte-dropdown-title">Tirzepatide</div>
-                    </div>
+                    <div class="ignyte-dropdown-title">TIRZEPATIDE</div>
                   </a>
                 </div>
               </li>
@@ -181,7 +178,7 @@
                   <i class="bi bi-star-fill"></i>
                   <i class="bi bi-star-fill"></i>
                   <i class="bi bi-star-fill"></i>
-                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill ignyte-star-split"></i>
                 </div>
                 <span class="ignyte-rating-score">4.9/5 Rating</span>
               </div>
@@ -444,7 +441,8 @@
   <!-- ==========================================================================
        SELECT YOUR TREATMENT & MEDICATIONS SECTION
        ========================================================================== -->
-  <section class="ignyte-medications-section" id="medications">
+  <section class="ignyte-medications-section" id="pricing">
+    <span id="medications"></span>
 
     <div class="container position-relative z-2">
 
@@ -465,7 +463,7 @@
 
         <!-- Card 1: Tirzepatide -->
         <div class="col-lg-6">
-          <div class="ignyte-treatment-card">
+          <div class="ignyte-treatment-card" id="tirzepatide">
             <div class="ignyte-card-inner">
               <div class="ignyte-card-img-col">
                 <img src="assets/images/tirzepatide-vial.jpg" srcset="
@@ -499,7 +497,7 @@
 
         <!-- Card 2: Semaglutide -->
         <div class="col-lg-6">
-          <div class="ignyte-treatment-card">
+          <div class="ignyte-treatment-card" id="semaglutide">
             <div class="ignyte-card-inner">
               <div class="ignyte-card-img-col">
                 <img src="assets/images/semaglutide-vial.jpg" srcset="
@@ -657,9 +655,9 @@
   </section>
 
   <!-- ==========================================================================
-       SECTION SEPARATOR
+       SECTION SEPARATOR (MOBILE ONLY)
        ========================================================================== -->
-  <div class="ignyte-section-separator">
+  <div class="ignyte-section-separator ignyte-steps-results-separator">
     <div class="container">
       <div class="ignyte-section-divider-line"></div>
     </div>
@@ -1005,7 +1003,8 @@
   <!-- ==========================================================================
        A SMARTER APPROACH TO WEIGHT MANAGEMENT SECTION
        ========================================================================== -->
-  <section class="ignyte-smarter-section" id="smarter-approach">
+  <section class="ignyte-smarter-section" id="benefits">
+    <span id="smarter-approach"></span>
     <div class="container position-relative z-2">
       <div class="row g-5 align-items-center">
 
@@ -1075,7 +1074,8 @@
         <!-- Mobile Bottom Showcase Image -->
         <div class="col-12 ignyte-smarter-visual-col d-block d-lg-none">
           <div class="ignyte-smarter-mobile-img-wrap">
-            <img src="assets/images/approach_bg.png" alt="Tirzepatide and Semaglutide Injection Vials on Wooden Table" class="ignyte-smarter-mobile-img">
+            <img src="assets/images/approach_bg.png" alt="Tirzepatide and Semaglutide Injection Vials on Wooden Table"
+              class="ignyte-smarter-mobile-img">
           </div>
         </div>
 
@@ -1086,7 +1086,8 @@
   <!-- ==========================================================================
        HEAR FROM OUR HAPPY CLIENTS (TESTIMONIALS) SECTION
        ========================================================================== -->
-  <section class="ignyte-testimonials-section" id="testimonials">
+  <section class="ignyte-testimonials-section" id="review">
+    <span id="testimonials"></span>
     <div class="container position-relative z-2">
 
       <!-- Top Pill Badge -->
@@ -1181,47 +1182,8 @@
             <div class="ignyte-testi-video-wrapper">
               <video class="ignyte-testi-video" poster="assets/images/testimonial-video-progress.png" playsinline loop
                 muted autoplay>
-                <source
-                  src="https://assets.mixkit.co/videos/preview/mixkit-woman-doing-workout-with-gym-ropes-40960-large.mp4"
-                  type="video/mp4">
+                <source src="assets/videos/review.mp4" type="video/mp4">
               </video>
-              <div class="ignyte-video-overlay-top">
-                <div class="ignyte-video-gift-badge">
-                  <span>FREE GIFT</span>
-                </div>
-              </div>
-              <div class="ignyte-video-header-info">
-                <div class="ignyte-video-bio-title">BIO AGE PROGRESS</div>
-                <div class="ignyte-video-sub-link">What is this? &rsaquo;</div>
-                <div class="ignyte-video-caption-headline">Weighed in at 236 this morning</div>
-              </div>
-              <div class="ignyte-video-actions-sidebar">
-                <div class="ignyte-video-action-btn" title="Message">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2">
-                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
-                  </svg>
-                </div>
-                <div class="ignyte-video-action-btn" title="Like">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="#E54D42">
-                    <path
-                      d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z">
-                    </path>
-                  </svg>
-                  <span class="ignyte-video-action-count">30</span>
-                </div>
-                <div class="ignyte-video-action-btn" title="More">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2">
-                    <circle cx="12" cy="12" r="1"></circle>
-                    <circle cx="19" cy="12" r="1"></circle>
-                    <circle cx="5" cy="12" r="1"></circle>
-                  </svg>
-                </div>
-              </div>
-              <button class="ignyte-video-play-btn" aria-label="Play or Pause Video">
-                <svg width="26" height="26" viewBox="0 0 24 24" fill="#FFFFFF">
-                  <polygon points="5 3 19 12 5 21 5 3"></polygon>
-                </svg>
-              </button>
             </div>
           </div>
 
@@ -1414,9 +1376,9 @@
 
   </section>
   <!-- ==========================================================================
-       SECTION SEPARATOR
+       SECTION SEPARATOR (MOBILE ONLY BETWEEN TESTIMONIALS & FAQ)
        ========================================================================== -->
-  <div class="ignyte-section-separator">
+  <div class="ignyte-section-separator ignyte-testi-faq-separator">
     <div class="container">
       <div class="ignyte-section-divider-line"></div>
     </div>
@@ -1644,11 +1606,16 @@
             <div class="ignyte-footer-disclaimer-wrapper mt-4 pt-2">
               <p class="ignyte-footer-disclaimer">
                 <strong class="ignyte-gold-disclaimer">Disclaimer:</strong> Results vary based on individual health,
-                starting weight, and program adherence. Weight and inch loss are not guaranteed and require following clinician
-                guidance, a reduced-calorie diet, and regular physical activity. Medications are prescribed at the discretion of
-                licensed providers and may not be suitable for everyone. Always consult a healthcare professional before starting
-                any weight-loss or longevity program. Clinical references are based on published studies of GLP-1 therapies
-                combined with lifestyle changes. Pure One MD is not affiliated with, nor does it claim equivalence to, any
+                starting weight, and program adherence. Weight and inch loss are not guaranteed and require following
+                clinician
+                guidance, a reduced-calorie diet, and regular physical activity. Medications are prescribed at the
+                discretion of
+                licensed providers and may not be suitable for everyone. Always consult a healthcare professional before
+                starting
+                any weight-loss or longevity program. Clinical references are based on published studies of GLP-1
+                therapies
+                combined with lifestyle changes. Pure One MD is not affiliated with, nor does it claim equivalence to,
+                any
                 FDA-approved branded medications. All trademarks belong to their respective owners.
               </p>
             </div>
@@ -1761,9 +1728,12 @@
         <div class="ignyte-footer-disclaimer-wrapper mt-4 pt-3">
           <p class="ignyte-footer-disclaimer">
             <strong class="ignyte-gold-disclaimer">Disclaimer:</strong> Results vary based on individual health,
-            starting weight, and program adherence. Weight and inch loss are not guaranteed and require following clinician
-            guidance, a reduced-calorie diet, and regular physical activity. Medications are prescribed at the discretion of
-            licensed providers and may not be suitable for everyone. Always consult a healthcare professional before starting
+            starting weight, and program adherence. Weight and inch loss are not guaranteed and require following
+            clinician
+            guidance, a reduced-calorie diet, and regular physical activity. Medications are prescribed at the
+            discretion of
+            licensed providers and may not be suitable for everyone. Always consult a healthcare professional before
+            starting
             any weight-loss or longevity program. Clinical references are based on published studies of GLP-1 therapies
             combined with lifestyle changes. Pure One MD is not affiliated with, nor does it claim equivalence to, any
             FDA-approved branded medications. All trademarks belong to their respective owners.

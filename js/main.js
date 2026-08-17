@@ -128,7 +128,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Close when clicking outside anywhere on document
     document.addEventListener('click', (e) => {
-      if (window.innerWidth <= 768 && navMenuWrapper.classList.contains('is-open')) {
+      if (window.innerWidth <= 991 && navMenuWrapper.classList.contains('is-open')) {
         if (!navMenuWrapper.contains(e.target) && !mobileToggleBtn.contains(e.target)) {
           closeMobileNav();
         }
@@ -146,7 +146,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const navLinks = navMenuWrapper.querySelectorAll('.ignyte-nav-link:not([aria-expanded]), .ignyte-dropdown-item');
     navLinks.forEach((link) => {
       link.addEventListener('click', () => {
-        if (window.innerWidth <= 768) {
+        if (window.innerWidth <= 991) {
           closeMobileNav();
         }
       });
@@ -158,7 +158,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const dropdownLink = dropdownNavItem.querySelector('.ignyte-nav-link');
     if (dropdownLink) {
       dropdownLink.addEventListener('click', (e) => {
-        if (window.innerWidth <= 768) {
+        if (window.innerWidth <= 991) {
           e.preventDefault();
           e.stopPropagation();
           dropdownNavItem.classList.toggle('active-mobile');
