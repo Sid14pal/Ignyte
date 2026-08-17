@@ -1,0 +1,6156 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+html {
+  font-size: 62.5%;
+  /* Because 16px default -> 1rem = 10px */
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+}
+
+img {
+  max-width: 100%;
+}
+
+ul,
+ol,
+li {
+  margin: 0;
+  list-style: none;
+  padding: 0;
+}
+
+a {
+  text-decoration: none;
+  color: #000;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --theme-regular-font: "DM Sans", sans-serif;
+  --theme-header-font-bold: "DM Sans", sans-serif;
+
+  /* Custom IGNYTE Theme Color Scheme */
+  --ignyte-gold-light: #F5E5B8;
+  --ignyte-gold: #CC9E36;
+  --ignyte-dark-bg: #090503;
+  --ignyte-text-muted: #F4F4F4;
+  --ignyte-body-text: #C6C6C6;
+
+  /* Luxury Metallic Gold Border & Background Sheen Gradients */
+  --ignyte-border-gold-gradient: linear-gradient(135deg, #F4F4F4 0%, #CC9E36 22%, #F4F4F4 58%, #CC9E36 100%);
+  --ignyte-btn-inner-bg: linear-gradient(150deg, #0C0C0C 0%, #332A17 100%);
+  --ignyte-btn-gold-bg: linear-gradient(120deg, #CC9E36 0%, #E4D87A 50%, #CC9E36 100%);
+}
+
+body {
+  font-family: var(--theme-regular-font);
+  font-weight: 400;
+  background: var(--ignyte-dark-bg);
+  color: #ffffff;
+  overflow-x: clip;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--theme-header-font-bold);
+}
+
+.mb-50 {
+  margin-bottom: 5rem;
+}
+
+.mt-50 {
+  margin-top: 5rem;
+}
+
+/* 4K & Ultra-Wide Responsive Containers (Provided) */
+
+@media (min-width: 2040px) {
+
+  .container,
+  .container-lg,
+  .container-md,
+  .container-sm,
+  .container-xl,
+  .container-xxl {
+    max-width: 178rem;
+  }
+}
+
+@media (min-width: 2240px) {
+
+  .container,
+  .container-lg,
+  .container-md,
+  .container-sm,
+  .container-xl,
+  .container-xxl {
+    max-width: 198rem;
+  }
+}
+
+@media (min-width: 2440px) {
+
+  .container,
+  .container-lg,
+  .container-md,
+  .container-sm,
+  .container-xl,
+  .container-xxl {
+    max-width: 218rem;
+  }
+}
+
+@media (min-width: 2640px) {
+
+  .container,
+  .container-lg,
+  .container-md,
+  .container-sm,
+  .container-xl,
+  .container-xxl {
+    max-width: 238rem;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   IGNYTE HERO SECTION - SPECIFIC CUSTOM CLASSES
+   -------------------------------------------------------------------------- */
+
+/* Main Hero Wrapper & Background Effects */
+.ignyte-hero-wrapper {
+  position: relative;
+  min-height: 100vh;
+  background: url(../assets/images/hero-bg.png);
+  padding-bottom: 6rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-position: center;
+  background-size: cover;
+}
+
+/* Background Luxury Wave Graphic Overlays */
+.ignyte-bg-wave-overlay {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 60%;
+  height: 100%;
+  background-image: radial-gradient(ellipse at 80% 30%, rgba(197, 160, 89, 0.08) 0%, transparent 65%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.ignyte-bg-mesh-svg {
+  position: absolute;
+  top: -5rem;
+  right: -5rem;
+  width: 70rem;
+  height: 70rem;
+  opacity: 0.18;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* --------------------------------------------------------------------------
+   HEADER & NAVBAR STYLING
+   -------------------------------------------------------------------------- */
+.ignyte-header-container {
+  position: relative;
+  z-index: 100;
+  padding-top: 3rem;
+  padding-bottom: 2rem;
+}
+
+.ignyte-navbar-pill {
+  background: #f4f4f414;
+  border-radius: 9rem;
+  backdrop-filter: blur(0.4rem);
+  -webkit-backdrop-filter: blur(0.4rem);
+  padding: 1.2rem 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 10.5rem;
+}
+
+/* Brand Logo */
+.ignyte-brand-logo {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  color: #ffffff;
+  transition: opacity 0.3s ease;
+  max-width: 11rem;
+}
+
+.ignyte-brand-logo:hover {
+  opacity: 0.9;
+  color: #ffffff;
+}
+
+.ignyte-logo-flame-icon {
+  width: 2.8rem;
+  height: 3.6rem;
+  object-fit: contain;
+}
+
+.ignyte-logo-text-wrapper {
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+}
+
+.ignyte-logo-text {
+  font-size: 2.2rem;
+  font-weight: 700;
+  letter-spacing: 0.28rem;
+  color: #f7f1e5;
+  text-transform: uppercase;
+}
+
+.ignyte-logo-tm {
+  font-size: 0.9rem;
+  vertical-align: super;
+  color: var(--ignyte-gold);
+  margin-left: 0.2rem;
+}
+
+/* Navigation Links */
+.ignyte-nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin: 0;
+}
+
+.ignyte-nav-item {
+  position: relative;
+}
+
+.ignyte-nav-link {
+  font-size: 1.4rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  color: #F4F4F4;
+  letter-spacing: 0.14rem;
+  padding: 1.2rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  transition: color 0.3s ease;
+}
+
+.ignyte-nav-link:hover,
+.ignyte-nav-item:hover>.ignyte-nav-link {
+  color: var(--ignyte-gold-light);
+}
+
+.ignyte-dropdown-arrow {
+  font-size: 1.4rem;
+  transition: transform 0.3s ease;
+  color: #fff;
+}
+
+.ignyte-nav-item:hover .ignyte-dropdown-arrow {
+  transform: rotate(180deg);
+}
+
+/* Dropdown Menu on Hover */
+.ignyte-dropdown-panel {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%) translateY(1.2rem);
+  width: 32rem;
+  background: rgba(16, 14, 11, 0.96);
+  border: 0.1rem solid rgba(197, 160, 89, 0.35);
+  border-radius: 2rem;
+  padding: 1.5rem;
+  backdrop-filter: blur(2.5rem);
+  -webkit-backdrop-filter: blur(2.5rem);
+  box-shadow: 0 2rem 5rem rgba(0, 0, 0, 0.85);
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  pointer-events: none;
+  z-index: 200;
+}
+
+.ignyte-nav-item:hover .ignyte-dropdown-panel,
+.ignyte-dropdown-panel.is-open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.ignyte-dropdown-header {
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15rem;
+  color: var(--ignyte-gold);
+  font-weight: 700;
+  padding: 0.8rem 1.2rem;
+  margin-bottom: 0.6rem;
+  border-bottom: 0.1rem solid rgba(255, 255, 255, 0.08);
+}
+
+.ignyte-dropdown-item {
+  display: flex;
+  align-items: center;
+  gap: 1.4rem;
+  padding: 1.2rem 1.4rem;
+  border-radius: 1.2rem;
+  transition: all 0.25s ease;
+  color: #ffffff;
+}
+
+.ignyte-dropdown-item:hover {
+  background: rgba(197, 160, 89, 0.15);
+  color: var(--ignyte-gold-light);
+  transform: translateX(0.4rem);
+}
+
+.ignyte-dropdown-icon {
+  width: 3.6rem;
+  height: 3.6rem;
+  border-radius: 1rem;
+  background: rgba(197, 160, 89, 0.12);
+  border: 0.1rem solid rgba(197, 160, 89, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ignyte-gold);
+  font-size: 1.6rem;
+  flex-shrink: 0;
+}
+
+.ignyte-dropdown-title {
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: #f5f0e6;
+  margin-bottom: 0.2rem;
+}
+
+.ignyte-dropdown-desc {
+  font-size: 1.1rem;
+  color: #a8a298;
+}
+
+/* Header Actions */
+.ignyte-nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 1.6rem;
+}
+
+/* Circular Search Icon Trigger Button */
+.ignyte-search-trigger {
+  width: 5rem;
+  height: 5rem;
+  border-radius: 50%;
+  position: relative;
+  background: var(--ignyte-btn-inner-bg) padding-box,
+    var(--ignyte-border-gold-gradient) border-box;
+  border: 0.14rem solid transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 1.8rem;
+  cursor: pointer;
+  transition: all 0.35s ease;
+  outline: none;
+}
+
+/* Sign In Button */
+.ignyte-btn-signin {
+  padding: 1.2rem 6.6rem;
+  border-radius: 5rem;
+  position: relative;
+  background: var(--ignyte-btn-inner-bg) padding-box,
+    var(--ignyte-border-gold-gradient) border-box;
+  border: 0.14rem solid transparent;
+  color: #ffffff;
+  font-size: 1.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.35s ease;
+  letter-spacing: 0.03rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Mobile Toggle Hamburger Button */
+.ignyte-mobile-toggle {
+  display: none;
+  background: transparent;
+  border: none;
+  color: #ffffff;
+  font-size: 2.4rem;
+  cursor: pointer;
+  padding: 0.5rem;
+}
+
+/* --------------------------------------------------------------------------
+   HERO CONTENT AREA (LEFT COLUMN)
+   -------------------------------------------------------------------------- */
+.ignyte-hero-content-col {
+  position: relative;
+  z-index: 10;
+  padding-top: 4rem;
+}
+
+/* Physician Led Badge Pill */
+.ignyte-badge-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.8rem 2.2rem;
+  border-radius: 4rem;
+  border: 0.1rem solid rgb(255 255 255);
+  background: rgba(255, 255, 255, 0.03);
+  font-size: 1.2rem;
+  font-weight: 300;
+  letter-spacing: 0.22rem;
+  text-transform: uppercase;
+  color: #fff;
+  margin-bottom: 2.8rem;
+  backdrop-filter: blur(1rem);
+}
+
+.ignyte-badge-dot {
+  width: 0.7rem;
+  height: 0.7rem;
+  background-color: #ffffff;
+  border-radius: 50%;
+  display: inline-block;
+  box-shadow: 0 0 0.8rem #ffffff;
+}
+
+/* Hero H1 Main Heading */
+.ignyte-hero-h1 {
+  font-size: 7rem;
+  font-weight: 500;
+  line-height: 1;
+  color: #fff;
+  margin-bottom: 2.4rem;
+}
+
+.ignyte-text-gradient {
+  font-weight: 500;
+  color: var(--ignyte-gold);
+}
+
+/* Paragraph Description */
+.ignyte-hero-desc {
+  font-size: 1.8rem;
+  color: #fff;
+  max-width: 60rem;
+  margin-bottom: 3.8rem;
+  font-weight: 300;
+}
+
+/* Primary Action CTA Button */
+.ignyte-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.4rem 13.9rem;
+  border-radius: 5rem;
+  background: var(--ignyte-btn-gold-bg);
+  color: #090807;
+  font-size: 1.8rem;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: all 0.35s ease;
+  box-shadow: 0 1rem 3rem rgba(204, 158, 54, 0.4);
+  letter-spacing: -2%;
+}
+
+.ignyte-btn-primary:hover {
+  transform: translateY(-0.3rem);
+  box-shadow: 0 1.4rem 4rem rgba(228, 216, 122, 0.55);
+  color: #000000;
+}
+
+/* Social Proof Customer Ratings */
+.ignyte-social-proof-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-top: 4.2rem;
+}
+
+.ignyte-avatar-stack {
+  display: flex;
+  align-items: center;
+}
+
+.ignyte-avatar-item {
+  width: 5rem;
+  height: 5rem;
+  border-radius: 50%;
+  margin-left: -2.2rem;
+  object-fit: cover;
+  box-shadow: 0 0.4rem 1rem rgba(0, 0, 0, 0.5);
+}
+
+.ignyte-avatar-item:first-child {
+  margin-left: 0;
+}
+
+.ignyte-rating-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.ignyte-rating-headline {
+  font-size: 1.6rem;
+  font-weight: 400;
+  color: #ffffff;
+  margin-bottom: 0.3rem;
+}
+
+.ignyte-rating-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.ignyte-stars-group {
+  color: #cc9e36;
+  font-size: 1.5rem;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.ignyte-rating-score {
+  font-size: 1.4rem;
+  color: #ffffff;
+  font-weight: 400;
+}
+
+/* --------------------------------------------------------------------------
+   HERO VISUAL SHOWCASE (RIGHT COLUMN)
+   -------------------------------------------------------------------------- */
+.ignyte-hero-visual-col {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 2rem;
+}
+
+.ignyte-product-hero-img {
+  position: relative;
+  z-index: 2;
+  width: 145%;
+  max-width: 95rem;
+  height: auto;
+  filter: drop-shadow(0 2.5rem 5rem rgba(0, 0, 0, 0.95));
+  transition: transform 0.5s ease;
+}
+
+/* --------------------------------------------------------------------------
+   PROFESSIONAL SEARCH OVERLAY MODAL
+   -------------------------------------------------------------------------- */
+.ignyte-search-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(8, 7, 6, 0.93);
+  backdrop-filter: blur(2.5rem);
+  -webkit-backdrop-filter: blur(2.5rem);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.4s ease;
+}
+
+.ignyte-search-overlay.is-active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.ignyte-search-card {
+  width: 90%;
+  max-width: 65rem;
+  background: rgba(20, 18, 14, 0.98);
+  border: 0.1rem solid rgba(197, 160, 89, 0.35);
+  border-radius: 2.4rem;
+  padding: 4rem;
+  box-shadow: 0 2.5rem 7rem rgba(0, 0, 0, 0.95);
+  position: relative;
+  transform: translateY(-2rem);
+  transition: transform 0.4s ease;
+}
+
+.ignyte-search-overlay.is-active .ignyte-search-card {
+  transform: translateY(0);
+}
+
+.ignyte-search-close-btn {
+  position: absolute;
+  top: 2rem;
+  right: 2.4rem;
+  background: transparent;
+  border: none;
+  color: #a8a095;
+  font-size: 2.4rem;
+  cursor: pointer;
+  transition: color 0.25s ease;
+  outline: none;
+}
+
+.ignyte-search-close-btn:hover {
+  color: #ffffff;
+}
+
+.ignyte-search-title {
+  font-size: 2.2rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 2.5rem;
+}
+
+.ignyte-search-input-box {
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.05);
+  border: 0.1rem solid rgba(197, 160, 89, 0.4);
+  border-radius: 5rem;
+  padding: 0.6rem 0.8rem 0.6rem 2.2rem;
+  margin-bottom: 2.5rem;
+  transition: border-color 0.3s ease;
+}
+
+.ignyte-search-input-box:focus-within {
+  border-color: var(--ignyte-gold-light);
+  box-shadow: 0 0 1.5rem rgba(197, 160, 89, 0.25);
+}
+
+.ignyte-search-input-field {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #ffffff;
+  font-size: 1.6rem;
+  font-family: inherit;
+}
+
+.ignyte-search-input-field::placeholder {
+  color: #7a746a;
+}
+
+.ignyte-search-submit-btn {
+  padding: 1.2rem 3rem;
+  border-radius: 4rem;
+  background: var(--ignyte-gold);
+  color: #090807;
+  border: none;
+  font-size: 1.4rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.ignyte-search-submit-btn:hover {
+  background: var(--ignyte-gold-light);
+  box-shadow: 0 0.5rem 1.5rem rgba(197, 160, 89, 0.4);
+}
+
+.ignyte-popular-searches {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.ignyte-popular-label {
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12rem;
+  color: #8c8375;
+  font-weight: 600;
+}
+
+.ignyte-tags-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.ignyte-tag-item {
+  padding: 0.7rem 1.6rem;
+  border-radius: 3rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 0.1rem solid rgba(255, 255, 255, 0.12);
+  color: #d1c8bd;
+  font-size: 1.25rem;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.ignyte-tag-item:hover {
+  background: rgba(197, 160, 89, 0.2);
+  color: var(--ignyte-gold-light);
+  border-color: var(--ignyte-gold);
+}
+
+/* --------------------------------------------------------------------------
+   RESPONSIVE MEDIA QUERIES (MOBILE & TABLET ADJUSTMENTS)
+   -------------------------------------------------------------------------- */
+@media (max-width: 1199px) {
+  .ignyte-hero-h1 {
+    font-size: 5.6rem;
+  }
+
+  .ignyte-nav-menu {
+    gap: 2.2rem;
+  }
+}
+
+/* Base Mobile Contact (Hidden on desktop) */
+.ignyte-mobile-nav-contact {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .ignyte-header-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1030;
+    padding-top: 1.2rem;
+    padding-bottom: 1.2rem;
+    pointer-events: none;
+  }
+
+  .ignyte-header-container .container {
+    pointer-events: auto;
+  }
+
+  .ignyte-brand-logo {
+    max-width: 8rem;
+  }
+
+  .ignyte-navbar-pill {
+    padding: 1.2rem 2.8rem;
+    min-height: 7.2rem;
+  }
+
+  .ignyte-hero-wrapper {
+    padding-top: 10.5rem;
+    background-image: url(../assets/images/hero-bg.png);
+    background-position: 78% top;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-color: #090503;
+  }
+
+  .ignyte-search-trigger,
+  .ignyte-btn-signin {
+    display: none !important;
+  }
+
+  .ignyte-mobile-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border: none;
+    color: var(--ignyte-gold);
+    font-size: 3.2rem;
+    cursor: pointer;
+    padding: 0.4rem;
+    line-height: 1;
+  }
+
+  .ignyte-mobile-toggle i {
+    color: var(--ignyte-gold);
+  }
+
+  /* Mobile Nav Backdrop */
+  .ignyte-nav-backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(0.4rem);
+    -webkit-backdrop-filter: blur(0.4rem);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.35s ease, visibility 0.35s ease;
+    z-index: 1040;
+  }
+
+  .ignyte-nav-menu-wrapper {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: auto;
+    width: 32rem;
+    max-width: 86vw;
+    height: 100vh;
+    background: #090503;
+    border-right: 0.1rem solid rgba(204, 158, 54, 0.2);
+    border-left: none;
+    padding: 3.5rem 2.8rem 4rem 2.8rem;
+    backdrop-filter: blur(2.5rem);
+    -webkit-backdrop-filter: blur(2.5rem);
+    transform: translateX(-100%);
+    visibility: hidden;
+    transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.35s ease;
+    z-index: 1050;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+  }
+
+  .ignyte-nav-menu-wrapper.is-open {
+    transform: translateX(0);
+    visibility: visible;
+    box-shadow: 1.5rem 0 4rem rgba(0, 0, 0, 0.95);
+  }
+
+  .ignyte-nav-menu {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  .ignyte-nav-item {
+    width: 100%;
+    border-bottom: 0.1rem solid rgba(255, 255, 255, 0.14);
+    padding: 0;
+  }
+
+  .ignyte-nav-link {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 1.8rem 0;
+    font-size: 1.6rem;
+    font-weight: 500;
+    color: #FFFFFF;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    transition: color 0.2s ease;
+  }
+
+  .ignyte-nav-link:hover {
+    color: var(--ignyte-gold);
+  }
+
+  .ignyte-dropdown-arrow {
+    font-size: 1.4rem;
+    color: #FFFFFF;
+    transition: transform 0.3s ease;
+  }
+
+  .ignyte-nav-item.active-mobile .ignyte-dropdown-arrow {
+    transform: rotate(180deg);
+  }
+
+  .ignyte-dropdown-panel {
+    position: static;
+    transform: none;
+    width: 100%;
+    opacity: 1;
+    visibility: visible;
+    display: none;
+    box-shadow: none;
+    background: transparent;
+    border: none;
+    padding: 0 0 1.6rem 0;
+    margin-top: 0;
+  }
+
+  .ignyte-dropdown-header,
+  .ignyte-dropdown-desc,
+  .ignyte-dropdown-icon {
+    display: none !important;
+  }
+
+  .ignyte-dropdown-title {
+    font-size: 1.45rem;
+    font-weight: 500;
+    color: #EDEDED;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    transition: color 0.2s ease;
+  }
+
+  .ignyte-dropdown-item {
+    padding: 0.8rem 0 0.8rem 1.6rem;
+    display: block;
+    background: transparent;
+  }
+
+  .ignyte-dropdown-item:hover .ignyte-dropdown-title {
+    color: var(--ignyte-gold);
+  }
+
+  .ignyte-nav-item.active-mobile .ignyte-dropdown-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+
+  /* Mobile Contact Box at Bottom of Sidebar */
+  .ignyte-mobile-nav-contact {
+    display: flex;
+    align-items: center;
+    gap: 1.4rem;
+    margin-top: 3.2rem;
+    padding-top: 0.5rem;
+  }
+
+  .ignyte-mobile-contact-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .ignyte-mobile-contact-icon svg {
+    width: 2.6rem;
+    height: 2.6rem;
+    stroke: #FFFFFF;
+  }
+
+  .ignyte-mobile-contact-text {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+
+  .ignyte-mobile-contact-label {
+    font-size: 1.4rem;
+    color: #C6C6C6;
+    font-weight: 400;
+    line-height: 1.2;
+  }
+
+  .ignyte-mobile-contact-phone {
+    font-size: 1.65rem;
+    color: #FFFFFF;
+    font-weight: 500;
+    text-decoration: none;
+    letter-spacing: 0.02em;
+    line-height: 1.2;
+    transition: color 0.2s ease;
+  }
+
+  .ignyte-mobile-contact-phone:hover {
+    color: var(--ignyte-gold);
+  }
+
+  .ignyte-hero-content-col {
+    text-align: left;
+    padding-top: 3.5rem;
+  }
+
+  .ignyte-badge-pill {
+    margin-left: 0;
+    margin-right: auto;
+    margin-bottom: 2rem;
+    display: inline-flex;
+  }
+
+  .ignyte-hero-h1 {
+    font-size: 4rem;
+    line-height: 1.15;
+    text-align: left;
+    margin-bottom: 2rem;
+  }
+
+  .ignyte-hero-desc {
+    text-align: left;
+    margin-left: 0;
+    margin-right: 0;
+    font-size: 1.55rem;
+    line-height: 1.55;
+    margin-bottom: 2.8rem;
+  }
+
+  .ignyte-btn-primary {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 1.6rem 3rem;
+    font-size: 1.8rem;
+    font-weight: 600;
+    border-radius: 5rem;
+    box-shadow: 0 1.2rem 3.5rem rgba(204, 158, 54, 0.4);
+    margin-bottom: 2.8rem;
+  }
+
+  .ignyte-social-proof-wrapper {
+    justify-content: flex-start;
+    text-align: left;
+    gap: 1.4rem;
+  }
+
+  .ignyte-rating-content {
+    text-align: left;
+  }
+
+  .ignyte-rating-meta {
+    justify-content: flex-start;
+  }
+
+  .ignyte-hero-visual-col {
+    margin-top: 0.5rem;
+    text-align: center;
+  }
+
+  .ignyte-product-hero-img {
+    width: 100%;
+    /* margin: 0 auto; */
+    /* display: block; */
+  }
+}
+
+@media (max-width: 575px) {
+  .ignyte-navbar-pill {
+    padding: 1.2rem 2.4rem;
+    min-height: 7.2rem;
+  }
+
+  .ignyte-hero-desc {
+    font-size: 1.45rem;
+  }
+
+  .ignyte-search-card {
+    padding: 2.5rem;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   ABOUT US & KEY BENEFITS SECTION - SPECIFIC STYLES
+   -------------------------------------------------------------------------- */
+.ignyte-about-section {
+  position: relative;
+  padding: 0rem 0 7rem 0;
+  background: var(--ignyte-dark-bg);
+  overflow: hidden;
+}
+
+/* Background Grid Lines Pattern - Strictly Between Top Features Bar & About Us Section */
+.box-grid::before {
+  content: "";
+  position: absolute;
+  top: 9rem;
+  left: 0;
+  width: 100%;
+  height: 21rem;
+  background-image: linear-gradient(to right, rgb(197 160 89 / 10%) 1px, transparent 1px), linear-gradient(to bottom, rgb(197 160 89 / 10%) 1px, transparent 1px);
+  background-size: 10rem 10rem;
+  background-position: center top;
+  pointer-events: none;
+  z-index: 1;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 1) 7%, rgba(0, 0, 0, 1) 230%, transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 1) 7%, rgba(0, 0, 0, 1) 85%, transparent 100%);
+}
+
+/* Top Features Pill Bar */
+.ignyte-features-pill-bar {
+  background: var(--ignyte-btn-inner-bg) padding-box, var(--ignyte-border-gold-gradient) border-box;
+  border-radius: 2.5rem;
+  padding: 3rem 4rem;
+  border: 0.14rem solid transparent;
+  margin-bottom: 9rem;
+  backdrop-filter: blur(1rem);
+  box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.5);
+  position: relative;
+  z-index: 5;
+  min-height: 14rem;
+}
+
+.ignyte-feature-card-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.8rem;
+}
+
+.ignyte-feature-icon-circle {
+  width: 6.5rem;
+  height: 6.5rem;
+  border-radius: 50%;
+  border: 0.16rem solid #696969;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.ignyte-feature-text-block {
+  display: flex;
+  flex-direction: column;
+}
+
+.ignyte-feature-title {
+  font-size: 1.9rem;
+  font-weight: 500;
+  color: var(--ignyte-text-muted);
+  margin-bottom: 0.6rem;
+  line-height: 1.3;
+}
+
+.ignyte-feature-desc {
+  font-size: 1.6rem;
+  color: var(--ignyte-body-text);
+  line-height: 1.45;
+  font-weight: 300;
+}
+
+/* Main About Us Content Layout */
+.ignyte-about-main-wrapper {
+  position: relative;
+  z-index: 5;
+}
+
+.ignyte-about-img-frame {
+  border-radius: 3rem;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 2rem 5rem rgba(0, 0, 0, 0.75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  aspect-ratio: 1.25 / 1;
+  background: #000000;
+}
+
+.ignyte-about-video,
+.ignyte-about-doctors-img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  border-radius: 3rem;
+  transition: transform 0.5s ease;
+}
+
+.ignyte-about-img-frame:hover .ignyte-about-video {
+  transform: scale(1.02);
+}
+
+.ignyte-about-info-col {
+  padding-left: 2rem;
+}
+
+/* About Us Badge Pill */
+.ignyte-about-badge-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.8rem 2.2rem;
+  border-radius: 4rem;
+  border: 0.1rem solid rgb(255 255 255);
+  background: rgba(255, 255, 255, 0.03);
+  font-size: 1.2rem;
+  font-weight: 300;
+  letter-spacing: 0.22rem;
+  text-transform: uppercase;
+  color: #ffffff;
+  margin-bottom: 2.8rem;
+  backdrop-filter: blur(1rem);
+}
+
+.ignyte-about-badge-dot {
+  width: 0.7rem;
+  height: 0.7rem;
+  background-color: #ffffff;
+  border-radius: 50%;
+  display: inline-block;
+  box-shadow: 0 0 0.8rem #ffffff;
+}
+
+/* H2 Heading */
+.ignyte-about-h2 {
+  font-size: 5.3rem;
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--ignyte-text-muted);
+  margin-bottom: 2.5rem;
+}
+
+.ignyte-about-gold-text {
+  color: var(--ignyte-gold);
+  font-weight: 600;
+}
+
+/* Paragraph Group */
+.ignyte-about-paragraph-group {
+  margin-bottom: 3.5rem;
+}
+
+.ignyte-about-desc-p {
+  font-size: 1.7rem;
+  line-height: 1.65;
+  color: var(--ignyte-body-text);
+  font-weight: 300;
+  margin-bottom: 1rem;
+}
+
+.ignyte-about-desc-p:last-child {
+  margin-bottom: 0;
+}
+
+/* Trust Cards Row */
+.ignyte-about-trust-cards-row {
+  margin-top: 3.5rem;
+}
+
+.ignyte-trust-card-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.6rem;
+}
+
+.ignyte-trust-icon-solid {
+  width: 5.7rem;
+  height: 5.7rem;
+  border-radius: 50%;
+  background: var(--ignyte-gold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 0.5rem 1.5rem rgba(204, 158, 54, 0.35);
+}
+
+.ignyte-trust-card-title {
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 0.4rem;
+}
+
+.ignyte-trust-card-desc {
+  font-size: 1.5rem;
+  color: #b8b8b8;
+  line-height: 1.45;
+  font-weight: 300;
+}
+
+/* Responsive adjustments for About Us Section */
+@media (max-width: 1199px) {
+  .ignyte-about-h2 {
+    font-size: 4.2rem;
+  }
+}
+
+@media (max-width: 991px) {
+  .ignyte-about-h2 {
+    font-size: 3.6rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .ignyte-features-pill-bar {
+    background: var(--ignyte-btn-inner-bg) padding-box, var(--ignyte-border-gold-gradient) border-box;
+    border: 0.14rem solid transparent;
+    border-radius: 2.5rem;
+    padding: 2.4rem 1.2rem;
+    margin-bottom: 6rem;
+    backdrop-filter: blur(1rem);
+    -webkit-backdrop-filter: blur(1rem);
+    box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.5);
+    position: relative;
+    z-index: 5;
+    overflow: hidden;
+    min-height: auto;
+  }
+
+  .ignyte-features-pill-bar .row {
+    display: flex;
+    flex-wrap: nowrap;
+    transition: transform 0.65s cubic-bezier(0.25, 1, 0.5, 1);
+    margin: 0;
+    padding: 0;
+    width: 100%;
+  }
+
+  .ignyte-features-pill-bar .col-lg-4,
+  .ignyte-features-pill-bar .col-md-12 {
+    flex: 0 0 100%;
+    max-width: 100%;
+    width: 100%;
+    padding: 0;
+    margin-top: 0rem;
+  }
+
+  .ignyte-feature-card-item {
+    display: flex;
+    align-items: center;
+    gap: 1.8rem;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+  }
+
+  .ignyte-feature-icon-circle {
+    width: 5.8rem;
+    height: 5.8rem;
+    border-radius: 50%;
+    border: 0.16rem solid #696969;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .ignyte-feature-title {
+    font-size: 1.75rem;
+    font-weight: 500;
+    color: var(--ignyte-text-muted);
+    margin-bottom: 0.4rem;
+    line-height: 1.25;
+  }
+
+  .ignyte-feature-desc {
+    font-size: 1.45rem;
+    color: var(--ignyte-body-text);
+    line-height: 1.45;
+    font-weight: 300;
+  }
+
+  /* About Us Section: Content first, then Video on mobile */
+  .ignyte-about-main-wrapper .row {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .ignyte-about-info-col {
+    order: 1;
+    margin-bottom: 3.5rem;
+  }
+
+  .ignyte-about-img-col {
+    order: 2;
+  }
+
+  .ignyte-about-badge-pill {
+    margin-bottom: 2rem;
+    display: inline-flex;
+  }
+
+  .ignyte-about-h2 {
+    font-size: 3.8rem;
+    line-height: 1.15;
+    margin-bottom: 2.2rem;
+  }
+
+  .ignyte-about-paragraph-group {
+    margin-bottom: 3.2rem;
+  }
+
+  .ignyte-about-desc-p {
+    font-size: 1.55rem;
+    line-height: 1.55;
+    margin-bottom: 1.8rem;
+  }
+
+  .ignyte-about-trust-cards-row {
+    margin-top: 2.5rem;
+  }
+
+  .ignyte-about-trust-cards-row .row {
+    display: flex;
+    flex-direction: column;
+    gap: 2.2rem;
+  }
+
+  .ignyte-trust-card-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1.8rem;
+  }
+
+  .ignyte-trust-icon-solid {
+    width: 5.6rem;
+    height: 5.6rem;
+    flex-shrink: 0;
+  }
+
+  .ignyte-trust-card-title {
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .ignyte-trust-card-desc {
+    font-size: 1.45rem;
+    line-height: 1.45;
+  }
+
+  .ignyte-about-img-frame {
+    border-radius: 2.4rem;
+  }
+}
+
+@media (max-width: 575px) {
+  .ignyte-about-h2 {
+    font-size: 4rem;
+  }
+
+  .ignyte-trust-icon-solid {
+    width: 5rem;
+    height: 5rem;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   SECTION SEPARATOR LINE
+   -------------------------------------------------------------------------- */
+.ignyte-section-separator {
+  position: relative;
+  background: var(--ignyte-dark-bg);
+  padding: 0 0 8rem 0;
+}
+
+.ignyte-section-divider-line {
+  width: 80%;
+  height: 0.1rem;
+  background: linear-gradient(90deg, rgba(197, 160, 89, 0.05) 0%, rgb(197 160 89 / 31%) 15%, rgb(197 160 89 / 31%) 85%, rgba(197, 160, 89, 0.05) 100%);
+  margin: auto;
+}
+
+.ignyte-footer-section-separator {
+  position: relative;
+  padding: 4rem 0 0rem 0;
+  margin-bottom: 1rem;
+}
+
+.ignyte-footer-section-divider-line {
+  width: 80%;
+  height: 0.1rem;
+  background: linear-gradient(90deg, rgba(197, 160, 89, 0.05) 0%, rgb(197 160 89 / 50%) 15%, rgb(197 160 89 / 50%) 85%, rgba(197, 160, 89, 0.05) 100%);
+  margin: auto;
+}
+
+/* --------------------------------------------------------------------------
+   TRUSTED GLP-1 WEIGHT LOSS THERAPY SECTION - SPECIFIC STYLES
+   -------------------------------------------------------------------------- */
+.ignyte-therapy-section {
+  position: relative;
+  padding: 0 0 8rem 0;
+  background: var(--ignyte-dark-bg);
+  overflow: hidden;
+}
+
+.ignyte-therapy-badge-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.8rem 2.2rem;
+  border-radius: 4rem;
+  border: 0.1rem solid rgb(255 255 255);
+  background: rgba(255, 255, 255, 0.03);
+  font-size: 1.2rem;
+  font-weight: 300;
+  letter-spacing: 0.22rem;
+  text-transform: uppercase;
+  color: #ffffff;
+  margin-bottom: 2.8rem;
+  backdrop-filter: blur(1rem);
+}
+
+.ignyte-therapy-badge-dot {
+  width: 0.7rem;
+  height: 0.7rem;
+  background-color: #ffffff;
+  border-radius: 50%;
+  display: inline-block;
+  box-shadow: 0 0 0.8rem #ffffff;
+}
+
+.ignyte-therapy-h2 {
+  font-size: 5.3rem;
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--ignyte-text-muted);
+  margin-bottom: 2.4rem;
+}
+
+.ignyte-therapy-gold-text {
+  color: var(--ignyte-gold);
+  font-weight: 600;
+}
+
+.ignyte-therapy-desc-p {
+  font-size: 1.7rem;
+  line-height: 1.65;
+  color: var(--ignyte-body-text);
+  font-weight: 300;
+  max-width: 58rem;
+  margin-bottom: 3.2rem;
+}
+
+.ignyte-therapy-divider {
+  width: 100%;
+  height: 0.1rem;
+  background: rgba(255, 255, 255, 0.12);
+  margin-bottom: 3.1rem;
+}
+
+/* Metric Items & Progress Bars */
+.ignyte-therapy-metrics-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 2.9rem;
+  margin-bottom: 3rem;
+}
+
+.ignyte-metric-item {
+  display: flex;
+  flex-direction: column;
+  opacity: 0;
+  transform: translateY(2.5rem);
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.ignyte-metric-item.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.ignyte-metric-item:nth-child(2) {
+  transition-delay: 0.15s;
+}
+
+.ignyte-metric-title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 0.8rem;
+}
+
+.ignyte-metric-subtitle {
+  font-size: 1.6rem;
+  line-height: 1.5;
+  color: var(--ignyte-body-text);
+  font-weight: 300;
+  margin-bottom: 1.8rem;
+  max-width: 54rem;
+}
+
+.ignyte-progress-bar-row {
+  display: flex;
+  align-items: center;
+  gap: 2.2rem;
+}
+
+.ignyte-progress-bar-track {
+  flex: 1;
+  height: 1.1rem;
+  background: #3B3B3C;
+  border-radius: 2rem;
+  overflow: hidden;
+  position: relative;
+}
+
+.ignyte-progress-bar-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #CC9E36 0%, #E4D87A 100%);
+  border-radius: 2rem;
+  box-shadow: 0 0 1.2rem rgba(204, 158, 54, 0.5);
+  transition: width 1.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.ignyte-metric-percent-text {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--ignyte-gold);
+  min-width: 6.5rem;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+/* CTA & Microcopy */
+.ignyte-therapy-cta-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.5rem;
+}
+
+.ignyte-therapy-microcopy {
+  font-size: 1.3rem;
+  color: #999999;
+  font-weight: 400;
+  letter-spacing: 0.02rem;
+}
+
+/* Right Column Image Card */
+.ignyte-therapy-img-card {
+  border-radius: 3rem;
+  overflow: hidden;
+  box-shadow: 0 2rem 6rem rgba(0, 0, 0, 0.85);
+  border: 0.1rem solid rgba(255, 255, 255, 0.08);
+}
+
+.ignyte-therapy-model-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+  border-radius: 3rem;
+  transition: transform 0.5s ease;
+}
+
+.ignyte-therapy-img-card:hover .ignyte-therapy-model-img {
+  transform: scale(1.02);
+}
+
+/* Responsive adjustments for Therapy Section */
+@media (max-width: 1199px) {
+  .ignyte-therapy-h2 {
+    font-size: 4.2rem;
+  }
+}
+
+@media (max-width: 991px) {
+  .ignyte-therapy-h2 {
+    font-size: 3.6rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .ignyte-section-separator {
+    display: none;
+  }
+
+  .ignyte-therapy-section {
+    padding: 0px 0 6rem 0;
+  }
+
+  .ignyte-therapy-section .row {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .ignyte-therapy-visual-col {
+    order: 1;
+    margin-bottom: 1.5rem;
+  }
+
+  .ignyte-therapy-content-col {
+    order: 2;
+  }
+
+  .ignyte-therapy-img-card {}
+
+  .ignyte-therapy-model-img {}
+
+  .ignyte-therapy-badge-pill {
+    margin-bottom: 2rem;
+    display: inline-flex;
+  }
+
+  .ignyte-therapy-h2 {
+    font-size: 3.8rem;
+    line-height: 1.15;
+    margin-bottom: 2rem;
+  }
+
+  .ignyte-therapy-desc-p {
+    font-size: 1.55rem;
+    line-height: 1.55;
+    margin-bottom: 2.5rem;
+  }
+}
+
+@media (max-width: 575px) {
+  .ignyte-therapy-h2 {
+    font-size: 3.4rem;
+  }
+
+  .ignyte-progress-bar-row {
+    gap: 1.2rem;
+  }
+
+  .ignyte-metric-percent-text {
+    font-size: 1.8rem;
+    min-width: 5rem;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   SELECT YOUR TREATMENT & MEDICATIONS SECTION - SPECIFIC STYLES
+   -------------------------------------------------------------------------- */
+.ignyte-medications-section {
+  position: relative;
+  padding: 8rem 0 10rem 0;
+  background: url(../assets/images/medication_bg.png);
+  overflow: hidden;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.ignyte-medications-bg-pattern {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.ignyte-medications-waves-svg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 28rem;
+  opacity: 0.85;
+}
+
+.ignyte-medications-bg-pattern::before {
+  content: "";
+  position: absolute;
+  top: -10rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90rem;
+  height: 45rem;
+  background: radial-gradient(ellipse at center, rgba(197, 160, 89, 0.09) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.ignyte-medications-header {
+  margin-bottom: 5.5rem;
+}
+
+.ignyte-medications-badge-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.8rem 2.2rem;
+  border-radius: 4rem;
+  border: 0.1rem solid rgb(255 255 255);
+  background: rgba(255, 255, 255, 0.03);
+  font-size: 1.2rem;
+  font-weight: 400;
+  letter-spacing: 0.22rem;
+  text-transform: uppercase;
+  color: #ffffff;
+  margin-bottom: 2.5rem;
+  backdrop-filter: blur(1rem);
+}
+
+.ignyte-medications-badge-dot {
+  width: 0.7rem;
+  height: 0.7rem;
+  background-color: #ffffff;
+  border-radius: 50%;
+  display: inline-block;
+  box-shadow: 0 0 0.8rem #ffffff;
+}
+
+.ignyte-medications-h2 {
+  font-size: 5.3rem;
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--ignyte-text-muted);
+}
+
+.ignyte-medications-gold-text {
+  color: var(--ignyte-gold);
+  font-weight: 600;
+}
+
+/* Treatment Product Cards */
+.ignyte-treatment-card {
+  background: var(--ignyte-btn-inner-bg) padding-box, var(--ignyte-border-gold-gradient) border-box;
+  border: 0.2rem solid rgba(197, 160, 89, 0.4);
+  border-radius: 2.4rem;
+  padding: 3rem 2.8rem;
+  box-shadow: 0 1.5rem 4rem rgba(0, 0, 0, 0.6);
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  height: 100%;
+}
+
+.ignyte-card-inner {
+  display: flex;
+  align-items: center;
+}
+
+.ignyte-card-img-col {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 14rem;
+}
+
+.ignyte-vial-img {
+  width: 100%;
+  /* transform: scale(1.24); */
+  object-fit: contain;
+  border-radius: 1.2rem;
+  transition: transform 0.4s ease;
+}
+
+.ignyte-card-info-col {
+  flex: 1;
+  position: relative;
+  bottom: 0.4rem;
+  margin-left: 4.5rem;
+}
+
+.ignyte-card-title {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: var(--ignyte-text-muted);
+  letter-spacing: 0.06rem;
+  margin-bottom: 0.2rem;
+  line-height: 1.2;
+}
+
+.ignyte-card-subtitle {
+  font-size: 2.2rem;
+  font-weight: 600;
+  color: var(--ignyte-gold);
+  letter-spacing: 0.14rem;
+  display: block;
+  margin-bottom: 1.8rem;
+}
+
+.ignyte-card-price-row {
+  display: flex;
+  align-items: baseline;
+  color: #ffffff;
+  margin-bottom: 2.2rem;
+}
+
+.ignyte-price-symbol {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1;
+}
+
+.ignyte-price-amount {
+  font-size: 3.2rem;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1;
+  margin-left: 0.2rem;
+}
+
+.ignyte-price-cents {
+  font-size: 2.2rem;
+  font-weight: 600;
+  color: #ffffff;
+  line-height: 1;
+}
+
+.ignyte-card-features-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 3rem;
+  padding: 0;
+  list-style: none;
+}
+
+.ignyte-card-features-list li {
+  font-size: 1.6rem;
+  line-height: 1.45;
+  color: var(--ignyte-text-muted);
+  font-weight: 300;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8rem;
+}
+
+.ignyte-bullet-dot {
+  color: var(--ignyte-gold);
+  font-size: 2.1rem;
+  line-height: 1.3;
+  flex-shrink: 0;
+  position: relative;
+  bottom: 0.3rem;
+}
+
+.ignyte-card-actions {
+  display: flex;
+  align-items: center;
+  gap: 1.4rem;
+  flex-wrap: wrap;
+}
+
+.ignyte-btn-card-gold {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.3rem 3.8rem;
+  border-radius: 4rem;
+  background: linear-gradient(90deg, #CC9E36 0%, #E4D87A 100%);
+  color: #090807;
+  font-size: 1.7rem;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0.5rem 2rem rgba(204, 158, 54, 0.4);
+}
+
+.ignyte-btn-card-gold:hover {
+  transform: translateY(-0.2rem);
+  box-shadow: 0 0.8rem 2.5rem rgba(228, 216, 122, 0.55);
+  color: #000000;
+}
+
+.ignyte-btn-card-dark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.3rem 3.8rem;
+  border-radius: 4rem;
+  background: #3E3D3C;
+  color: #ffffff;
+  font-size: 1.7rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.ignyte-btn-card-dark:hover {
+  background: #3E3D3C;
+  border-color: rgba(255, 255, 255, 0.35);
+  color: #ffffff;
+  transform: translateY(-0.2rem);
+}
+
+/* Responsive Styles for Medications Section */
+@media (max-width: 1199px) {
+  .ignyte-medications-h2 {
+    font-size: 4.2rem;
+  }
+
+  .ignyte-card-inner {
+    gap: 2rem;
+  }
+
+  .ignyte-card-img-col {
+    width: 18rem;
+  }
+
+  .ignyte-card-title {
+    font-size: 2.8rem;
+  }
+
+  .ignyte-price-amount {
+    font-size: 3.2rem;
+  }
+
+  .ignyte-treatment-card {
+    padding: 2.5rem 2rem;
+  }
+}
+
+@media (max-width: 991px) {
+  .ignyte-medications-section {
+    padding: 6rem 0 8rem 0;
+  }
+
+  .ignyte-medications-h2 {
+    font-size: 4rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .ignyte-medications-section {
+    padding: 5rem 0 7rem 0;
+  }
+
+  .ignyte-treatment-card {
+    background: var(--ignyte-btn-inner-bg) padding-box, var(--ignyte-border-gold-gradient) border-box;
+    border: 0.14rem solid transparent;
+    border-radius: 2.6rem;
+    padding: 3.5rem 2.4rem 2.8rem;
+    box-shadow: 0 1.5rem 4rem rgba(0, 0, 0, 0.7);
+  }
+
+  .ignyte-card-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    text-align: left;
+  }
+
+  .ignyte-card-img-col {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 3rem auto;
+    position: relative;
+  }
+
+  .ignyte-vial-img {
+    width: 13rem;
+    max-width: 60%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 1.2rem;
+    filter: drop-shadow(0 0 2.5rem rgba(204, 158, 54, 0.35));
+  }
+
+  .ignyte-card-info-col {
+    margin-left: 0;
+    bottom: 0;
+    width: 100%;
+    text-align: left;
+  }
+
+  .ignyte-card-title {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #FFFFFF;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.2rem;
+    text-align: left;
+    line-height: 1.2;
+  }
+
+  .ignyte-card-subtitle {
+    font-size: 1.65rem;
+    font-weight: 600;
+    color: var(--ignyte-gold);
+    letter-spacing: 0.1em;
+    margin-bottom: 1.8rem;
+    text-align: left;
+    display: block;
+  }
+
+  .ignyte-card-price-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: flex-start;
+    margin-bottom: 2.2rem;
+    color: #FFFFFF;
+  }
+
+  .ignyte-price-symbol {
+    font-size: 3.2rem;
+    font-weight: 700;
+    color: #FFFFFF;
+    line-height: 1;
+  }
+
+  .ignyte-price-amount {
+    font-size: 3.6rem;
+    font-weight: 700;
+    color: #FFFFFF;
+    line-height: 1;
+    margin-left: 0.2rem;
+  }
+
+  .ignyte-price-cents {
+    font-size: 2.2rem;
+    font-weight: 600;
+    color: #FFFFFF;
+    line-height: 1;
+  }
+
+  .ignyte-card-features-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    margin-bottom: 3.2rem;
+    padding: 0;
+    list-style: none;
+  }
+
+  .ignyte-card-features-list li {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    text-align: left;
+    gap: 0.9rem;
+    font-size: 1.48rem;
+    line-height: 1.45;
+    color: #E8E8E8;
+    font-weight: 300;
+  }
+
+  .ignyte-bullet-dot {
+    color: var(--ignyte-gold);
+    font-size: 2rem;
+    line-height: 1.2;
+    flex-shrink: 0;
+    position: relative;
+    bottom: 0.1rem;
+  }
+
+  .ignyte-card-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.2rem;
+    width: 100%;
+    justify-content: stretch;
+  }
+
+  .ignyte-btn-card-gold {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 1.4rem 1.6rem;
+    border-radius: 5rem;
+    color: #000000;
+    font-size: 1.6rem;
+    font-weight: 700;
+    box-shadow: 0 0.8rem 2.5rem rgba(204, 158, 54, 0.35);
+    border: none;
+    text-decoration: none;
+    transition: all 0.3s ease;
+  }
+
+  .ignyte-btn-card-dark {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 1.4rem 1.6rem;
+    border-radius: 5rem;
+    background: #33312E;
+    color: #FFFFFF;
+    font-size: 1.6rem;
+    font-weight: 600;
+    border: 0.1rem solid rgba(255, 255, 255, 0.1);
+    text-decoration: none;
+    transition: all 0.3s ease;
+  }
+}
+
+@media (max-width: 575px) {
+  .ignyte-treatment-card {
+    padding: 3rem 2rem 2.4rem;
+  }
+
+  .ignyte-card-title {
+    font-size: 2.8rem;
+  }
+
+  .ignyte-price-amount {
+    font-size: 3.4rem;
+  }
+
+  .ignyte-btn-card-gold,
+  .ignyte-btn-card-dark {
+    font-size: 1.5rem;
+    padding: 1.3rem 1.2rem;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   HOW TO GET STARTED (SIMPLE STEPS) SECTION - SPECIFIC STYLES
+   -------------------------------------------------------------------------- */
+.ignyte-steps-section {
+  position: relative;
+  padding: 8rem 0 8rem 0;
+  background: var(--ignyte-dark-bg);
+  overflow: hidden;
+}
+
+.ignyte-steps-badge-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.8rem 2.2rem;
+  border-radius: 4rem;
+  border: 0.1rem solid rgba(255, 255, 255, 0.8);
+  background: rgba(255, 255, 255, 0.03);
+  font-size: 1.2rem;
+  font-weight: 400;
+  letter-spacing: 0.22rem;
+  text-transform: uppercase;
+  color: #ffffff;
+  margin-bottom: 2.8rem;
+  backdrop-filter: blur(1rem);
+}
+
+.box-grid-step::before {
+  content: "";
+  position: absolute;
+  top: 0rem;
+  left: 0;
+  width: 100%;
+  height: 22rem;
+  background-image: linear-gradient(to right, rgb(197 160 89 / 13%) 1px, transparent 1px), linear-gradient(to bottom, rgb(197 160 89 / 13%) 1px, transparent 1px);
+  background-size: 10rem 10rem;
+  background-position: center top;
+  pointer-events: none;
+  z-index: 1;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 1) 7%, rgba(0, 0, 0, 1) 230%, transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 1) 7%, rgba(0, 0, 0, 1) 85%, transparent 100%);
+}
+
+.ignyte-steps-badge-dot {
+  width: 0.7rem;
+  height: 0.7rem;
+  background-color: #ffffff;
+  border-radius: 50%;
+  display: inline-block;
+  box-shadow: 0 0 0.8rem #ffffff;
+}
+
+.ignyte-steps-h2 {
+  font-size: 5.3rem;
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--ignyte-text-muted);
+  margin-bottom: 4rem;
+}
+
+.ignyte-steps-gold-text {
+  color: var(--ignyte-gold);
+  font-weight: 600;
+}
+
+/* Steps Vertical List */
+.ignyte-steps-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2.4rem;
+}
+
+.ignyte-step-row {
+  display: flex;
+  align-items: center;
+  gap: 2.2rem;
+  transition: transform 0.35s ease;
+}
+
+/* Number Circle */
+.ignyte-step-number {
+  width: 10rem;
+  height: 10rem;
+  border-radius: 50%;
+  border: 0.15rem solid #312C24;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 4.5rem;
+  font-weight: 600;
+  color: var(--ignyte-gold);
+  flex-shrink: 0;
+  background: rgba(9, 5, 3, 0.8);
+  box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.5);
+}
+
+/* Step Glassmorphism Card */
+.ignyte-step-card {
+  flex: 1;
+  background: var(--ignyte-btn-inner-bg);
+  border: 0.14rem solid #312C24;
+  border-radius: 2.2rem;
+  padding: 2.4rem 2.8rem;
+  display: flex;
+  align-items: center;
+  gap: 2.2rem;
+  backdrop-filter: blur(1.2rem);
+  box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.4);
+  transition: all 0.35s ease;
+}
+
+.ignyte-step-icon {
+  height: 6.9rem;
+  border-radius: 1.4rem;
+}
+
+.ignyte-step-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.ignyte-step-title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 0.4rem;
+  line-height: 1.3;
+}
+
+.ignyte-step-desc {
+  font-size: 1.5rem;
+  color: var(--ignyte-body-text);
+  line-height: 1.45;
+  font-weight: 300;
+}
+
+/* Right Column Visual Showcase */
+.ignyte-steps-visual-col {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ignyte-steps-visual-container {
+  position: relative;
+  width: 100%;
+  max-width: 65rem;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+/* Floating Feature Highlights Card */
+.ignyte-steps-floating-card {
+  position: absolute;
+  left: 11%;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  width: 24rem;
+  background: #2C2415;
+  border-radius: 2.2rem;
+  padding: 2.8rem 2.6rem;
+  box-shadow: 0 2rem 5rem rgba(0, 0, 0, 0.85);
+  display: flex;
+  flex-direction: column;
+  gap: 2.2rem;
+  transition: all 0.35s ease;
+}
+
+.ignyte-steps-feature-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.2rem;
+}
+
+.ignyte-feature-dot {
+  width: 0.8rem;
+  height: 0.8rem;
+  background-color: var(--ignyte-gold);
+  border-radius: 50%;
+  display: inline-block;
+  margin-top: 0.6rem;
+  flex-shrink: 0;
+  box-shadow: 0 0 0.8rem var(--ignyte-gold);
+}
+
+.ignyte-feature-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.ignyte-feature-h4 {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 0.2rem;
+  line-height: 1.3;
+}
+
+.ignyte-feature-p {
+  font-size: 1.35rem;
+  color: #999999;
+  font-weight: 300;
+  line-height: 1.3;
+}
+
+/* Phone Mockup Frame */
+.ignyte-phone-visual-frame {
+  width: 78%;
+  margin-left: auto;
+  position: relative;
+  z-index: 2;
+  transition: transform 0.5s ease;
+}
+
+.ignyte-phone-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  filter: drop-shadow(0 2rem 5rem rgba(0, 0, 0, 0.95));
+  transform: scale(1.13);
+}
+
+/* Responsive Styles for Steps Section */
+@media (max-width: 1199px) {
+  .ignyte-steps-h2 {
+    font-size: 4.2rem;
+  }
+
+  .ignyte-step-number {
+    width: 7rem;
+    height: 7rem;
+    font-size: 2.8rem;
+  }
+
+  .ignyte-step-card {
+    padding: 2rem 2.2rem;
+  }
+
+  .ignyte-step-title {
+    font-size: 1.8rem;
+  }
+
+  .ignyte-step-desc {
+    font-size: 1.4rem;
+  }
+
+  .ignyte-steps-floating-card {
+    width: 25rem;
+    padding: 2.2rem 2rem;
+  }
+}
+
+@media (max-width: 991px) {
+  .ignyte-steps-h2 {
+    font-size: 3.8rem;
+  }
+
+  .ignyte-steps-visual-col {
+    margin-top: 4.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .ignyte-steps-section {
+    padding: 5rem 0 6rem 0;
+  }
+
+  .ignyte-steps-badge-pill {
+    margin-bottom: 2rem;
+    display: inline-flex;
+  }
+
+  .ignyte-steps-h2 {
+    font-size: 4rem;
+    line-height: 1.15;
+    margin-bottom: 3rem;
+    text-align: left;
+  }
+
+  .ignyte-steps-list {
+    gap: 1.6rem;
+  }
+
+  .ignyte-step-row {
+    width: 100%;
+    display: block;
+  }
+
+  /* Hide step numbers on mobile */
+  .ignyte-step-number {
+    display: none !important;
+  }
+
+  .ignyte-step-card {
+    width: 100%;
+    background: #1D1813;
+    border: 0.12rem solid rgba(255, 255, 255, 0.08);
+    border-radius: 2.4rem;
+    padding: 2.6rem 2.2rem;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.45);
+  }
+
+  .ignyte-step-icon {
+    width: 5.2rem;
+    height: 5.2rem;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .ignyte-step-icon-img {
+    height: auto;
+    object-fit: contain;
+  }
+
+  .ignyte-step-content {
+    flex: 1;
+    text-align: left;
+  }
+
+  .ignyte-step-title {
+    font-size: 1.85rem;
+    font-weight: 600;
+    color: #FFFFFF;
+    margin-bottom: 0.4rem;
+    line-height: 1.3;
+  }
+
+  .ignyte-step-desc {
+    font-size: 1.45rem;
+    line-height: 1.45;
+    color: #B0A89C;
+    font-weight: 300;
+    margin-bottom: 0;
+  }
+
+  .ignyte-steps-floating-card {
+    display: none !important;
+  }
+
+  .ignyte-steps-visual-col {
+    margin-top: 3.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+  }
+
+  .ignyte-steps-visual-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+  }
+
+  .ignyte-phone-visual-frame {
+    width: 100%;
+    max-width: 32rem;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+  }
+
+  .ignyte-phone-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    filter: drop-shadow(0 2.5rem 5rem rgba(0, 0, 0, 0.9));
+  }
+}
+
+@media (max-width: 575px) {
+
+  .ignyte-step-card {
+    padding: 2.2rem 1.8rem;
+    gap: 1.6rem;
+  }
+
+  .ignyte-step-icon {
+    width: 4.6rem;
+    height: 4.6rem;
+  }
+
+  .ignyte-step-title {
+    font-size: 1.75rem;
+  }
+
+  .ignyte-step-desc {
+    font-size: 1.38rem;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   TAKE CONTROL OF YOUR WEIGHT (DESIGNED FOR RESULTS) SECTION - STYLES
+   -------------------------------------------------------------------------- */
+.ignyte-results-section {
+  position: relative;
+  padding: 0rem 0 8rem 0;
+  background: var(--ignyte-dark-bg);
+  overflow: hidden;
+}
+
+.ignyte-results-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 2.4rem;
+}
+
+.ignyte-results-main-img-card {
+  width: 100%;
+  border-radius: 2.8rem;
+  overflow: hidden;
+  box-shadow: 0 2rem 5rem rgba(0, 0, 0, 0.75);
+  border: 0.1rem solid rgba(255, 255, 255, 0.08);
+}
+
+.ignyte-results-gym-img {
+  width: 100%;
+  height: 38rem;
+  object-fit: cover;
+  display: block;
+  border-radius: 2.8rem;
+  transition: transform 0.5s ease;
+}
+
+.ignyte-results-main-img-card:hover .ignyte-results-gym-img {
+  transform: scale(1.02);
+}
+
+/* Stat Card */
+.ignyte-results-stat-card {
+  background: var(--ignyte-btn-inner-bg);
+  border: 0.14rem solid #312C24;
+  border-radius: 2.4rem;
+  padding: 3rem 2.5rem;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.5);
+  transition: all 0.35s ease;
+}
+
+.ignyte-results-stat-card:hover {
+  border-color: var(--ignyte-gold);
+  box-shadow: 0 1.2rem 3.5rem rgba(204, 158, 54, 0.2);
+}
+
+.ignyte-results-stat-icon {
+  margin-bottom: 2.2rem;
+}
+
+.ignyte-results-stat-number {
+  font-size: 5rem;
+  font-weight: 700;
+  color: var(--ignyte-gold);
+  line-height: 1;
+  margin-bottom: 1.2rem;
+  letter-spacing: -0.05rem;
+}
+
+.ignyte-results-stat-title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #ffffff;
+  line-height: 1.35;
+}
+
+/* Vials Image Card */
+.ignyte-results-vials-card {
+  width: 100%;
+  height: 100%;
+  border-radius: 2.4rem;
+  overflow: hidden;
+  box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.5);
+  border: 0.1rem solid rgba(255, 255, 255, 0.08);
+}
+
+.ignyte-results-vials-img {
+  width: 100%;
+  height: 100%;
+  min-height: 22rem;
+  object-fit: cover;
+  display: block;
+  border-radius: 2.4rem;
+  transition: transform 0.5s ease;
+}
+
+.ignyte-results-vials-card:hover .ignyte-results-vials-img {
+  transform: scale(1.03);
+}
+
+/* Right Content Styling */
+.ignyte-results-content-col {
+  padding-left: 3rem;
+}
+
+.ignyte-results-badge-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.8rem 2.2rem;
+  border-radius: 4rem;
+  border: 0.1rem solid rgba(255, 255, 255, 0.8);
+  background: rgba(255, 255, 255, 0.03);
+  font-size: 1.2rem;
+  font-weight: 400;
+  letter-spacing: 0.22rem;
+  text-transform: uppercase;
+  color: #ffffff;
+  margin-bottom: 2.8rem;
+  backdrop-filter: blur(1rem);
+}
+
+.ignyte-results-badge-dot {
+  width: 0.7rem;
+  height: 0.7rem;
+  background-color: #ffffff;
+  border-radius: 50%;
+  display: inline-block;
+  box-shadow: 0 0 0.8rem #ffffff;
+}
+
+.ignyte-results-h2 {
+  font-size: 5.3rem;
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--ignyte-text-muted);
+  margin-bottom: 2.5rem;
+}
+
+.ignyte-results-gold-text {
+  color: var(--ignyte-gold);
+  font-weight: 600;
+}
+
+.ignyte-results-desc-p {
+  font-size: 1.7rem;
+  line-height: 1.65;
+  color: var(--ignyte-body-text);
+  font-weight: 300;
+  margin-bottom: 3.5rem;
+  max-width: 58rem;
+}
+
+/* Feature Check Badges */
+.ignyte-results-features-row {
+  margin-bottom: 4rem;
+}
+
+.ignyte-results-feature-box {
+  border-radius: 1.6rem;
+  padding: 1.8rem 2rem;
+  display: flex;
+  align-items: center;
+  gap: 1.6rem;
+  height: 100%;
+  transition: all 0.3s ease;
+}
+
+.ignyte-results-check-icon {
+  width: 5rem;
+  height: 5rem;
+  border-radius: 1rem;
+  border: 0.1rem solid #312C24;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.ignyte-results-feature-text {
+  font-size: 1.6rem;
+  font-weight: 500;
+  line-height: 1.35;
+  color: var(--ignyte-body-text);
+}
+
+.ignyte-results-cta-wrapper {
+  margin-top: 1rem;
+}
+
+/* Responsive Rules for Results Section */
+@media (max-width: 1199px) {
+  .ignyte-results-h2 {
+    font-size: 4.2rem;
+  }
+
+  .ignyte-results-content-col {
+    padding-left: 1.5rem;
+  }
+
+  .ignyte-results-stat-number {
+    font-size: 4.2rem;
+  }
+
+  .ignyte-results-gym-img {
+    height: 32rem;
+  }
+}
+
+@media (max-width: 991px) {
+  .ignyte-results-section {
+    padding: 7rem 0 3rem 0;
+  }
+
+  .ignyte-results-h2 {
+    font-size: 4rem;
+  }
+
+  .ignyte-results-content-col {
+    margin-top: 4rem;
+  }
+
+  .ignyte-results-desc-p {
+    max-width: 100%;
+  }
+
+  .ignyte-results-gym-img {
+    height: 30rem;
+  }
+}
+
+@media (max-width: 575px) {
+
+  .ignyte-results-stat-number {
+    font-size: 3.4rem;
+  }
+
+  .ignyte-results-stat-title {
+    font-size: 1.5rem;
+  }
+
+  .ignyte-results-stat-card {
+    padding: 2rem 1.5rem;
+  }
+
+  .ignyte-results-gym-img {
+    height: 24rem;
+  }
+
+  .ignyte-results-feature-box {
+    padding: 1.4rem 1.5rem;
+    gap: 1.2rem;
+  }
+
+  .ignyte-results-feature-text {
+    font-size: 1.35rem;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   WHY THOUSANDS CHOOSE IGNYTE (COMPARISON TABLE) SECTION - STYLES
+   -------------------------------------------------------------------------- */
+/* =========================================================
+   IGNYTE COMPARISON SECTION
+   Pixel-matched to 1380px screenshot
+   ========================================================= */
+
+.ignyte-comparison-section {
+  position: relative;
+  padding: 8rem 0 8rem;
+  background: #080808 url("../assets/images/comparison-bg.png") center center / cover no-repeat;
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   SECTION HEADER
+   ========================================================= */
+
+.ignyte-comparison-header {
+  margin-bottom: 0;
+}
+
+.ignyte-comparison-h2 {
+  margin: 0 0 1.9rem;
+  color: var(--ignyte-text-muted);
+  font-size: 5.3rem;
+  font-weight: 600;
+  line-height: 1.05;
+}
+
+.ignyte-comparison-gold-text {
+  color: var(--ignyte-gold);
+  font-weight: 600;
+}
+
+.ignyte-comparison-sub {
+  max-width: 53rem;
+  margin: 0;
+  color: #929292;
+  font-size: 1.7rem;
+  font-weight: 300;
+  line-height: 1.45;
+}
+
+
+/* =========================================================
+   TABLE WRAPPER
+   ========================================================= */
+
+.ignyte-comparison-table-wrapper {
+  position: relative;
+  width: 100%;
+  margin-top: 6.9rem;
+}
+
+
+/* =========================================================
+   MAIN TABLE
+   ========================================================= */
+
+.ignyte-comparison-table {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  overflow: visible;
+  border-radius: 2rem;
+  background: var(--ignyte-btn-inner-bg) padding-box, var(--ignyte-border-gold-gradient) border-box;
+  border: 0.2rem solid rgba(197, 160, 89, 0.4);
+}
+
+
+/* =========================================================
+   ROW
+   ========================================================= */
+
+.ignyte-comp-row {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  min-height: 8.7rem;
+  border-bottom: 0.1rem solid rgba(132, 112, 58, 0.45);
+}
+
+.ignyte-comp-row:last-child {
+  border-bottom: none;
+}
+
+
+/* =========================================================
+   COLUMNS
+   Screenshot:
+   Benefits  ~44%
+   Ignyte    ~30.3%
+   Typical   ~25.7%
+   ========================================================= */
+
+.ignyte-comp-col {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+
+  padding: 1.8rem 4.5rem;
+}
+
+
+/* Benefits */
+.col-benefits {
+  width: 44%;
+  border-right: 0.1rem solid rgba(95, 82, 45, 0.35);
+}
+
+
+/* Ignyte */
+.col-ignyte {
+  position: relative;
+  z-index: 2;
+  width: 30.3%;
+  justify-content: flex-start;
+  background: #302816;
+  border-bottom: 0.1rem solid rgba(204, 158, 54, 0.45);
+  align-self: stretch;
+}
+
+.ignyte-comp-row:last-child .col-ignyte {
+  border-bottom: none;
+}
+
+
+/* Typical */
+.col-typical {
+  position: relative;
+  z-index: 3;
+
+  width: 25.7%;
+  justify-content: flex-start;
+
+  overflow: visible;
+}
+
+
+/* =========================================================
+   TABLE HEADER
+   ========================================================= */
+
+.ignyte-comp-header-row {
+  min-height: 11.35rem;
+  align-items: flex-end;
+
+  border-bottom: 0.12rem solid rgba(132, 112, 58, 0.4);
+}
+
+
+/* Benefits header */
+.ignyte-comp-header-row .col-benefits {
+  align-self: stretch;
+  padding-top: 0;
+  padding-bottom: 3.2rem;
+}
+
+
+/* Highlighted Ignyte header */
+
+.ignyte-comp-header-row .col-ignyte {
+  position: relative;
+  align-self: stretch;
+  margin-top: -8rem;
+  padding: 0 2rem 2.6rem;
+  justify-content: center;
+  border-radius: 2rem 2rem 0 0;
+}
+
+
+/* Typical header */
+.ignyte-comp-header-row .col-typical {
+  position: relative;
+  z-index: 5;
+
+  align-self: stretch;
+
+  padding: 0 2rem 2.6rem;
+
+  justify-content: center;
+
+  overflow: visible;
+}
+
+
+/* =========================================================
+   BENEFITS TITLE
+   ========================================================= */
+
+.ignyte-benefits-title {
+  margin: 0;
+  color: var(--ignyte-gold);
+  font-size: 2.6rem;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.02rem;
+  position: relative;
+  top: 2rem;
+}
+
+
+/* =========================================================
+   IGNYTE BRAND
+   ========================================================= */
+
+.ignyte-brand-col-header {
+  margin: 0;
+  color: #ffffff;
+  font-size: 2.1rem;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.4rem;
+  text-transform: uppercase;
+  text-align: center;
+  position: relative;
+  top: 6rem;
+}
+
+
+/* =========================================================
+   TYPICAL PRODUCT HEADER
+   ========================================================= */
+
+.ignyte-typical-col-header {
+  margin: 0;
+  color: #ffffff;
+  font-size: 1.6rem;
+  font-weight: 400;
+  line-height: 1.4;
+  text-align: center;
+  position: relative;
+  top: 2rem;
+}
+
+
+/* =========================================================
+   FLOATING VIAL IMAGE
+   ========================================================= */
+
+.ignyte-header-visual {
+  position: absolute;
+
+  top: -17.4rem;
+  left: 50%;
+
+  width: 26rem;
+
+  transform: translateX(-50%);
+
+  pointer-events: none;
+}
+
+.ignyte-header-vials-img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+
+/* =========================================================
+   FLOATING TYPICAL BOTTLE
+   ========================================================= */
+
+.ignyte-header-visual-typical {
+  position: absolute;
+  top: -18.2rem;
+  left: 50%;
+  width: 14rem;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.ignyte-header-bottle-img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+
+/* =========================================================
+   FEATURE DOT
+   ========================================================= */
+
+.ignyte-comp-dot {
+  flex-shrink: 0;
+
+  margin-top: -0.1rem;
+
+  color: var(--ignyte-gold);
+
+  font-size: 2rem;
+  line-height: 1;
+}
+
+
+/* =========================================================
+   FEATURE NAME
+   ========================================================= */
+
+.ignyte-comp-feature-name {
+  color: #f5f5f5;
+  font-size: 1.7rem;
+  font-weight: 400;
+  line-height: 1.35;
+}
+
+
+/* =========================================================
+   IGNYTE TEXT
+   ========================================================= */
+
+.ignyte-comp-text-gold {
+  color: var(--ignyte-gold);
+  font-size: 1.7rem;
+  font-weight: 400;
+  line-height: 1.35;
+}
+
+
+/* =========================================================
+   TYPICAL PRODUCT TEXT
+   ========================================================= */
+
+.ignyte-comp-text-muted {
+  color: #999999;
+  font-size: 1.6rem;
+  font-weight: 400;
+  line-height: 1.35;
+}
+
+
+/* =========================================================
+   CHECK BADGE
+   ========================================================= */
+
+.ignyte-comp-badge.check {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex: 0 0 2.2rem;
+
+  width: 2.2rem;
+  height: 2.2rem;
+
+  border-radius: 50%;
+
+  background: #cc9e36;
+
+  box-shadow: 0 0 0.7rem rgba(204, 158, 54, 0.3);
+}
+
+
+/* =========================================================
+   CROSS BADGE
+   ========================================================= */
+
+.ignyte-comp-badge.cross {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 2.2rem;
+  width: 2.2rem;
+  height: 2.2rem;
+  border: 0.12rem solid #DB2B2B;
+  border-radius: 50%;
+  background: transparent;
+}
+
+
+/* =========================================================
+   LARGE DESKTOP
+   ========================================================= */
+
+@media (min-width: 1200px) {
+  .ignyte-comparison-section .container {
+    max-width: 129.8rem;
+  }
+}
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 1199px) {
+  .ignyte-comparison-section {
+    padding: 4rem 0 6rem;
+  }
+
+  .ignyte-comparison-h2 {
+    font-size: 4.6rem;
+  }
+
+  .ignyte-comparison-table-wrapper {
+    margin-top: 6rem;
+  }
+
+  .ignyte-comp-col {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+
+  .col-benefits {
+    width: 43%;
+  }
+
+  .col-ignyte {
+    width: 32%;
+  }
+
+  .col-typical {
+    width: 25%;
+  }
+
+  .ignyte-header-visual {
+    width: 23rem;
+    top: -14rem;
+  }
+
+  .ignyte-header-visual-typical {
+    width: 8rem;
+    top: -9rem;
+  }
+}
+
+
+/* =========================================================
+   MOBILE / SMALL TABLET
+   ========================================================= */
+
+@media (max-width: 991px) {
+  .ignyte-comparison-section {
+    padding: 5rem 0 6rem;
+  }
+
+  .ignyte-comparison-h2 {
+    font-size: 4rem;
+  }
+
+  .ignyte-comparison-sub {
+    font-size: 1.6rem;
+  }
+
+  .ignyte-comparison-table-wrapper {
+    margin-top: 0rem;
+    padding-top: 22rem;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .ignyte-comparison-table {
+    width: 90rem;
+    min-width: 90rem;
+  }
+
+  .ignyte-comp-col {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+
+  .ignyte-comp-header-row .col-ignyte {
+    margin-top: -6rem;
+    padding: 0 2rem 2.6rem;
+  }
+
+  .ignyte-header-visual {
+    top: -15rem;
+    width: 22rem;
+  }
+
+  .ignyte-header-visual-typical {
+    top: -15rem;
+    width: 12rem;
+  }
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 575px) {
+  .ignyte-comparison-section {
+    padding: 4rem 0 5rem;
+  }
+
+  .ignyte-comparison-sub {
+    max-width: 34rem;
+    font-size: 1.5rem;
+  }
+
+  .ignyte-comparison-table-wrapper {
+    margin-top: 0rem;
+    padding-top: 22rem;
+  }
+
+  .ignyte-comparison-table {
+    min-width: 82rem;
+  }
+
+  .ignyte-comp-header-row .col-ignyte {
+    margin-top: -6rem;
+  }
+
+  .ignyte-header-visual {
+    top: -15rem;
+    width: 21rem;
+  }
+
+  .ignyte-header-visual-typical {
+    top: -14rem;
+    width: 11rem;
+  }
+
+  .ignyte-comp-row {
+    min-height: 8rem;
+  }
+
+  .ignyte-comp-col {
+    padding: 1.5rem 1.4rem;
+    gap: 1rem;
+  }
+
+  .ignyte-benefits-title {
+    font-size: 2.2rem;
+  }
+
+  .ignyte-comp-feature-name {
+    font-size: 1.45rem;
+  }
+
+  .ignyte-comp-text-gold {
+    font-size: 1.4rem;
+  }
+
+  .ignyte-comp-text-muted {
+    font-size: 1.35rem;
+  }
+
+  .ignyte-brand-col-header {
+    font-size: 1.7rem;
+    letter-spacing: 0.4rem;
+  }
+
+  .ignyte-typical-col-header {
+    font-size: 1.4rem;
+  }
+}
+
+/* Custom Comparison Table Slider (Mobile & Tablet) */
+.ignyte-comparison-slider-container {
+  display: none;
+  width: 100%;
+  max-width: 90%;
+  margin: 2.8rem auto 0 auto;
+  padding: 0;
+}
+
+.ignyte-comparison-slider-track {
+  width: 100%;
+  height: 0.8rem;
+  background: #3B3835;
+  border-radius: 1rem;
+  position: relative;
+  cursor: pointer;
+  touch-action: none;
+}
+
+.ignyte-comparison-slider-thumb {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 56%;
+  background: var(--ignyte-gold);
+  border-radius: 1rem;
+  cursor: grab;
+  will-change: transform;
+  box-shadow: 0 0.2rem 0.8rem rgba(0, 0, 0, 0.4);
+}
+
+.ignyte-comparison-slider-thumb:active {
+  cursor: grabbing;
+}
+
+@media (max-width: 991px) {
+  .ignyte-comparison-slider-container {
+    display: block;
+  }
+
+  .ignyte-comparison-table-wrapper::-webkit-scrollbar {
+    display: none;
+  }
+
+  .ignyte-comparison-table-wrapper {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   A SMARTER APPROACH TO WEIGHT MANAGEMENT SECTION - STYLES
+   -------------------------------------------------------------------------- */
+.ignyte-smarter-section {
+  position: relative;
+  padding: 10rem 0 10rem 0;
+  background: url(../assets/images/approach_bg.png);
+  overflow: hidden;
+  background-repeat: no-repeat;
+  /* background-position: top center; */
+  background-size: cover;
+}
+
+/* Warm radial gold background lighting overlay */
+.ignyte-smarter-section::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: 15%;
+  transform: translateY(-50%);
+  width: 70rem;
+  height: 45rem;
+  background: radial-gradient(ellipse at center, rgba(197, 160, 89, 0.12) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.ignyte-smarter-h2 {
+  font-size: 5.3rem;
+  font-weight: 600;
+  line-height: 1.12;
+  color: var(--ignyte-text-muted);
+  margin-bottom: 2.5rem;
+}
+
+.ignyte-smarter-desc-p {
+  font-size: 1.7rem;
+  line-height: 1.6;
+  color: var(--ignyte-body-text);
+  font-weight: 300;
+  margin-bottom: 3.5rem;
+  max-width: 52rem;
+}
+
+/* Bullets List */
+.ignyte-smarter-bullets-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.8rem;
+  margin-bottom: 4.2rem;
+}
+
+.ignyte-smarter-bullet-item {
+  display: flex;
+  align-items: center;
+  gap: 1.4rem;
+}
+
+.ignyte-smarter-check-badge {
+  width: 2.2rem;
+  height: 2.2rem;
+  border-radius: 50%;
+  background: #CC9E36;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 0 0.8rem rgba(204, 158, 54, 0.4);
+}
+
+.ignyte-smarter-bullet-text {
+  font-size: 1.65rem;
+  font-weight: 400;
+  color: var(--ignyte-body-text);
+  line-height: 1.35;
+}
+
+.ignyte-smarter-cta-wrapper {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.2rem;
+}
+
+.ignyte-smarter-cta-wrapper .ignyte-btn-primary {
+  min-width: 25rem;
+  justify-content: center;
+  text-align: center;
+}
+
+.ignyte-smarter-microcopy {
+  font-size: 1.35rem;
+  color: #999999;
+  font-weight: 400;
+  letter-spacing: 0.02rem;
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* Visual Frame */
+.ignyte-smarter-img-frame {
+  width: 100%;
+  border-radius: 2.4rem;
+  overflow: hidden;
+  position: relative;
+  z-index: 2;
+  box-shadow: 0 2rem 5rem rgba(0, 0, 0, 0.85);
+  transition: transform 0.5s ease;
+}
+
+.ignyte-smarter-img-frame:hover {
+  transform: scale(1.02);
+}
+
+.ignyte-smarter-vials-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+  border-radius: 2.4rem;
+}
+
+/* Responsive Rules for Smarter Approach Section */
+@media (max-width: 1199px) {
+  .ignyte-smarter-h2 {
+    font-size: 4.2rem;
+  }
+}
+
+@media (max-width: 991px) {
+  .ignyte-smarter-section {
+    padding: 6rem 0 0 0;
+    background-image: none !important;
+    background-color: #090503;
+  }
+
+  .ignyte-smarter-section::before {
+    display: none !important;
+  }
+
+  .ignyte-smarter-content-col {
+    width: 100%;
+    max-width: 100%;
+    text-align: left;
+  }
+
+  .ignyte-smarter-h2 {
+    font-size: 3.8rem;
+    line-height: 1.12;
+    color: #FFFFFF;
+    margin-bottom: 2rem;
+    text-align: left;
+  }
+
+  .ignyte-smarter-desc-p {
+    font-size: 1.55rem;
+    line-height: 1.55;
+    color: #C6C6C6;
+    margin-bottom: 2.4rem;
+    text-align: left;
+  }
+
+  .ignyte-smarter-bullets-list {
+    gap: 1.4rem;
+    margin-bottom: 3.2rem;
+  }
+
+  .ignyte-smarter-bullet-item {
+    gap: 1.2rem;
+  }
+
+  .ignyte-smarter-bullet-text {
+    font-size: 1.48rem;
+    color: #EDEDED;
+    line-height: 1.35;
+  }
+
+  .ignyte-smarter-cta-wrapper {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+  }
+
+  .ignyte-smarter-cta-wrapper .ignyte-btn-primary {
+    width: 100%;
+    max-width: 48rem;
+    min-width: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 1.5rem 2rem;
+    font-size: 1.7rem;
+    font-weight: 700;
+    border-radius: 5rem;
+    box-shadow: 0 0.8rem 2.5rem rgba(204, 158, 54, 0.4);
+  }
+
+  .ignyte-smarter-microcopy {
+    font-size: 1.35rem;
+    color: #8C8C8C;
+    text-align: center;
+    white-space: normal;
+  }
+
+  .ignyte-smarter-visual-col {
+    padding: 0;
+    margin-top: 1.5rem;
+    overflow: hidden;
+    position: relative;
+    width: 100%;
+  }
+
+  .ignyte-smarter-mobile-img-wrap {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.4) 6%, rgba(0, 0, 0, 1) 18%, rgba(0, 0, 0, 1) 90%, transparent 100%);
+    mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.4) 6%, rgba(0, 0, 0, 1) 18%, rgba(0, 0, 0, 1) 90%, transparent 100%);
+  }
+
+  .ignyte-smarter-mobile-img-wrap::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 30%;
+    background: linear-gradient(to bottom, #090503 0%, rgba(9, 5, 3, 0.7) 40%, transparent 100%);
+    pointer-events: none;
+    z-index: 2;
+  }
+
+  .ignyte-smarter-mobile-img-wrap::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 18%;
+    background: linear-gradient(to top, #090503 0%, transparent 100%);
+    pointer-events: none;
+    z-index: 2;
+  }
+
+  .ignyte-smarter-mobile-img {
+    width: 100%;
+    height: 52rem;
+    object-fit: cover;
+    object-position: 73% bottom;
+    display: block;
+  }
+}
+
+@media (max-width: 575px) {
+  .ignyte-smarter-section {
+    padding: 4.5rem 0 0 0;
+  }
+
+  .ignyte-smarter-h2 {
+    font-size: 3.5rem;
+  }
+
+  .ignyte-smarter-desc-p {
+    font-size: 1.45rem;
+  }
+
+  .ignyte-smarter-bullet-text {
+    font-size: 1.42rem;
+  }
+
+  .ignyte-smarter-cta-wrapper .ignyte-btn-primary {
+    max-width: 100%;
+  }
+
+  .ignyte-smarter-mobile-img {
+    height: 46rem;
+    object-position: 93% bottom;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   HEAR FROM OUR HAPPY CLIENTS (TESTIMONIALS) SECTION - STYLES
+   -------------------------------------------------------------------------- */
+/* =========================================================
+   TESTIMONIAL SECTION
+   ========================================================= */
+
+.ignyte-testimonials-section {
+  position: relative;
+  padding: 8rem 0 8rem;
+  background: var(--ignyte-dark-bg);
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   TOP BADGE
+   ========================================================= */
+
+.ignyte-results-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 0.65rem 2rem;
+  border: 0.1rem solid rgba(255, 255, 255, 0.4);
+  border-radius: 5rem;
+  color: #ffffff;
+  font-size: 1.25rem;
+  font-weight: 500;
+  letter-spacing: 0.25rem;
+  line-height: 1;
+}
+
+.ignyte-badge-dot {
+  font-size: 1.4rem;
+  line-height: 1;
+  color: #ffffff;
+}
+
+
+/* =========================================================
+   HEADING
+   ========================================================= */
+
+.ignyte-testimonials-h2 {
+  margin: 1.6rem 0 0;
+  font-size: 5.4rem;
+  font-weight: 600;
+  line-height: 1.1;
+  color: var(--ignyte-text-muted);
+}
+
+.ignyte-gold-text {
+  color: #CC9E36;
+}
+
+
+/* =========================================================
+   SUBTITLE
+   ========================================================= */
+
+.ignyte-testimonials-sub {
+  max-width: 68rem;
+  margin-top: 1.6rem;
+  margin-bottom: 2.4rem !important;
+  font-size: 1.65rem;
+  line-height: 1.6;
+  color: #9E9E9E;
+  font-weight: 400;
+}
+
+
+/* =========================================================
+   TRUSTPILOT
+   ========================================================= */
+
+.ignyte-trustpilot-line {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  font-size: 1.65rem;
+  line-height: 1.4;
+  color: #E2E2E2;
+}
+
+.ignyte-trustpilot-brand {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 0.5rem;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 1.85rem;
+}
+
+
+/* =========================================================
+   SLIDER
+   ========================================================= */
+
+.ignyte-testi-slider-wrapper {
+  position: relative;
+  width: 100vw;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  margin-top: 4.3rem;
+  overflow: visible;
+}
+
+.ignyte-testi-slider-track {
+  display: flex;
+  align-items: stretch;
+  gap: 2.5rem;
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-top: 1rem;
+  padding-bottom: 2.4rem;
+  padding-left: calc((100vw - 1296px) / 2);
+  padding-right: calc((100vw - 1296px) / 2);
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  cursor: grab;
+  user-select: none;
+}
+
+.ignyte-testi-slider-track::-webkit-scrollbar {
+  display: none;
+}
+
+.ignyte-testi-slider-track.is-dragging {
+  cursor: grabbing;
+  scroll-behavior: auto;
+}
+
+
+/* =========================================================
+   TESTIMONIAL CARD
+   ========================================================= */
+
+.ignyte-testi-card {
+  flex: 0 0 41rem;
+  width: 41rem;
+  max-width: 41rem;
+  height: 48rem;
+  min-height: 48rem;
+  box-sizing: border-box;
+  background: linear-gradient(45deg, #0C0C0C 0%, #332A17 100%);
+  border: 0.12rem solid #312C24;
+  border-radius: 2.2rem;
+  padding: 2.8rem 2.8rem 2.4rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 1.6rem 3.5rem rgba(0, 0, 0, 0.45);
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.ignyte-testi-card:hover {
+  transform: translateY(-0.3rem);
+  border-color: rgba(204, 158, 54, 0.45);
+}
+
+
+/* =========================================================
+   CARD HEADER
+   ========================================================= */
+
+.ignyte-testi-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.ignyte-testi-author-name {
+  flex: 1;
+  min-width: 0;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #ffffff;
+}
+
+.ignyte-testi-weight-badge {
+  flex-shrink: 0;
+  padding: 0.6rem 1.6rem;
+  background: #CC9E36;
+  color: #16110A;
+  border-radius: 5rem;
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   BEFORE / AFTER IMAGES
+   ========================================================= */
+
+.ignyte-testi-images-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.4rem;
+  margin-bottom: 2rem;
+}
+
+.ignyte-testi-img-box {
+  position: relative;
+  width: 100%;
+  height: 21rem;
+  border-radius: 1.6rem;
+  overflow: hidden;
+}
+
+.ignyte-testi-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ignyte-testi-tag {
+  position: absolute;
+  left: 1.2rem;
+  bottom: 1.2rem;
+  padding: 0.5rem 1.6rem;
+  background: #ffffff;
+  color: #111111;
+  border-radius: 5rem;
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1;
+  box-shadow: 0 0.4rem 1rem rgba(0, 0, 0, 0.25);
+}
+
+
+/* =========================================================
+   QUOTE
+   ========================================================= */
+
+.ignyte-testi-quote-box {
+  position: relative;
+  flex: 1;
+  margin-bottom: 1.5rem;
+  min-height: 10rem;
+}
+
+.ignyte-testi-quote-icon {
+  display: inline-block;
+  margin-right: 1.2rem;
+  font-family: Georgia, serif;
+  line-height: 0.8;
+  color: #CC9E36;
+  vertical-align: top;
+  position: relative;
+  bottom: -0.4rem;
+}
+
+.ignyte-testi-quote-text {
+  display: inline;
+  margin: 0;
+  font-size: 1.45rem;
+  line-height: 1.6;
+  color: var(--ignyte-body-text);
+  font-weight: 400;
+}
+
+
+/* =========================================================
+   RATING
+   ========================================================= */
+
+.ignyte-testi-rating-line {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding-top: 1.2rem;
+  border-top: none;
+}
+
+.ignyte-testi-rating-score {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #929292;
+  margin-left: 0.4rem;
+}
+
+
+/* =========================================================
+   VIDEO CARD
+   ========================================================= */
+
+.ignyte-video-card {
+  padding: 2.8rem 2.8rem 2.4rem;
+  overflow: hidden;
+}
+
+.ignyte-testi-video-wrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 100%;
+  border-radius: 1.8rem;
+  overflow: hidden;
+  background: #11141A;
+}
+
+.ignyte-testi-video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+/* =========================================================
+   VIDEO OVERLAY
+   ========================================================= */
+
+.ignyte-video-overlay-top {
+  position: absolute;
+  top: 2.2rem;
+  left: 1.8rem;
+  z-index: 3;
+}
+
+.ignyte-video-gift-badge {
+  position: relative;
+  padding: 0.5rem 1rem;
+  background: #ff6a00;
+  color: #ffffff;
+  border-radius: 0.6rem;
+  font-size: 1.1rem;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: 0.05rem;
+}
+
+.ignyte-video-header-info {
+  position: absolute;
+  top: 11rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90%;
+  text-align: center;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.ignyte-video-bio-title {
+  color: #00D2D3;
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: 0.08rem;
+  margin-bottom: 0.3rem;
+  text-transform: uppercase;
+}
+
+.ignyte-video-sub-link {
+  color: #00D2D3;
+  font-size: 1.25rem;
+  font-weight: 500;
+  margin-bottom: 2.4rem;
+}
+
+.ignyte-video-caption-headline {
+  color: #FFFFFF;
+  font-size: 2.2rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-shadow: 0 0.2rem 1rem rgba(0, 0, 0, 0.9);
+}
+
+
+/* =========================================================
+   VIDEO ACTIONS
+   ========================================================= */
+
+.ignyte-video-actions-sidebar {
+  position: absolute;
+  right: 1.6rem;
+  bottom: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.6rem;
+  z-index: 4;
+}
+
+.ignyte-video-action-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 3.6rem;
+  height: 3.6rem;
+  padding: 0;
+  background: rgba(0, 0, 0, 0.4);
+  border-radius: 50%;
+  backdrop-filter: blur(0.6rem);
+  cursor: pointer;
+}
+
+.ignyte-video-action-btn svg {
+  width: 1.8rem;
+  height: 1.8rem;
+}
+
+.ignyte-video-action-count {
+  position: absolute;
+  margin-top: 4.2rem;
+  font-size: 1.1rem;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+
+/* =========================================================
+   VIDEO PLAY BUTTON
+   ========================================================= */
+
+.ignyte-video-play-btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 5.5rem;
+  height: 5.5rem;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.45);
+  border: 0.15rem solid rgba(255, 255, 255, 0.4);
+  border-radius: 50%;
+  z-index: 5;
+  cursor: pointer;
+  transition: transform 0.25s ease, background 0.25s ease;
+}
+
+.ignyte-video-play-btn:hover {
+  transform: translate(-50%, -50%) scale(1.08);
+  background: rgba(204, 158, 54, 0.85);
+}
+
+.ignyte-video-play-btn svg {
+  width: 2.2rem;
+  height: 2.2rem;
+}
+
+
+/* =========================================================
+   CUSTOM SLIDER CONTROLLER
+   ========================================================= */
+
+.ignyte-testi-scrollbar-wrapper {
+  width: 100%;
+  margin: 3.5rem 0 0 0 !important;
+  padding: 0;
+}
+
+.ignyte-testi-scrollbar-track {
+  position: relative;
+  width: 100%;
+  height: 0.6rem;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 1rem;
+  cursor: pointer;
+  overflow: visible;
+  touch-action: none;
+  user-select: none;
+}
+
+.ignyte-testi-scrollbar-thumb {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 38% !important;
+  height: 100%;
+  background: #CC9E36;
+  border-radius: 1rem;
+  box-shadow: 0 0 1rem rgba(204, 158, 54, 0.5);
+  transform: translateX(0);
+  transition: transform 0.25s ease;
+  cursor: grab;
+}
+
+.ignyte-testi-scrollbar-thumb.is-dragging {
+  cursor: grabbing;
+  transition: none;
+}
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 1199px) {
+
+  .ignyte-testimonials-section {
+    padding-top: 6rem;
+  }
+
+  .ignyte-testimonials-h2 {
+    font-size: 4.2rem;
+  }
+
+  .ignyte-testi-card {
+    flex: 0 0 37rem;
+    width: 37rem;
+    max-width: 37rem;
+    height: 46rem;
+    min-height: 46rem;
+    padding: 2.4rem;
+  }
+
+  .ignyte-testi-img-box {
+    height: 19rem;
+  }
+}
+
+
+/* =========================================================
+   MOBILE / TABLET
+   ========================================================= */
+
+@media (max-width: 991px) {
+
+  .ignyte-testimonials-section {
+    padding: 6rem 0 7rem;
+  }
+
+  .ignyte-testimonials-h2 {
+    font-size: 3.8rem;
+  }
+
+  .ignyte-testimonials-sub {
+    font-size: 1.55rem;
+    max-width: 48rem;
+  }
+
+  .ignyte-testi-slider-wrapper {
+    margin-top: 3.5rem;
+  }
+
+  .ignyte-testi-slider-track {
+    padding-left: 2rem;
+    padding-right: 2rem;
+    gap: 2rem;
+  }
+
+  .ignyte-testi-card {
+    flex: 0 0 36rem;
+    width: 36rem;
+    max-width: 36rem;
+    height: auto;
+    min-height: auto;
+    padding: 2.4rem;
+  }
+
+  .ignyte-testi-img-box {
+    height: auto;
+    aspect-ratio: 1 / 1.15;
+  }
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+  .ignyte-testimonials-section {
+    padding: 5.5rem 0 6.5rem;
+  }
+
+  .ignyte-results-badge {
+    font-size: 1.2rem;
+    padding: 0.65rem 1.8rem;
+    letter-spacing: 0.2rem;
+  }
+
+  .ignyte-testimonials-h2 {
+    font-size: 3.8rem;
+    line-height: 1.15;
+    color: #FFFFFF;
+    margin: 1.6rem 0 0;
+    text-align: center;
+  }
+
+  .ignyte-testimonials-sub {
+    font-size: 1.45rem;
+    line-height: 1.5;
+    max-width: 34rem;
+    margin: 1.6rem auto 2.2rem !important;
+    text-align: center;
+    padding: 0 1rem;
+  }
+
+  .ignyte-trustpilot-line {
+    font-size: 1.45rem;
+    color: #EDEDED;
+    text-align: center;
+    margin-bottom: 3.5rem;
+    padding: 0 1rem;
+    justify-content: center;
+  }
+
+  .ignyte-testi-slider-wrapper {
+    margin-top: 0;
+  }
+
+  .ignyte-testi-slider-track {
+    padding-left: 1.8rem;
+    padding-right: 1.8rem;
+    gap: 1.6rem;
+    padding-bottom: 1rem;
+  }
+
+  .ignyte-testi-card {
+    flex: 0 0 calc(100vw - 3.6rem);
+    width: calc(100vw - 3.6rem);
+    max-width: 38rem;
+    height: auto;
+    min-height: auto;
+    padding: 2.6rem 2.2rem 2.4rem;
+    background: #191612;
+    border: 0.12rem solid #2E281F;
+    border-radius: 2.4rem;
+    box-shadow: 0 1.5rem 4rem rgba(0, 0, 0, 0.6);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+  }
+
+  .ignyte-testi-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 2rem;
+  }
+
+  .ignyte-testi-author-name {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #FFFFFF;
+  }
+
+  .ignyte-testi-weight-badge {
+    font-size: 1.3rem;
+    font-weight: 700;
+    padding: 0.55rem 1.4rem;
+    background: #CC9E36;
+    color: #110D07;
+    border-radius: 5rem;
+  }
+
+  .ignyte-testi-images-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.2rem;
+    margin-bottom: 2.2rem;
+  }
+
+  .ignyte-testi-img-box {
+    position: relative;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1.15;
+    border-radius: 1.6rem;
+    overflow: hidden;
+  }
+
+  .ignyte-testi-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .ignyte-testi-tag {
+    position: absolute;
+    left: 1rem;
+    bottom: 1rem;
+    padding: 0.45rem 1.4rem;
+    background: #FFFFFF;
+    color: #111111;
+    border-radius: 5rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+    box-shadow: 0 0.2rem 0.6rem rgba(0, 0, 0, 0.3);
+  }
+
+  .ignyte-testi-quote-box {
+    margin-bottom: 1.8rem;
+    min-height: auto;
+    flex: none;
+  }
+
+  .ignyte-testi-quote-icon {
+    display: inline;
+    margin-right: 0.6rem;
+    vertical-align: top;
+  }
+
+  .ignyte-testi-quote-icon-img {
+    width: 1.4rem;
+    height: auto;
+    display: inline-block;
+    vertical-align: -0.1rem;
+  }
+
+  .ignyte-testi-quote-text {
+    font-size: 1.45rem;
+    line-height: 1.55;
+    color: #9E968A;
+    font-weight: 400;
+  }
+
+  .ignyte-testi-rating-line {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding-top: 0;
+    margin-top: auto;
+  }
+
+  .ignyte-testi-rating-line img {
+    width: 1.5rem;
+    height: 1.5rem;
+  }
+
+  .ignyte-testi-rating-score {
+    font-size: 1.45rem;
+    font-weight: 600;
+    color: #BDB6AA;
+    margin-left: 0.6rem;
+  }
+
+  .ignyte-video-card {
+    height: 48rem;
+    min-height: 48rem;
+    padding: 1.5rem;
+  }
+
+  .ignyte-testi-scrollbar-wrapper {
+    width: 100%;
+    max-width: 90%;
+    margin: 2.8rem auto 0 auto !important;
+    padding: 0;
+  }
+
+  .ignyte-testi-scrollbar-track {
+    height: 0.8rem;
+    background: #3B3835;
+    border-radius: 1rem;
+  }
+
+  .ignyte-testi-scrollbar-thumb {
+    width: 45% !important;
+    height: 100%;
+    background: #CC9E36;
+    border-radius: 1rem;
+  }
+}
+
+@media (max-width: 575px) {
+  .ignyte-testimonials-h2 {
+    font-size: 3.5rem;
+  }
+
+  .ignyte-testi-card {
+    padding: 2.2rem 1.8rem 2rem;
+  }
+}
+
+
+/* --------------------------------------------------------------------------
+   STILL HAVE QUESTIONS (FAQ) SECTION - STYLES
+   -------------------------------------------------------------------------- */
+.ignyte-faq-section {
+  position: relative;
+  padding: 0 0 9rem;
+  background: var(--ignyte-dark-bg);
+  overflow: hidden;
+}
+
+.ignyte-faq-h2 {
+  margin: 1.2rem 0 0;
+  font-size: 5.3rem;
+  font-weight: 600;
+  line-height: 1.1;
+  color: var(--ignyte-text-muted);
+}
+
+.ignyte-faq-sub {
+  font-size: 1.6rem;
+  line-height: 1.5;
+  color: #999999;
+  font-weight: 400;
+  margin-top: 1.2rem;
+  margin-bottom: 2.5rem;
+}
+
+/* ACCORDION */
+.ignyte-faq-accordion {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.ignyte-faq-item {
+  background: linear-gradient(45deg, #0C0C0C 0%, #332A17 100%);
+  border: 0.12rem solid #312C24;
+  border-radius: 1.6rem;
+  overflow: hidden;
+  transition: border-color 0.3s ease, background 0.3s ease;
+}
+
+.ignyte-faq-item.is-active,
+.ignyte-faq-item:hover {
+  border-color: rgba(204, 158, 54, 0.45);
+}
+
+.ignyte-faq-button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 2.2rem 2.5rem;
+  background: transparent;
+  border: none;
+  color: #FFFFFF;
+  font-size: 1.8rem;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  outline: none;
+  box-shadow: none;
+  transition: color 0.25s ease;
+}
+
+.ignyte-faq-button.collapsed {
+  color: #E2E2E2;
+}
+
+.ignyte-faq-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 1.5rem;
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+}
+
+.ignyte-faq-button.collapsed .ignyte-faq-icon {
+  transform: rotate(0deg);
+}
+
+.ignyte-faq-button:not(.collapsed) .ignyte-faq-icon {
+  transform: rotate(180deg);
+}
+
+.ignyte-faq-body {
+  padding: 0 2.5rem 2.2rem;
+  font-size: 1.6rem;
+  line-height: 1.65;
+  color: #929292;
+  font-weight: 400;
+}
+
+/* RIGHT COLUMN DOCTOR IMAGE & BADGE */
+.ignyte-faq-image-wrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 52rem;
+  border-radius: 2.4rem;
+  overflow: hidden;
+  box-shadow: 0 2rem 4rem rgba(0, 0, 0, 0.5);
+}
+
+.ignyte-faq-img {
+  display: block;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.ignyte-faq-floating-badge {
+  position: absolute;
+  left: 2.4rem;
+  right: 2.4rem;
+  bottom: 7.8rem;
+  padding: 2.4rem;
+  background: #22222226;
+  backdrop-filter: blur(1.4rem);
+  -webkit-backdrop-filter: blur(1.4rem);
+  border-radius: 2rem;
+  box-shadow: 0 1.5rem 3rem rgba(0, 0, 0, 0.5);
+  max-width: 30rem;
+}
+
+.ignyte-faq-icon-circle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 5rem;
+  height: 5rem;
+  background: #CC9E36;
+  border-radius: 50%;
+  margin-bottom: 1.4rem;
+  box-shadow: 0 0.6rem 1.5rem rgba(204, 158, 54, 0.4);
+}
+
+.ignyte-faq-badge-title {
+  margin: 0 0 0.6rem;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #FFFFFF;
+}
+
+.ignyte-faq-badge-desc {
+  margin: 0;
+  font-size: 1.6rem;
+  line-height: 1.5;
+  color: #CCCCCC;
+}
+
+
+/* --------------------------------------------------------------------------
+   FOOTER SECTION - STYLES
+   -------------------------------------------------------------------------- */
+.ignyte-footer {
+  position: relative;
+  padding: 8rem 0 3.5rem;
+  background: #2D2414;
+  border-top: none;
+  color: #A39B8E;
+  overflow: hidden;
+}
+
+.ignyte-footer-logo {
+  max-width: 17rem;
+  height: auto;
+}
+
+.ignyte-footer-heading {
+  margin-bottom: 1.6rem;
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #FFFFFF;
+}
+
+.ignyte-footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.ignyte-footer-links a {
+  color: var(--ignyte-text-muted);
+  font-size: 1.5rem;
+  font-weight: 400;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.ignyte-footer-links a:hover {
+  color: #CC9E36;
+}
+
+.ignyte-footer-disclaimer-wrapper {
+  margin-top: 2.5rem;
+}
+
+.ignyte-footer-disclaimer {
+  font-size: 1.4rem;
+  line-height: 1.8;
+  color: #C5C5C5;
+  font-weight: 400;
+  margin: 0;
+}
+
+.ignyte-gold-disclaimer {
+  color: #CC9E36;
+  font-weight: 700;
+}
+
+.ignyte-seal-badge {
+  width: 9.5rem;
+  height: 9.5rem;
+  object-fit: contain;
+  filter: drop-shadow(0 0.5rem 1.2rem rgba(0, 0, 0, 0.4));
+  transition: transform 0.3s ease;
+}
+
+.ignyte-seal-badge:hover {
+  transform: scale(1.06);
+}
+
+.ignyte-footer-copyright {
+  font-size: 1.45rem;
+  color: #C8BFB0;
+  font-weight: 400;
+}
+
+.ignyte-footer-copyright strong {
+  font-weight: 700;
+}
+
+
+/* RESPONSIVE MEDIA QUERIES FOR FAQ & FOOTER */
+@media (max-width: 991px) {
+  .ignyte-faq-h2 {
+    font-size: 3.6rem;
+  }
+
+  .ignyte-faq-image-wrapper {
+    min-height: 42rem;
+  }
+
+  .ignyte-faq-img {
+    min-height: 42rem;
+  }
+
+  .ignyte-faq-floating-badge {
+    left: 1.6rem;
+    right: 1.6rem;
+    bottom: 1.8rem;
+    padding: 1.8rem;
+  }
+
+  .ignyte-footer {
+    padding: 6rem 0 3.5rem;
+    background: #1F190F;
+  }
+
+  .ignyte-footer-top-brand .ignyte-footer-logo {
+    max-width: 14rem;
+  }
+
+  .ignyte-footer-heading {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #FFFFFF;
+    margin-bottom: 1.4rem;
+  }
+
+  .ignyte-footer-links {
+    gap: 1.1rem;
+  }
+
+  .ignyte-footer-links a {
+    font-size: 1.42rem;
+    color: #A69E93;
+    line-height: 1.4;
+  }
+
+  .ignyte-footer-block-popular,
+  .ignyte-footer-block-question {
+    margin-bottom: 3.5rem;
+  }
+
+  .ignyte-footer-seals-mobile {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+    margin-top: 2.8rem;
+  }
+
+  .ignyte-footer-seals-mobile .ignyte-seal-badge {
+    width: 7.2rem;
+    height: 7.2rem;
+  }
+
+  .ignyte-footer-disclaimer {
+    font-size: 1.25rem;
+    line-height: 1.6;
+    color: #8C847A;
+    text-align: left;
+  }
+
+  .ignyte-footer-section-divider-line {
+    border-top: 0.1rem solid rgba(204, 158, 54, 0.2);
+    margin: auto;
+  }
+
+  .ignyte-footer-copyright {
+    font-size: 1.35rem;
+    color: #8C847A;
+  }
+}
+
+@media (max-width: 575px) {
+  .ignyte-faq-h2 {
+    font-size: 2.8rem;
+  }
+
+  .ignyte-faq-sub {
+    font-size: 1.35rem;
+  }
+
+  .ignyte-faq-button {
+    font-size: 1.5rem;
+    padding: 1.6rem;
+  }
+
+  .ignyte-faq-body {
+    padding: 0 1.6rem 1.6rem;
+    font-size: 1.35rem;
+  }
+
+  .ignyte-faq-image-wrapper {
+    min-height: 36rem;
+  }
+
+  .ignyte-faq-img {
+    min-height: 36rem;
+  }
+
+  .ignyte-faq-badge-title {
+    font-size: 1.6rem;
+  }
+
+  .ignyte-faq-badge-desc {
+    font-size: 1.25rem;
+  }
+
+  .ignyte-footer {
+    padding: 5.5rem 0 3rem;
+  }
+
+  .ignyte-footer-top-brand .ignyte-footer-logo {
+    max-width: 13rem;
+  }
+
+  .ignyte-footer-heading {
+    font-size: 1.7rem;
+  }
+
+  .ignyte-footer-links a {
+    font-size: 1.35rem;
+  }
+
+  .ignyte-footer-seals-mobile .ignyte-seal-badge {
+    width: 6.5rem;
+    height: 6.5rem;
+  }
+
+  .ignyte-footer-disclaimer {
+    font-size: 1.2rem;
+    line-height: 1.55;
+  }
+}
+
+/* ==========================================================================
+   SEMAGLUTIDE PRODUCT DETAIL SHOWCASE SECTION
+   ========================================================================== */
+.ignyte-hero-wrapper.ignyte-semaglutide-hero {
+  background-image:
+    linear-gradient(to bottom,
+      rgba(9, 5, 3, 0) 0%,
+      rgba(9, 5, 3, 0) 35%,
+      rgba(9, 5, 3, 0.4) 55%,
+      rgba(9, 5, 3, 0.85) 75%,
+      #090503 100%),
+    url(../assets/images/hero-bg.png);
+  background-position: center top;
+  background-size: 100% auto;
+  background-repeat: no-repeat;
+  background-color: var(--ignyte-dark-bg);
+  min-height: auto;
+}
+
+.ignyte-prod-showcase-section {
+  position: relative;
+  padding: 3rem 0 10rem;
+}
+
+/* Background Atmosphere & Decorative Gradients */
+.ignyte-prod-bg-glow {
+  position: absolute;
+  top: 15%;
+  right: -10%;
+  width: 75rem;
+  height: 75rem;
+  background: radial-gradient(circle, rgba(204, 158, 54, 0.08) 0%, rgba(9, 5, 3, 0) 70%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.ignyte-prod-bg-glow-left {
+  position: absolute;
+  bottom: 10%;
+  left: -15%;
+  width: 60rem;
+  height: 60rem;
+  background: radial-gradient(circle, rgba(204, 158, 54, 0.06) 0%, rgba(9, 5, 3, 0) 70%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.ignyte-prod-showcase-wrapper {
+  position: relative;
+  z-index: 2;
+}
+
+/* --------------------------------------------------------------------------
+   LEFT COLUMN: PRODUCT GALLERY SHOWCASE (BOOTSTRAP 5 CAROUSEL)
+   -------------------------------------------------------------------------- */
+.ignyte-prod-gallery-wrap {
+  width: 100%;
+  position: sticky;
+  top: 3rem;
+  z-index: 10;
+}
+
+.ignyte-prod-carousel {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+}
+
+/* Vertical Thumbnail Strip / Carousel Indicators */
+.ignyte-prod-carousel .carousel-indicators.ignyte-prod-thumbs-list {
+  position: static;
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+  width: 9rem;
+  flex-shrink: 0;
+  margin: 0;
+  padding: 0;
+  z-index: auto;
+  justify-content: flex-start;
+}
+
+.ignyte-prod-carousel .carousel-indicators [data-bs-target].ignyte-prod-thumb-item,
+.ignyte-prod-thumb-item {
+  box-sizing: border-box;
+  flex: none;
+  width: 9rem;
+  height: 9rem;
+  border-radius: 1rem;
+  overflow: hidden;
+  border: 0.15rem solid rgba(255, 255, 255, 0.18);
+  background: rgba(20, 16, 12, 0.9);
+  background-clip: border-box;
+  cursor: pointer;
+  padding: 0;
+  margin: 0;
+  text-indent: 0;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  position: relative;
+  opacity: 0.65;
+}
+
+.ignyte-prod-thumb-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.ignyte-prod-carousel .carousel-indicators [data-bs-target].ignyte-prod-thumb-item.active,
+.ignyte-prod-thumb-item.is-active,
+.ignyte-prod-thumb-item.active {
+  opacity: 1;
+  border-color: #FFFFFF;
+}
+
+/* Main Showcase Large Image Container / Carousel Inner */
+.ignyte-prod-main-img-card.carousel-inner,
+.ignyte-prod-main-img-card {
+  position: relative;
+  flex: 1;
+  border-radius: 2.8rem;
+  overflow: hidden;
+  background: #14100C;
+  border: 0.12rem solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 2.5rem 6rem rgba(0, 0, 0, 0.75), 0 0 4rem rgba(204, 158, 54, 0.08);
+  aspect-ratio: 1 / 1;
+}
+
+.ignyte-prod-main-img-card .carousel-item {
+  height: 100%;
+  aspect-ratio: 1 / 1;
+  transition: transform 0.6s ease-in-out;
+}
+
+.ignyte-prod-main-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* --------------------------------------------------------------------------
+   RIGHT COLUMN: PRODUCT DETAILS & PURCHASING
+   -------------------------------------------------------------------------- */
+.ignyte-prod-info-col {
+  padding-left: 5rem;
+}
+
+/* Main Headline */
+.ignyte-prod-title {
+  font-size: 5.3rem;
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--ignyte-text-muted);
+  margin-bottom: 1.8rem;
+}
+
+.ignyte-gold-title-highlight {
+  color: var(--ignyte-gold);
+  display: inline-block;
+}
+
+/* Rating & Stock Status Row */
+.ignyte-prod-meta-row {
+  display: block;
+  margin-bottom: 2.2rem;
+}
+
+.ignyte-prod-rating-block {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.ignyte-prod-stars {
+  color: #CC9E36;
+  font-size: 1.5rem;
+  display: flex;
+  gap: 0.3rem;
+}
+
+.ignyte-prod-reviews-text {
+  font-size: 1.5rem;
+  color: #F4F4F4;
+  font-weight: 400;
+}
+
+.ignyte-prod-stock-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #FFFFFF;
+}
+
+.ignyte-prod-stock-dot {
+  width: 0.85rem;
+  height: 0.85rem;
+  background-color: #22C55E;
+  border-radius: 50%;
+  display: inline-block;
+  box-shadow: 0 0 0.8rem #22C55E;
+}
+
+/* Paragraph Description */
+.ignyte-prod-description {
+  font-size: 1.8rem;
+  line-height: 1.65;
+  color: var(--ignyte-body-text);
+  font-weight: 300;
+  margin-bottom: 3rem;
+}
+
+/* --------------------------------------------------------------------------
+   PRICING & BENEFITS CARD
+   -------------------------------------------------------------------------- */
+.ignyte-prod-pricing-card {
+  background: linear-gradient(45deg, #0C0C0C 0%, #332A17 100%);
+  border: 0.12rem solid #312C24;
+  border-radius: 2.2rem;
+  padding: 2.6rem 2.8rem;
+  margin-bottom: 2.5rem;
+  box-shadow: 0 1.5rem 3.5rem rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(1.5rem);
+  -webkit-backdrop-filter: blur(1.5rem);
+}
+
+.ignyte-prod-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2.4rem;
+  margin-bottom: 2.4rem;
+}
+
+.ignyte-prod-price-col {
+  flex: 1;
+}
+
+.ignyte-prod-price-label {
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: 0.14rem;
+  text-transform: uppercase;
+  color: var(--ignyte-text-muted);
+  margin-bottom: 0.6rem;
+}
+
+.ignyte-prod-price-main {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  line-height: 1;
+  margin-bottom: 0.8rem;
+}
+
+.ignyte-prod-price-val {
+  font-size: 4rem;
+  font-weight: 700;
+  color: #FFFFFF;
+}
+
+.ignyte-prod-price-period {
+  font-size: 1.7rem;
+  font-weight: 600;
+  color: var(--ignyte-gold);
+}
+
+.ignyte-prod-price-subtext {
+  font-size: 1.4rem;
+  color: #C6C6C6;
+  line-height: 1.35;
+  margin-top: 2rem;
+}
+
+.ignyte-prod-card-divider {
+  width: 0.1rem;
+  align-self: stretch;
+  background: #97886f61;
+  flex-shrink: 0;
+}
+
+.ignyte-prod-features-col {
+  flex: 1.2;
+}
+
+.ignyte-prod-features-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.ignyte-prod-feature-item {
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: #C6C6C6;
+}
+
+.ignyte-prod-check-icon {
+  color: #CC9E36;
+  font-size: 1.7rem;
+  font-weight: 700;
+  flex-shrink: 0;
+  display: inline-flex;
+}
+
+/* CTA Action Button */
+.ignyte-btn-qualify {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.6rem 2.4rem;
+  border-radius: 5rem;
+  letter-spacing: -2%;
+  background: var(--ignyte-btn-gold-bg);
+  color: #0E0B07;
+  font-size: 2rem;
+  font-weight: 900;
+  border: none;
+  box-shadow: 0 1rem 3rem rgba(204, 158, 54, 0.4);
+  cursor: pointer;
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  text-decoration: none;
+}
+
+.ignyte-btn-qualify:hover {
+  transform: translateY(-0.25rem);
+  box-shadow: 0 1.2rem 3.6rem rgba(228, 216, 122, 0.55);
+  color: #000000;
+}
+
+/* --------------------------------------------------------------------------
+   FAQ ACCORDION LIST
+   -------------------------------------------------------------------------- */
+.ignyte-prod-accordion-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+}
+
+.ignyte-prod-acc-item {
+  background: linear-gradient(45deg, #0C0C0C 0%, #332A17 100%);
+  border: 0.12rem solid #312C24;
+  border-radius: 1.8rem;
+  overflow: hidden;
+  transition: border-color 0.3s ease, background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.ignyte-prod-acc-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 2rem 2.4rem;
+  background: transparent;
+  border: none;
+  color: var(--ignyte-text-muted);
+  font-size: 1.8rem;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  outline: none;
+  box-shadow: none;
+  gap: 1.5rem;
+  transition: color 0.25s ease;
+}
+
+.ignyte-prod-acc-btn.collapsed {
+  color: #E2DDD5;
+}
+
+.ignyte-prod-acc-icon {
+  width: 3.4rem;
+  height: 3.4rem;
+  border-radius: 50%;
+  background: #CC9E36;
+  color: #100C07;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+  font-weight: 900;
+  flex-shrink: 0;
+  transition: all 0.3s ease;
+  box-shadow: 0 0.4rem 1rem rgba(204, 158, 54, 0.3);
+}
+
+.bi::before,
+[class*=" bi-"]::before,
+[class^=bi-]::before {
+  vertical-align: -0.160em !important;
+}
+
+.ignyte-prod-acc-btn:hover .ignyte-prod-acc-icon {
+  transform: scale(1.08);
+  background: #E2BA55;
+}
+
+.ignyte-prod-acc-body {
+  padding: 0 2.4rem 2.2rem;
+  font-size: 1.6rem;
+  line-height: 1.65;
+  color: #C6C6C6;
+  font-weight: 400;
+}
+
+/* --------------------------------------------------------------------------
+   RESPONSIVE MEDIA QUERIES FOR PRODUCT SHOWCASE
+   -------------------------------------------------------------------------- */
+@media (max-width: 1199px) {
+  .ignyte-prod-title {
+    font-size: 4rem;
+  }
+
+  .ignyte-prod-price-val {
+    font-size: 3.4rem;
+  }
+}
+
+@media (max-width: 991px) {
+  .ignyte-prod-gallery-wrap {
+    position: static;
+    top: auto;
+  }
+
+  .ignyte-prod-info-col {
+    padding-left: 0;
+    margin-top: 4.5rem;
+  }
+
+  .ignyte-prod-title {
+    font-size: 3.6rem;
+  }
+
+  .ignyte-prod-carousel .carousel-indicators.ignyte-prod-thumbs-list,
+  .ignyte-prod-thumbs-list {
+    width: 8rem;
+  }
+
+  .ignyte-prod-carousel .carousel-indicators [data-bs-target].ignyte-prod-thumb-item,
+  .ignyte-prod-thumb-item {
+    width: 8rem;
+    height: 8rem;
+  }
+}
+
+@media (max-width: 767px) {
+  .ignyte-hero-wrapper.ignyte-semaglutide-hero {
+    background-size: cover;
+    background-position: center top;
+    background-image:
+      linear-gradient(to bottom,
+        rgba(9, 5, 3, 0) 0%,
+        rgba(9, 5, 3, 0) 25%,
+        rgba(9, 5, 3, 0.5) 55%,
+        rgba(9, 5, 3, 0.92) 80%,
+        #090503 100%),
+      url(../assets/images/hero-bg.png);
+  }
+
+  .ignyte-prod-carousel,
+  .ignyte-prod-gallery-wrap {
+    flex-direction: column-reverse;
+  }
+
+  .ignyte-prod-carousel .carousel-indicators.ignyte-prod-thumbs-list,
+  .ignyte-prod-thumbs-list {
+    flex-direction: row;
+    width: 100%;
+    overflow-x: auto;
+    padding-bottom: 0.6rem;
+    gap: 1.2rem;
+  }
+
+  .ignyte-prod-carousel .carousel-indicators [data-bs-target].ignyte-prod-thumb-item,
+  .ignyte-prod-thumb-item {
+    width: 7.5rem;
+    height: 7.5rem;
+    flex-shrink: 0;
+  }
+
+  .ignyte-prod-card-top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2rem;
+  }
+
+  .ignyte-prod-card-divider {
+    width: 100%;
+    height: 0.1rem;
+    min-height: 0.1rem;
+  }
+
+  .ignyte-prod-title {
+    font-size: 3rem;
+  }
+
+  .ignyte-prod-pricing-card {
+    padding: 2rem;
+  }
+
+  .ignyte-prod-acc-btn {
+    padding: 1.6rem 1.8rem;
+    font-size: 1.55rem;
+  }
+
+  .ignyte-prod-acc-body {
+    padding: 0 1.8rem 1.8rem;
+    font-size: 1.4rem;
+  }
+
+  .ignyte-prod-acc-icon {
+    width: 2.8rem;
+    height: 2.8rem;
+    font-size: 1.6rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .ignyte-prod-title {
+    font-size: 2.6rem;
+  }
+
+  .ignyte-prod-meta-row {
+    gap: 1.6rem;
+  }
+
+  .ignyte-prod-thumb-item {
+    width: 6.5rem;
+    height: 6.5rem;
+  }
+}
+
+/* ==========================================================================
+   SEMAGLUTIDE BENEFITS SECTION
+   ========================================================================== */
+.ignyte-semaglutide-benefits {
+  position: relative;
+  background: var(--ignyte-dark-bg);
+  padding: 4rem 0 8rem;
+  overflow: hidden;
+}
+
+/* Background Atmosphere & Grid Overlay */
+.ignyte-benefits-bg-grid {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 8.333% 100%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.ignyte-benefits-glow {
+  position: absolute;
+  top: 52%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 65rem;
+  height: 65rem;
+  background: radial-gradient(circle, rgba(204, 158, 54, 0.16) 0%, rgba(9, 5, 3, 0) 70%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.ignyte-benefits-header {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  margin-bottom: 3.5rem;
+}
+
+.ignyte-benefits-h2 {
+  font-size: 5.3rem;
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--ignyte-text-muted);
+  margin-top: 1.8rem;
+}
+
+/* Feature Columns */
+.ignyte-benefits-col {
+  display: flex;
+  flex-direction: column;
+  gap: 5.5rem;
+  position: relative;
+  z-index: 2;
+}
+
+.ignyte-benefit-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 2rem;
+}
+
+.ignyte-benefit-icon-box {
+  width: 6rem;
+  height: 6rem;
+  border-radius: 50%;
+  background: #312C24;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ignyte-gold);
+  font-size: 2.2rem;
+  flex-shrink: 0;
+  /* box-shadow: 0 0.6rem 1.8rem rgba(0, 0, 0, 0.6); */
+  transition: all 0.3s ease;
+}
+
+.ignyte-benefit-content {
+  flex: 1;
+}
+
+.ignyte-benefit-title {
+  font-size: 2.1rem;
+  font-weight: 600;
+  color: #FFFFFF;
+  margin-bottom: 0.8rem;
+  line-height: 1.25;
+}
+
+.ignyte-benefit-desc {
+  font-size: 1.6rem;
+  line-height: 1.55;
+  color: var(--ignyte-body-text);
+  font-weight: 300;
+  margin: 0;
+}
+
+/* Center Visual Vials (Two Separate Vials with Golden Glow) */
+.ignyte-benefits-center-visual {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 48rem;
+}
+
+.ignyte-benefits-vials-glow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 43rem;
+  height: 44rem;
+  background: radial-gradient(circle, rgba(204, 158, 54, 0.32) 0%, rgba(204, 158, 54, 0.1) 45%, rgba(9, 5, 3, 0) 70%);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 1;
+  filter: blur(2.5rem);
+}
+
+.ignyte-benefits-vials-wrap {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.ignyte-vial-item {
+  position: relative;
+  width: 16rem;
+  flex-shrink: 0;
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  top: 5rem;
+}
+
+/* Individual Golden Glow Behind Each Vial */
+.ignyte-vial-glow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 22rem;
+  height: 28rem;
+  background: radial-gradient(ellipse, rgba(204, 158, 54, 0.38) 0%, rgba(204, 158, 54, 0.14) 48%, rgba(9, 5, 3, 0) 75%);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: -1;
+  filter: blur(2.8rem);
+}
+
+.ignyte-benefits-single-vial {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+/* Left Vial (Semaglutide) */
+.ignyte-vial-semaglutide {
+  transform: rotate(-20deg) translateX(-1rem) translateY(-1rem);
+  z-index: 3;
+}
+
+/* Right Vial (Tirzepatide) */
+.ignyte-vial-tirzepatide {
+  transform: rotate(14deg) translateX(-2rem) translateY(-4.8rem);
+  z-index: 2;
+}
+
+/* Bottom CTA Area */
+.ignyte-benefits-cta-wrap {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  margin-top: 6rem;
+}
+
+.ignyte-btn-benefits-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.4rem 13.5rem;
+  border-radius: 5rem;
+  background: var(--ignyte-btn-gold-bg);
+  color: #0E0B07;
+  font-size: 1.8rem;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 0.8rem 3rem rgba(204, 158, 54, 0.45);
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  text-decoration: none;
+}
+
+.ignyte-btn-benefits-cta:hover {
+  transform: translateY(-0.3rem);
+  box-shadow: 0 1.2rem 4rem rgba(228, 216, 122, 0.6);
+  color: #000000;
+}
+
+.ignyte-benefits-subinfo {
+  margin-top: 1.2rem;
+  font-size: 1.35rem;
+  color: #99938B;
+  font-weight: 400;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.ignyte-benefits-subinfo span.dot {
+  display: inline-block;
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 50%;
+  background: #99938B;
+}
+
+/* Responsive Styles for Benefits Section */
+@media (max-width: 1199px) {
+  .ignyte-benefits-h2 {
+    font-size: 4.4rem;
+  }
+
+  .ignyte-vial-item {
+    width: 20rem;
+  }
+
+  .ignyte-vial-semaglutide {
+    transform: rotate(-12deg) translateX(2.4rem) translateY(-0.8rem);
+  }
+
+  .ignyte-vial-tirzepatide {
+    transform: rotate(8deg) translateX(-2.4rem) translateY(1rem);
+  }
+}
+
+@media (max-width: 991px) {
+  .ignyte-semaglutide-benefits {
+    padding: 7rem 0 8rem;
+  }
+
+  .ignyte-benefits-h2 {
+    font-size: 3.6rem;
+  }
+
+  .ignyte-benefits-col {
+    gap: 3.5rem;
+  }
+
+  .ignyte-benefits-center-visual {
+    min-height: 40rem;
+    margin: 4.5rem 0;
+  }
+
+  .ignyte-vial-item {
+    width: 18rem;
+  }
+}
+
+@media (max-width: 575px) {
+  .ignyte-benefits-h2 {
+    font-size: 2.8rem;
+  }
+
+  .ignyte-benefit-title {
+    font-size: 1.85rem;
+  }
+
+  .ignyte-benefit-desc {
+    font-size: 1.4rem;
+  }
+
+  .ignyte-benefits-center-visual {
+    min-height: 32rem;
+    margin: 3.5rem 0;
+  }
+
+  .ignyte-vial-item {
+    width: 14.5rem;
+  }
+
+  .ignyte-vial-semaglutide {
+    transform: rotate(-10deg) translateX(1.5rem) translateY(-0.5rem);
+  }
+
+  .ignyte-vial-tirzepatide {
+    transform: rotate(7deg) translateX(-1.5rem) translateY(0.5rem);
+  }
+
+  .ignyte-btn-benefits-cta {
+    width: 100%;
+    padding: 1.5rem 2rem;
+  }
+
+  .ignyte-benefits-subinfo {
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+
+  .ignyte-benefits-subinfo span.dot {
+    display: none;
+  }
+}
+
+/* ==========================================================================
+   WHY SEMAGLUTIDE SECTION
+   ========================================================================== */
+.ignyte-why-semaglutide-section {
+  position: relative;
+  background: var(--ignyte-dark-bg);
+  padding: 0rem 0 8rem;
+}
+
+.ignyte-why-img-card {
+  position: relative;
+  border-radius: 2.8rem;
+  overflow: hidden;
+  box-shadow: 0 2rem 5rem rgba(0, 0, 0, 0.7);
+  border: 0.12rem solid rgba(255, 255, 255, 0.06);
+}
+
+.ignyte-why-img {
+  width: 100%;
+  height: 48rem;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.ignyte-why-img-card:hover .ignyte-why-img {
+  transform: scale(1.03);
+}
+
+.ignyte-why-sparkle {
+  position: absolute;
+  bottom: 2.5rem;
+  right: 2.5rem;
+  pointer-events: none;
+  filter: drop-shadow(0 0 0.8rem rgba(255, 255, 255, 0.6));
+}
+
+.ignyte-why-content-wrap {
+  padding-left: 2rem;
+}
+
+.ignyte-why-title {
+  font-size: 5.3rem;
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--ignyte-text-muted);
+  margin-top: 1.5rem;
+  margin-bottom: 2.2rem;
+}
+
+.ignyte-why-desc {
+  font-size: 1.6rem;
+  line-height: 1.65;
+  color: var(--ignyte-body-text);
+  font-weight: 400;
+  margin-bottom: 3.1rem;
+}
+
+.ignyte-why-checklist {
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+}
+
+.ignyte-why-check-item {
+  display: flex;
+  align-items: center;
+  gap: 1.6rem;
+}
+
+.ignyte-why-check-icon {
+  flex-shrink: 0;
+  width: 2.4rem;
+  height: 2.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ignyte-why-check-text {
+  font-size: 1.6rem;
+  font-weight: 400;
+  color: var(--ignyte-body-text);
+}
+
+/* Responsive Styles for Why Semaglutide Section */
+@media (max-width: 1199px) {
+  .ignyte-why-title {
+    font-size: 4.4rem;
+  }
+
+  .ignyte-why-img {
+    height: 42rem;
+  }
+
+  .ignyte-why-content-wrap {
+    padding-left: 0;
+  }
+}
+
+@media (max-width: 991px) {
+  .ignyte-why-semaglutide-section {
+    padding: 6rem 0;
+  }
+
+  .ignyte-why-title {
+    font-size: 3.8rem;
+  }
+
+  .ignyte-why-img {
+    height: 38rem;
+  }
+}
+
+@media (max-width: 575px) {
+  .ignyte-why-title {
+    font-size: 2.8rem;
+  }
+
+  .ignyte-why-img {
+    height: 28rem;
+  }
+
+  .ignyte-why-desc {
+    font-size: 1.45rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .ignyte-why-check-text {
+    font-size: 1.5rem;
+  }
+
+  .ignyte-why-checklist {
+    gap: 1.6rem;
+  }
+}
+
+/* ==========================================================================
+   YOUR ADVANTAGE / JOURNEY SHOWCASE SECTION
+   ========================================================================== */
+.ignyte-advantage-journey-wrapper {
+  margin-top: 8rem;
+  margin-bottom: 2rem;
+  position: relative;
+  z-index: 2;
+}
+
+.ignyte-advantage-header {
+  margin-bottom: 5.5rem;
+}
+
+.ignyte-advantage-h2 {
+  font-size: 5.3rem;
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--ignyte-text-muted);
+  margin-top: 1.5rem;
+}
+
+.ignyte-advantage-slider-wrapper {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.ignyte-advantage-slider-track {
+  display: flex;
+  gap: 2.4rem;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  padding: 0.5rem 0.2rem 1.5rem;
+}
+
+.ignyte-advantage-slider-track::-webkit-scrollbar {
+  display: none;
+}
+
+.ignyte-advantage-slide-item {
+  flex: 0 0 calc(25% - 1.8rem);
+  min-width: 27rem;
+}
+
+.ignyte-advantage-card {
+  position: relative;
+  border-radius: 2.4rem;
+  overflow: hidden;
+  height: 44rem;
+  background: #12100E;
+  box-shadow: 0 1.5rem 4rem rgba(0, 0, 0, 0.6);
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease;
+}
+
+.ignyte-advantage-card:hover {
+  transform: translateY(-0.6rem);
+}
+
+.ignyte-advantage-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.ignyte-advantage-card:hover .ignyte-advantage-card-img {
+  transform: scale(1.05);
+}
+
+.ignyte-advantage-card-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 4.5rem 2.2rem 2.4rem;
+  background: linear-gradient(to top, #18130D 0%, rgba(0, 0, 0, 0.68) 50%, rgba(0, 0, 0, 0) 100%);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.ignyte-advantage-card-text {
+  font-size: 1.55rem;
+  line-height: 1.45;
+  color: #FFFFFF;
+  font-weight: 400;
+  margin: 0;
+}
+
+.ignyte-advantage-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  margin-top: 4.5rem;
+}
+
+.ignyte-advantage-dot {
+  width: 0.8rem;
+  height: 0.8rem;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  transition: all 0.35s ease;
+}
+
+.ignyte-advantage-dot.is-active {
+  width: 2.4rem;
+  border-radius: 1rem;
+  background: var(--ignyte-gold);
+}
+
+/* Responsive Styles for Advantage Journey */
+@media (max-width: 1199px) {
+  .ignyte-advantage-h2 {
+    font-size: 4.4rem;
+  }
+
+  .ignyte-advantage-slide-item {
+    flex: 0 0 calc(33.333% - 1.6rem);
+    min-width: 26rem;
+  }
+
+  .ignyte-advantage-card {
+    height: 40rem;
+  }
+}
+
+@media (max-width: 991px) {
+  .ignyte-advantage-journey-wrapper {
+    margin-top: 6rem;
+  }
+
+  .ignyte-advantage-h2 {
+    font-size: 3.6rem;
+  }
+
+  .ignyte-advantage-header {
+    margin-bottom: 4rem;
+  }
+
+  .ignyte-advantage-slide-item {
+    flex: 0 0 calc(50% - 1.2rem);
+    min-width: 25rem;
+  }
+}
+
+@media (max-width: 575px) {
+  .ignyte-advantage-h2 {
+    font-size: 2.8rem;
+  }
+
+  .ignyte-advantage-slide-item {
+    flex: 0 0 80%;
+    min-width: 24rem;
+  }
+
+  .ignyte-advantage-card {
+    height: 36rem;
+    border-radius: 2rem;
+  }
+
+  .ignyte-advantage-card-text {
+    font-size: 1.45rem;
+  }
+
+  .ignyte-advantage-pagination {
+    margin-top: 3.5rem;
+  }
+}
+
+/* ==========================================================================
+   PURITY & QUALITY BADGES SECTION
+   ========================================================================== */
+.ignyte-purity-badges-section {
+  position: relative;
+  background: var(--ignyte-dark-bg);
+  padding: 2rem 0 9rem;
+}
+
+.ignyte-purity-badge-card {
+  background: linear-gradient(180deg, #18130D 0%, #100C08 100%);
+  border: 0.12rem solid rgba(204, 158, 54, 0.2);
+  border-radius: 1.8rem;
+  padding: 3.2rem 1.6rem 2.8rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  height: 100%;
+  min-height: 18rem;
+  box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.45);
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.ignyte-purity-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 2rem;
+  transition: transform 0.35s ease;
+}
+
+.ignyte-purity-label {
+  font-size: 1.6rem;
+  font-weight: 500;
+  color: #FFFFFF;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+
+@media (max-width: 991px) {
+  .ignyte-purity-badges-section {
+    padding: 1.5rem 0 5rem;
+  }
+
+  .ignyte-purity-badge-card {
+    min-height: 16rem;
+    padding: 2.6rem 1.2rem 2.2rem;
+  }
+
+  .ignyte-purity-label {
+    font-size: 1.45rem;
+  }
+}
+
+@media (max-width: 575px) {
+  .ignyte-purity-badge-card {
+    min-height: 14rem;
+    padding: 2rem 0.8rem 1.8rem;
+    border-radius: 1.4rem;
+  }
+
+  .ignyte-purity-icon svg {
+    width: 36px;
+    height: 36px;
+  }
+
+  .ignyte-purity-icon {
+    margin-bottom: 1.4rem;
+  }
+
+  .ignyte-purity-label {
+    font-size: 1.35rem;
+  }
+}
