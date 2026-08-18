@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="IGNYTE - Sign in to access your personalized health and medical weight management account.">
+    <title>IGNYTE | Sign In</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="ignyte-login-page-wrapper">
+
+        <!-- ==========================================================================
+           HEADER / NAVBAR PILL
+           ========================================================================== -->
+        <header class="ignyte-login-header">
+            <div class="container">
+                <nav class="ignyte-login-navbar-pill" aria-label="Login Header Navigation">
+                    <!-- Brand Logo -->
+                    <a href="index.html" class="ignyte-brand-logo" aria-label="IGNYTE Homepage">
+                        <img src="assets/images/logo.png" srcset="
+                            assets/images/logo.png 1x,
+                            assets/images/logo@2x.png 2x,
+                            assets/images/logo@4x.png 4x
+                        " alt="IGNYTE Logo">
+                    </a>
+
+                    <!-- Return to Website Link -->
+                    <a href="index.html" class="ignyte-return-link" aria-label="Return to main website">
+                        <span class="ignyte-return-arrow">&larr;</span>
+                        <span>Return to Website</span>
+                    </a>
+                </nav>
+            </div>
+        </header>
+
+        <!-- ==========================================================================
+           MAIN LOGIN CARD SECTION
+           ========================================================================== -->
+        <main class="ignyte-login-main-section">
+            <div class="ignyte-login-card-container">
+
+                <!-- Login Box -->
+                <div class="ignyte-login-card">
+                    <h1 class="ignyte-login-title">Welcome</h1>
+                    <p class="ignyte-login-subtitle">Sign in to access your account</p>
+
+                    <form class="ignyte-login-form" id="ignyteLoginForm" action="#" method="POST">
+
+                        <!-- Email Field -->
+                        <div class="ignyte-form-group">
+                            <label for="loginEmail" class="ignyte-form-label">Email</label>
+                            <input type="email" id="loginEmail" name="email" class="ignyte-form-input"
+                                placeholder="jane.smith@mail.com" value="jane.smith@mail.com" autocomplete="email"
+                                required>
+                        </div>
+
+                        <!-- Password Field -->
+                        <div class="ignyte-form-group">
+                            <label for="loginPassword" class="ignyte-form-label">Password</label>
+                            <div class="ignyte-password-input-wrap">
+                                <input type="password" id="loginPassword" name="password" class="ignyte-form-input"
+                                    placeholder="••••••••••••••••" value="password1234" autocomplete="current-password"
+                                    required>
+                                <button type="button" class="ignyte-password-toggle-btn" id="togglePasswordBtn"
+                                    aria-label="Toggle password visibility">
+                                    <i class="bi bi-eye-slash" id="togglePasswordIcon"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Options: Remember Me & Forgot Password -->
+                        <div class="ignyte-login-options-row">
+                            <label class="ignyte-custom-checkbox-wrap" for="rememberMeCheckbox">
+                                <input type="checkbox" id="rememberMeCheckbox" name="remember" checked>
+                                <span class="ignyte-checkbox-box">
+                                    <i class="bi bi-check-lg"></i>
+                                </span>
+                                <span class="ignyte-checkbox-label">Remember Me</span>
+                            </label>
+
+                            <a href="forgot-password.html" class="ignyte-forgot-pass-link">Forgot Password?</a>
+                        </div>
+
+                        <!-- Sign In CTA Button -->
+                        <button type="submit" class="ignyte-btn-primary">Sign In</button>
+
+                    </form>
+                </div>
+
+                <!-- Back Button Below Card -->
+                <div class="ignyte-login-back-wrapper">
+                    <a href="index.html" class="ignyte-login-back-btn"
+                        onclick="if(window.history.length > 1){ window.history.back(); return false; }">Back</a>
+                </div>
+
+            </div>
+        </main>
+
+    </div>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Password Visibility Toggle Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const togglePasswordBtn = document.getElementById('togglePasswordBtn');
+            const passwordInput = document.getElementById('loginPassword');
+            const togglePasswordIcon = document.getElementById('togglePasswordIcon');
+
+            if (togglePasswordBtn && passwordInput && togglePasswordIcon) {
+                togglePasswordBtn.addEventListener('click', function () {
+                    const isPassword = passwordInput.getAttribute('type') === 'password';
+                    passwordInput.setAttribute('type', isPassword ? 'text' : 'password');
+                    togglePasswordIcon.classList.toggle('bi-eye-slash', !isPassword);
+                    togglePasswordIcon.classList.toggle('bi-eye', isPassword);
+                });
+            }
+        });
+    </script>
+
+</body>
+
+</html>

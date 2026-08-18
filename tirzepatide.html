@@ -1,0 +1,1599 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="IGNYTE - Personalized weight loss with Tirzepatide. Clinically guided treatment plans, licensed medical providers, and discreet delivery.">
+    <title>IGNYTE | Tirzepatide Program</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- ==========================================================================
+       MAIN HERO / HEADER SECTION WRAPPER
+       ========================================================================== -->
+    <section class="ignyte-hero-wrapper ignyte-semaglutide-hero" id="ignyteHero">
+        <header class="ignyte-header-container">
+            <div class="container">
+                <nav class="ignyte-navbar-pill" aria-label="Main Navigation">
+
+                    <!-- Brand Logo -->
+                    <a href="index.html" class="ignyte-brand-logo" aria-label="IGNYTE Homepage">
+                        <img src="assets/images/logo.png" srcset="
+                  assets/images/logo.png 1x,
+                  assets/images/logo@2x.png 2x,
+                  assets/images/logo@4x.png 4x
+                " alt="IGNYTE Logo">
+                    </a>
+
+                    <!-- Navigation Links Menu -->
+                    <div class="ignyte-nav-menu-wrapper" id="ignyteNavMenuWrapper">
+                        <ul class="ignyte-nav-menu">
+
+                            <!-- TREATMENTS Dropdown Item (Hover) -->
+                            <li class="ignyte-nav-item" id="ignyteTreatmentsNav">
+                                <a href="#treatments" class="ignyte-nav-link" aria-expanded="false">
+                                    TREATMENTS
+                                    <i class="bi bi-chevron-down ignyte-dropdown-arrow"></i>
+                                </a>
+                                <!-- Dropdown Menu Box -->
+                                <div class="ignyte-dropdown-panel" role="menu">
+                                    <div class="ignyte-dropdown-header">INJECTABLE</div>
+
+                                    <a href="semaglutide.html" class="ignyte-dropdown-item">
+                                        <div class="ignyte-dropdown-title">SEMAGLUTIDE</div>
+                                    </a>
+
+                                    <a href="tirzepatide.html" class="ignyte-dropdown-item">
+                                        <div class="ignyte-dropdown-title">TIRZEPATIDE</div>
+                                    </a>
+                                </div>
+                            </li>
+
+                            <li class="ignyte-nav-item">
+                                <a href="index.html#how-it-works" class="ignyte-nav-link">HOW IT WORKS</a>
+                            </li>
+                            <li class="ignyte-nav-item">
+                                <a href="index.html#about-us" class="ignyte-nav-link">ABOUT US</a>
+                            </li>
+                            <li class="ignyte-nav-item">
+                                <a href="index.html#benefits" class="ignyte-nav-link">BENEFITS</a>
+                            </li>
+                            <li class="ignyte-nav-item">
+                                <a href="index.html#pricing" class="ignyte-nav-link">PRICING</a>
+                            </li>
+                            <li class="ignyte-nav-item">
+                                <a href="index.html#review" class="ignyte-nav-link">REVIEW</a>
+                            </li>
+                        </ul>
+
+                        <!-- Mobile Contact Box -->
+                        <div class="ignyte-mobile-nav-contact">
+                            <div class="ignyte-mobile-contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF"
+                                    stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                                    </path>
+                                </svg>
+                            </div>
+                            <div class="ignyte-mobile-contact-text">
+                                <span class="ignyte-mobile-contact-label">Questions?</span>
+                                <a href="tel:6782713970" class="ignyte-mobile-contact-phone">678-271-3970</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Header Actions (Search & Sign In) -->
+                    <div class="ignyte-nav-actions">
+                        <!-- Search Circular Trigger Button -->
+                        <button class="ignyte-search-trigger" id="ignyteSearchTrigger" aria-label="Open Search Bar">
+                            <img src="assets/images/magnifying-glass.svg" alt="search" class="ignyte-search-icon">
+                        </button>
+
+                        <!-- Sign In Button -->
+                        <a href="login.html" class="ignyte-btn-signin">Sign In</a>
+
+                        <!-- Mobile Toggle Button -->
+                        <button class="ignyte-mobile-toggle" id="ignyteMobileToggle"
+                            aria-label="Toggle navigation menu">
+                            <i class="bi bi-list"></i>
+                        </button>
+                    </div>
+
+                </nav>
+            </div>
+        </header>
+
+        <!-- ==========================================================================
+       SEMAGLUTIDE PRODUCT DETAIL SHOWCASE SECTION
+       ========================================================================== -->
+        <main>
+            <section class="ignyte-prod-showcase-section pb-0" id="semaglutideProductShowcase">
+
+                <div class="container ignyte-prod-showcase-wrapper">
+                    <div class="row">
+
+                        <!-- Left Column: Interactive Product Showcase Gallery (Bootstrap 5 Carousel) -->
+                        <div class="col-lg-6">
+                            <div class="ignyte-prod-gallery-wrap">
+                                <div id="ignyteProdCarousel" class="carousel slide ignyte-prod-carousel"
+                                    data-bs-ride="carousel" data-bs-interval="30000000">
+
+                                    <!-- Vertical Thumbnails Strip / Carousel Indicators -->
+                                    <div class="carousel-indicators ignyte-prod-thumbs-list" role="tablist"
+                                        aria-label="Product Image Thumbnails">
+                                        <!-- Thumbnail 1 (Active) -->
+                                        <button type="button" data-bs-target="#ignyteProdCarousel" data-bs-slide-to="0"
+                                            class="active ignyte-prod-thumb-item" aria-current="true"
+                                            aria-label="Slide 1 - Product laboratory shot">
+                                            <img src="assets/images/tirzepatide-detail-hero.png"
+                                                srcset="assets/images/tirzepatide-detail-hero.png 1x, assets/images/tirzepatide-detail-hero@2x.png 2x, assets/images/tirzepatide-detail-hero@4x.png 4x"
+                                                alt="Tirzepatide laboratory bottle shot">
+                                        </button>
+                                        <!-- Thumbnail 2 -->
+                                        <button type="button" data-bs-target="#ignyteProdCarousel" data-bs-slide-to="1"
+                                            class="ignyte-prod-thumb-item"
+                                            aria-label="Slide 2 - Metabolic mechanism graphic">
+                                            <img src="assets/images/semaglutide-thumb-2.png"
+                                                srcset="assets/images/semaglutide-thumb-2.png 1x, assets/images/semaglutide-thumb-2@2x.png 2x"
+                                                alt="GLP-1 metabolic anatomy infographic">
+                                        </button>
+                                        <!-- Thumbnail 3 -->
+                                        <button type="button" data-bs-target="#ignyteProdCarousel" data-bs-slide-to="2"
+                                            class="ignyte-prod-thumb-item"
+                                            aria-label="Slide 3 - Patient transformation study">
+                                            <img src="assets/images/semaglutide-thumb-3.png"
+                                                srcset="assets/images/semaglutide-thumb-3.png 1x, assets/images/semaglutide-thumb-3@2x.png 2x"
+                                                alt="Patient transformation study flyer">
+                                        </button>
+                                        <!-- Thumbnail 4 -->
+                                        <button type="button" data-bs-target="#ignyteProdCarousel" data-bs-slide-to="3"
+                                            class="ignyte-prod-thumb-item" aria-label="Slide 4 - Real clinical results">
+                                            <img src="assets/images/semaglutide-thumb-4.png"
+                                                srcset="assets/images/semaglutide-thumb-4.png 1x, assets/images/semaglutide-thumb-4@2x.png 2x"
+                                                alt="Real patient before and after results">
+                                        </button>
+                                    </div>
+
+                                    <!-- Main Featured Image Display Card (Carousel Inner) -->
+                                    <div class="carousel-inner ignyte-prod-main-img-card">
+                                        <div class="carousel-item active" data-bs-interval="3000">
+                                            <img src="assets/images/tirzepatide-detail-hero.png"
+                                                srcset="assets/images/tirzepatide-detail-hero.png 1x, assets/images/tirzepatide-detail-hero@2x.png 2x, assets/images/tirzepatide-detail-hero@4x.png 4x"
+                                                alt="Tirzepatide Injection Compounded Medical Weight Management"
+                                                class="d-block w-100 ignyte-prod-main-img">
+                                        </div>
+                                        <div class="carousel-item" data-bs-interval="3000">
+                                            <img src="assets/images/semaglutide-thumb-2.png"
+                                                srcset="assets/images/semaglutide-thumb-2.png 1x, assets/images/semaglutide-thumb-2@2x.png 2x, assets/images/semaglutide-thumb-2@4x.png 4x"
+                                                alt="GLP-1 Metabolic Health Infographic"
+                                                class="d-block w-100 ignyte-prod-main-img">
+                                        </div>
+                                        <div class="carousel-item" data-bs-interval="3000">
+                                            <img src="assets/images/semaglutide-thumb-3.png"
+                                                srcset="assets/images/semaglutide-thumb-3.png 1x, assets/images/semaglutide-thumb-3@2x.png 2x, assets/images/semaglutide-thumb-3@4x.png 4x"
+                                                alt="Patient Transformation Journey"
+                                                class="d-block w-100 ignyte-prod-main-img">
+                                        </div>
+                                        <div class="carousel-item" data-bs-interval="3000">
+                                            <img src="assets/images/semaglutide-thumb-4.png"
+                                                srcset="assets/images/semaglutide-thumb-4.png 1x, assets/images/semaglutide-thumb-4@2x.png 2x, assets/images/semaglutide-thumb-4@4x.png 4x"
+                                                alt="Real Clinical Transformation Results"
+                                                class="d-block w-100 ignyte-prod-main-img">
+                                        </div>
+                                    </div>
+
+                                    <!-- Carousel Controls (Mobile Only) -->
+                                    <button class="carousel-control-prev ignyte-prod-carousel-btn ignyte-prod-prev"
+                                        type="button" data-bs-target="#ignyteProdCarousel" data-bs-slide="prev"
+                                        aria-label="Previous">
+                                        <i class="bi bi-chevron-left"></i>
+                                    </button>
+                                    <button class="carousel-control-next ignyte-prod-carousel-btn ignyte-prod-next"
+                                        type="button" data-bs-target="#ignyteProdCarousel" data-bs-slide="next"
+                                        aria-label="Next">
+                                        <i class="bi bi-chevron-right"></i>
+                                    </button>
+
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Right Column: Product Information & Purchase Options -->
+                        <div class="col-lg-6 ignyte-prod-info-col">
+                            <div class="ignyte-about-badge-pill">
+                                <span class="ignyte-about-badge-dot"></span>
+                                next-gen trerapy
+                            </div>
+
+                            <!-- Main Headline -->
+                            <h1 class="ignyte-prod-title">
+                                Personalized weight loss with <span
+                                    class="ignyte-gold-title-highlight">Tirzepatide</span>
+                            </h1>
+
+                            <!-- Star Rating & Stock Status -->
+                            <div class="ignyte-prod-meta-row">
+                                <div class="ignyte-prod-rating-block">
+                                    <div class="ignyte-prod-stars">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                    </div>
+                                    <span class="ignyte-prod-reviews-text">(145 reviews)</span>
+                                </div>
+                                <div class="ignyte-prod-stock-status">
+                                    <span class="ignyte-prod-stock-dot"></span>
+                                    In Stock
+                                </div>
+                            </div>
+
+                            <!-- Product Description -->
+                            <p class="ignyte-prod-description">
+                                Experience physician-guided weight loss with Tirzepatide, personalized treatment, and
+                                discreet home delivery—all designed to help you achieve lasting results.
+                            </p>
+
+                            <!-- Pricing & Features Card -->
+                            <div class="ignyte-prod-pricing-card" id="pricing">
+                                <div class="ignyte-prod-card-top">
+                                    <!-- Price Info -->
+                                    <div class="ignyte-prod-price-col">
+                                        <div class="ignyte-prod-price-label">STARTING AT</div>
+                                        <div class="ignyte-prod-price-main">
+                                            <span class="ignyte-prod-price-val">$299</span>
+                                            <span class="ignyte-prod-price-period">/ Month*</span>
+                                        </div>
+                                        <div class="ignyte-prod-price-subtext">Based On Recommended Physician Plan*
+                                        </div>
+                                    </div>
+
+                                    <!-- Vertical Divider -->
+                                    <div class="ignyte-prod-card-divider"></div>
+
+                                    <!-- Features List -->
+                                    <div class="ignyte-prod-features-col">
+                                        <div class="ignyte-prod-features-list">
+                                            <div class="ignyte-prod-feature-item">
+                                                <i class="bi bi-check2 ignyte-prod-check-icon"></i>
+                                                <span>Personalised Treatment Plan</span>
+                                            </div>
+                                            <div class="ignyte-prod-feature-item">
+                                                <i class="bi bi-check2 ignyte-prod-check-icon"></i>
+                                                <span>Licensed Medical Providers</span>
+                                            </div>
+                                            <div class="ignyte-prod-feature-item">
+                                                <i class="bi bi-check2 ignyte-prod-check-icon"></i>
+                                                <span>Compounded in the USA</span>
+                                            </div>
+                                            <div class="ignyte-prod-feature-item">
+                                                <i class="bi bi-check2 ignyte-prod-check-icon"></i>
+                                                <span>Discreet, Fast &amp; Secure Delivery</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- See If You Qualify CTA Button -->
+                                <a href="#qualify" class="ignyte-btn-qualify">See If You Qualify</a>
+                            </div>
+
+                            <!-- FAQ Accordion -->
+                            <div class="ignyte-prod-accordion-wrap" id="ignyteProdAccordion">
+
+                                <!-- Accordion Item 1 (Expanded by default) -->
+                                <div class="ignyte-prod-acc-item is-active">
+                                    <button class="ignyte-prod-acc-btn" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#prodFaq1" aria-expanded="true" aria-controls="prodFaq1">
+                                        <span>How does Tirzepatide help with weight loss?</span>
+                                        <span class="ignyte-prod-acc-icon">
+                                            <i class="bi bi-dash"></i>
+                                        </span>
+                                    </button>
+                                    <div id="prodFaq1" class="collapse show" data-bs-parent="#ignyteProdAccordion">
+                                        <div class="ignyte-prod-acc-body">
+                                            Tirzepatide works by activating both GLP-1 and GIP receptors, helping
+                                            regulate appetite, improve feelings of fullness, and reduce food cravings.
+                                            This dual-action approach can support greater weight loss and long-term
+                                            weight management when combined with healthy nutrition, regular physical
+                                            activity, ongoing medical guidance, and consistent healthy lifestyle
+                                            choices.
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Accordion Item 2 -->
+                                <div class="ignyte-prod-acc-item">
+                                    <button class="ignyte-prod-acc-btn collapsed" type="button"
+                                        data-bs-toggle="collapse" data-bs-target="#prodFaq2" aria-expanded="false"
+                                        aria-controls="prodFaq2">
+                                        <span>Who is a good candidate for Tirzepatide?</span>
+                                        <span class="ignyte-prod-acc-icon">
+                                            <i class="bi bi-plus"></i>
+                                        </span>
+                                    </button>
+                                    <div id="prodFaq2" class="collapse" data-bs-parent="#ignyteProdAccordion">
+                                        <div class="ignyte-prod-acc-body">
+                                            Individuals with a BMI of 30 or higher, or a BMI of 27 or higher with
+                                            weight-related health conditions (such as hypertension, type 2 diabetes, or
+                                            high cholesterol), who are looking for a clinically proven, physician-guided
+                                            weight loss solution.
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Accordion Item 3 -->
+                                <div class="ignyte-prod-acc-item">
+                                    <button class="ignyte-prod-acc-btn collapsed" type="button"
+                                        data-bs-toggle="collapse" data-bs-target="#prodFaq3" aria-expanded="false"
+                                        aria-controls="prodFaq3">
+                                        <span>Are there any side effects?</span>
+                                        <span class="ignyte-prod-acc-icon">
+                                            <i class="bi bi-plus"></i>
+                                        </span>
+                                    </button>
+                                    <div id="prodFaq3" class="collapse" data-bs-parent="#ignyteProdAccordion">
+                                        <div class="ignyte-prod-acc-body">
+                                            Common side effects are typically mild to moderate and may include nausea,
+                                            diarrhea, vomiting, constipation, abdominal pain, or headache. These usually
+                                            subside over time as your body adjusts to the medication. Your physician
+                                            will guide your titration schedule to minimize any side effects.
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+        </main>
+    </section>
+    <!-- ==========================================================================
+               TIRZEPATIDE BENEFITS SECTION
+               ========================================================================== -->
+    <section class="ignyte-semaglutide-benefits box-grid" id="benefits">
+        <span id="semaglutideBenefits"></span>
+
+        <div class="container position-relative z-2">
+            <!-- Section Header -->
+            <div class="ignyte-benefits-header">
+                <div class="ignyte-about-badge-pill mb-1">
+                    <span class="ignyte-about-badge-dot"></span>
+                    BENEFITS
+                </div>
+                <h2 class="ignyte-benefits-h2">
+                    Discover the <span class="ignyte-gold-title-highlight">benefits</span> of<br>premium
+                    Tirzepatide therapy
+                </h2>
+            </div>
+
+            <!-- 3-Column Features & Visual Showcase -->
+            <div class="row align-items-center justify-content-between">
+                <!-- Left Column (3 Features) -->
+                <div class="col-lg-4 col-md-12 ignyte-benefits-col-left">
+                    <div class="ignyte-benefits-col">
+                        <!-- Feature 1: Dual-Action Weight Loss -->
+                        <div class="ignyte-benefit-item">
+                            <div class="ignyte-benefit-icon-box">
+                                <img src="assets/images/shield-badge.svg" class="ignyte-feature-icon-img"
+                                    alt="shield-badge">
+                            </div>
+                            <div class="ignyte-benefit-content">
+                                <h3 class="ignyte-benefit-title">Dual-Action Weight Loss</h3>
+                                <p class="ignyte-benefit-desc">Targets both GLP-1 and GIP receptors to support effective
+                                    weight management.</p>
+                            </div>
+                        </div>
+
+                        <!-- Feature 2: Reduced Hunger & Cravings -->
+                        <div class="ignyte-benefit-item">
+                            <div class="ignyte-benefit-icon-box">
+                                <img src="assets/images/leaf.svg" class="ignyte-feature-icon-img" alt="leaf">
+                            </div>
+                            <div class="ignyte-benefit-content">
+                                <h3 class="ignyte-benefit-title">Reduced Hunger &amp; Cravings</h3>
+                                <p class="ignyte-benefit-desc">Helps control appetite and reduce cravings, making
+                                    healthier eating easier.</p>
+                            </div>
+                        </div>
+
+                        <!-- Feature 3: Long-Term Health Support -->
+                        <div class="ignyte-benefit-item">
+                            <div class="ignyte-benefit-icon-box">
+                                <img src="assets/images/clock-pdp.svg" class="ignyte-feature-icon-img" alt="clock">
+                            </div>
+                            <div class="ignyte-benefit-content">
+                                <h3 class="ignyte-benefit-title">Long-Term Health Support</h3>
+                                <p class="ignyte-benefit-desc">Encourages lasting weight management and improved
+                                    metabolic wellness.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Center Column (Two Separate Vials with Golden Glow) -->
+                <div class="col-lg-4 col-md-12 ignyte-benefits-col-center">
+                    <div class="ignyte-benefits-center-visual">
+                        <!-- Central ambient golden glow -->
+                        <div class="ignyte-benefits-vials-glow"></div>
+
+                        <!-- Separate Vials Wrapper -->
+                        <div class="ignyte-benefits-vials-wrap">
+                            <!-- Tirzepatide Vial 1 -->
+                            <div class="ignyte-vial-item ignyte-vial-semaglutide">
+                                <div class="ignyte-vial-glow"></div>
+                                <img src="assets/images/tirzepatide-vial@2x.png"
+                                    srcset="assets/images/tirzepatide-vial@2x.png 1x, assets/images/tirzepatide-vial@4x.png 2x"
+                                    alt="Tirzepatide Injection Vial" class="ignyte-benefits-single-vial">
+                            </div>
+                            <!-- Tirzepatide Vial 2 -->
+                            <div class="ignyte-vial-item ignyte-vial-tirzepatide">
+                                <div class="ignyte-vial-glow"></div>
+                                <img src="assets/images/tirzepatide-vial@2x.png"
+                                    srcset="assets/images/tirzepatide-vial@2x.png 1x, assets/images/tirzepatide-vial@4x.png 2x"
+                                    alt="Tirzepatide Injection Vial" class="ignyte-benefits-single-vial">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column (3 Features) -->
+                <div class="col-lg-4 col-md-12 ignyte-benefits-col-right">
+                    <div class="ignyte-benefits-col">
+                        <!-- Feature 4: Premium Compounded Formula -->
+                        <div class="ignyte-benefit-item">
+                            <div class="ignyte-benefit-icon-box">
+                                <img src="assets/images/testtube.svg" class="ignyte-feature-icon-img" alt="testtube">
+                            </div>
+                            <div class="ignyte-benefit-content">
+                                <h3 class="ignyte-benefit-title">Premium Compounded Formula</h3>
+                                <p class="ignyte-benefit-desc">Prepared to high-quality standards for consistency,
+                                    safety, and reliability.</p>
+                            </div>
+                        </div>
+
+                        <!-- Feature 5: Physician-Supervised Care -->
+                        <div class="ignyte-benefit-item">
+                            <div class="ignyte-benefit-icon-box">
+                                <img src="assets/images/wave.svg" class="ignyte-feature-icon-img" alt="wave">
+                            </div>
+                            <div class="ignyte-benefit-content">
+                                <h3 class="ignyte-benefit-title">Physician-Supervised Care</h3>
+                                <p class="ignyte-benefit-desc">Receive personalized treatment plans with ongoing
+                                    guidance from licensed providers.</p>
+                            </div>
+                        </div>
+
+                        <!-- Feature 6: Secure Home Delivery -->
+                        <div class="ignyte-benefit-item">
+                            <div class="ignyte-benefit-icon-box">
+                                <img src="assets/images/box-3.svg" class="ignyte-feature-icon-img" alt="box">
+                            </div>
+                            <div class="ignyte-benefit-content">
+                                <h3 class="ignyte-benefit-title">Secure Home Delivery</h3>
+                                <p class="ignyte-benefit-desc">Professionally packaged and delivered securely to protect
+                                    medication quality.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom CTA Button & Microcopy -->
+            <div class="ignyte-benefits-cta-wrap">
+                <a href="#qualify" class="ignyte-btn-benefits-cta">See If You Qualify</a>
+                <div class="ignyte-benefits-subinfo">
+                    <span>Takes 3 minutes</span>
+                    <span class="dot"></span>
+                    <span>No insurance needed</span>
+                    <span class="dot"></span>
+                    <span>Discreet Shipping</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="ignyte-section-separator ignyte-benefits-why-separator">
+        <div class="container">
+            <div class="ignyte-section-divider-line"></div>
+        </div>
+    </div>
+
+    <!-- ==========================================================================
+               WHY TIRZEPATIDE SECTION
+               ========================================================================== -->
+    <section class="ignyte-why-semaglutide-section" id="whySemaglutide">
+        <div class="container">
+            <div class="row g-5">
+                <!-- Left Column: Visual Card -->
+                <div class="col-lg-6 col-12">
+                    <div class="ignyte-why-img-card">
+                        <img src="assets/images/thousand-choose-tirzepatide.png"
+                            srcset="assets/images/thousand-choose-tirzepatide.png 1x, assets/images/thousand-choose-tirzepatide@2x.png 2x, assets/images/thousand-choose-tirzepatide@4x.png 4x"
+                            alt="Why thousands are choosing Tirzepatide" class="ignyte-why-img">
+                    </div>
+                </div>
+
+                <!-- Right Column: Content -->
+                <div class="col-lg-6 col-12">
+                    <div class="ignyte-why-content-wrap">
+                        <!-- Badge Pill -->
+                        <div class="ignyte-about-badge-pill mb-3">
+                            <span class="ignyte-about-badge-dot"></span>
+                            WHY TIRZEPATIDE
+                        </div>
+
+                        <!-- Main H2 Heading -->
+                        <h2 class="ignyte-why-title">
+                            Why <span class="ignyte-gold-title-highlight">thousands</span> are<br>choosing
+                            Tirzepatide
+                        </h2>
+
+                        <!-- Paragraph Description -->
+                        <p class="ignyte-why-desc">
+                            Tirzepatide is a dual-action treatment that targets both GLP-1 and GIP receptors to help
+                            regulate appetite, improve feelings of fullness, and reduce cravings. This innovative
+                            approach supports more effective weight loss and long-term results when paired with a
+                            healthy lifestyle and expert guidance.
+                        </p>
+
+                        <!-- Feature Checklist -->
+                        <div class="ignyte-why-checklist">
+                            <div class="ignyte-why-check-item">
+                                <div class="ignyte-why-check-icon">
+                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <circle cx="12" cy="12" r="12" fill="#CC9E36" />
+                                        <path d="M7 12.5L10.5 16L17 8.5" stroke="#090503" stroke-width="2.5"
+                                            stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </div>
+                                <span class="ignyte-why-check-text">Dual-Action Formula That Targets GLP-1 &amp; GIP
+                                    Receptors</span>
+                            </div>
+
+                            <div class="ignyte-why-check-item">
+                                <div class="ignyte-why-check-icon">
+                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <circle cx="12" cy="12" r="12" fill="#CC9E36" />
+                                        <path d="M7 12.5L10.5 16L17 8.5" stroke="#090503" stroke-width="2.5"
+                                            stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </div>
+                                <span class="ignyte-why-check-text">Helps Reduce Appetite, Cravings &amp; Emotional
+                                    Eating</span>
+                            </div>
+
+                            <div class="ignyte-why-check-item">
+                                <div class="ignyte-why-check-icon">
+                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <circle cx="12" cy="12" r="12" fill="#CC9E36" />
+                                        <path d="M7 12.5L10.5 16L17 8.5" stroke="#090503" stroke-width="2.5"
+                                            stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </div>
+                                <span class="ignyte-why-check-text">Supports Greater Weight Loss &amp; Long-Term
+                                    Results</span>
+                            </div>
+
+                            <div class="ignyte-why-check-item">
+                                <div class="ignyte-why-check-icon">
+                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <circle cx="12" cy="12" r="12" fill="#CC9E36" />
+                                        <path d="M7 12.5L10.5 16L17 8.5" stroke="#090503" stroke-width="2.5"
+                                            stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </div>
+                                <span class="ignyte-why-check-text">Helps Improve Metabolic Health &amp; Overall
+                                    Wellbeing</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="ignyte-about-section box-grid" id="about-us">
+        <div class="container">
+
+            <!-- Top Features Pill Bar -->
+            <div class="ignyte-features-pill-bar">
+                <div class="row g-4 align-items-center">
+
+                    <!-- Feature 1 -->
+                    <div class="col-lg-4 col-md-12">
+                        <div class="ignyte-feature-card-item">
+                            <div class="ignyte-feature-icon-circle">
+                                <img src="assets/images/stethoscope.svg" class="ignyte-feature-icon-img"
+                                    alt="stethoscope">
+                            </div>
+                            <div class="ignyte-feature-text-block">
+                                <h3 class="ignyte-feature-title">Licensed Medical Providers</h3>
+                                <p class="ignyte-feature-desc">U.S.-licensed physicians and clinicians overseeing every
+                                    prescription.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Feature 2 -->
+                    <div class="col-lg-4 col-md-12">
+                        <div class="ignyte-feature-card-item">
+                            <div class="ignyte-feature-icon-circle">
+                                <img src="assets/images/checkbadge.svg" class="ignyte-feature-icon-img"
+                                    alt="checkbadge">
+                            </div>
+                            <div class="ignyte-feature-text-block">
+                                <h3 class="ignyte-feature-title">Personalized Treatment Plans</h3>
+                                <p class="ignyte-feature-desc">Protocols calibrated to your biology, goals, and medical
+                                    history.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Feature 3 -->
+                    <div class="col-lg-4 col-md-12">
+                        <div class="ignyte-feature-card-item">
+                            <div class="ignyte-feature-icon-circle">
+                                <img src="assets/images/box.svg" class="ignyte-feature-icon-img" alt="box">
+                            </div>
+                            <div class="ignyte-feature-text-block">
+                                <h3 class="ignyte-feature-title">Discreet Home Delivery</h3>
+                                <p class="ignyte-feature-desc">Temperature-controlled, unmarked packaging shipped to
+                                    your door.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Your Advantage / Journey Showcase Section -->
+            <div class="ignyte-advantage-journey-wrapper" id="yourAdvantage">
+                <!-- Section Header -->
+                <div class="ignyte-advantage-header text-center">
+                    <div class="ignyte-about-badge-pill mb-2">
+                        <span class="ignyte-about-badge-dot"></span>
+                        YOUR ADVANTAGE
+                    </div>
+                    <h2 class="ignyte-advantage-h2">
+                        Your <span class="ignyte-gold-title-highlight">journey</span> to better health<br>starts with
+                        Tirzepatide
+                    </h2>
+                </div>
+
+                <!-- Carousel / Sliding Track Wrapper -->
+                <div class="ignyte-advantage-slider-wrapper">
+                    <div class="ignyte-advantage-slider-track" id="ignyteAdvantageTrack">
+                        <!-- Card 1 -->
+                        <div class="ignyte-advantage-slide-item">
+                            <div class="ignyte-advantage-card">
+                                <img src="assets/images/tirzepatide-card-1.png"
+                                    srcset="assets/images/tirzepatide-card-1.png 1x, assets/images/tirzepatide-card-1@2x.png 2x, assets/images/tirzepatide-card-1@4x.png 4x"
+                                    alt="Take charge of your weight with Tirzepatide treatment."
+                                    class="ignyte-advantage-card-img">
+                                <div class="ignyte-advantage-card-overlay">
+                                    <p class="ignyte-advantage-card-text">
+                                        Take charge of your weight with Tirzepatide treatment.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="ignyte-advantage-slide-item">
+                            <div class="ignyte-advantage-card">
+                                <img src="assets/images/tirzepatide-card-2.png"
+                                    srcset="assets/images/tirzepatide-card-2.png 1x, assets/images/tirzepatide-card-2@2x.png 2x, assets/images/tirzepatide-card-2@4x.png 4x"
+                                    alt="Works with healthy habits to support progress."
+                                    class="ignyte-advantage-card-img">
+                                <div class="ignyte-advantage-card-overlay">
+                                    <p class="ignyte-advantage-card-text">
+                                        Works with healthy habits to support progress.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 3 -->
+                        <div class="ignyte-advantage-slide-item">
+                            <div class="ignyte-advantage-card">
+                                <img src="assets/images/tirzepatide-card-3.png"
+                                    srcset="assets/images/tirzepatide-card-3.png 1x, assets/images/tirzepatide-card-3@2x.png 2x, assets/images/tirzepatide-card-3@4x.png 4x"
+                                    alt="Designed to help reduce hunger and support wellness."
+                                    class="ignyte-advantage-card-img">
+                                <div class="ignyte-advantage-card-overlay">
+                                    <p class="ignyte-advantage-card-text">
+                                        Designed to help reduce hunger and support wellness.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 4 -->
+                        <div class="ignyte-advantage-slide-item">
+                            <div class="ignyte-advantage-card">
+                                <img src="assets/images/tirzepatide-card-4.png"
+                                    srcset="assets/images/tirzepatide-card-4.png 1x, assets/images/tirzepatide-card-4@2x.png 2x, assets/images/tirzepatide-card-4@4x.png 4x"
+                                    alt="Feel confident as you build healthier habits with Tirzepatide"
+                                    class="ignyte-advantage-card-img">
+                                <div class="ignyte-advantage-card-overlay">
+                                    <p class="ignyte-advantage-card-text">
+                                        Feel confident as you build healthier habits with Tirzepatide
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 5 (Loop Card) -->
+                        <div class="ignyte-advantage-slide-item">
+                            <div class="ignyte-advantage-card">
+                                <img src="assets/images/tirzepatide-card-5.png"
+                                    srcset="assets/images/tirzepatide-card-5@2x.png 1x, assets/images/tirzepatide-card-5@4x.png 4x"
+                                    alt="Feel better. Live stronger." class="ignyte-advantage-card-img">
+                                <div class="ignyte-advantage-card-overlay">
+                                    <p class="ignyte-advantage-card-text">
+                                        Take meaningful steps toward your wellness goals.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 6 (Loop Card) -->
+                        <div class="ignyte-advantage-slide-item">
+                            <div class="ignyte-advantage-card">
+                                <img src="assets/images/tirzepatide-card-6.png"
+                                    srcset="assets/images/tirzepatide-card-6@2x.png 1x, assets/images/tirzepatide-card-6@4x.png 4x"
+                                    alt="Progress that fits your lifestyle." class="ignyte-advantage-card-img">
+                                <div class="ignyte-advantage-card-overlay">
+                                    <p class="ignyte-advantage-card-text">
+                                        Pair your treatment with healthy routines to support lasting results.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bottom Slider Pagination / Indicator Dots -->
+                <div class="ignyte-advantage-pagination" id="ignyteAdvantagePagination" role="tablist"
+                    aria-label="Slider pagination">
+                    <button class="ignyte-advantage-dot is-active" type="button" data-index="0"
+                        aria-label="Go to Slide 1"></button>
+                    <button class="ignyte-advantage-dot" type="button" data-index="1"
+                        aria-label="Go to Slide 2"></button>
+                    <button class="ignyte-advantage-dot" type="button" data-index="2"
+                        aria-label="Go to Slide 3"></button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <div class="ignyte-section-separator pb-0">
+        <div class="container">
+            <div class="ignyte-section-divider-line"></div>
+        </div>
+    </div>
+
+    <!-- ==========================================================================
+       HEAR FROM OUR HAPPY CLIENTS (TESTIMONIALS) SECTION
+       ========================================================================== -->
+    <section class="ignyte-testimonials-section" id="review">
+        <span id="testimonials"></span>
+        <div class="container position-relative z-2">
+
+            <!-- Top Pill Badge -->
+            <div class="text-center mb-3">
+                <div class="ignyte-results-badge d-inline-flex">
+                    <span class="ignyte-badge-dot">&bull;</span>
+                    <span>DESIGNED FOR RESULTS</span>
+                </div>
+            </div>
+
+            <!-- Section H2 Title -->
+            <div class="text-center mb-3">
+                <h2 class="ignyte-testimonials-h2">
+                    Hear from our happy <span class="ignyte-gold-text">clients</span>
+                </h2>
+            </div>
+
+            <!-- Section Subtitle Paragraph -->
+            <p class="ignyte-testimonials-sub text-center mx-auto mb-4">
+                Discover what our valued clients say about their experience with our insurance services. Their feedback
+                reflects
+                our commitment to reliable coverage, fast claim support.
+            </p>
+
+            <!-- Rating Trustpilot Line -->
+            <div class="text-center mb-5">
+                <div class="ignyte-trustpilot-line">
+                    Rated <strong>4.4 / 5</strong> based on <strong>1,063 reviews</strong> on
+                    <span class="ignyte-trustpilot-brand">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="#CC9E36"
+                            style="vertical-align: -0.25rem; margin-right: 0.3rem;">
+                            <polygon
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                            </polygon>
+                        </svg>
+                        <strong>Trustpilot</strong>
+                    </span>
+                </div>
+            </div>
+
+            <!-- Horizontal Cards Slider Container -->
+            <div class="ignyte-testi-slider-wrapper">
+                <div class="ignyte-testi-slider-track" id="ignyteTestiSliderTrack">
+
+                    <!-- Testimonial Card 1 -->
+                    <div class="ignyte-testi-card">
+                        <div class="ignyte-testi-card-header">
+                            <div class="ignyte-testi-author-name">Garland C.</div>
+                            <div class="ignyte-testi-weight-badge">-38 lbs in 20 wks</div>
+                        </div>
+
+                        <div class="ignyte-testi-images-grid">
+                            <div class="ignyte-testi-img-box">
+                                <img src="assets/images/Garland-before.png" srcset="
+                  assets/images/Garland-before.png 1x,
+                  assets/images/Garland-before@2x.png 2x,
+                  assets/images/Garland-before@4x.png 4x" alt="Garland Before Weight Loss" class="ignyte-testi-img">
+                                <span class="ignyte-testi-tag">Before</span>
+                            </div>
+                            <div class="ignyte-testi-img-box">
+                                <img src="assets/images/Garland-after.png" srcset="
+                  assets/images/Garland-after.png 1x,
+                  assets/images/Garland-after@2x.png 2x,
+                  assets/images/Garland-after@4x.png 4x" alt="Garland After Weight Loss" class="ignyte-testi-img">
+                                <span class="ignyte-testi-tag">After</span>
+                            </div>
+                        </div>
+
+                        <div class="ignyte-testi-quote-box">
+                            <span class="ignyte-testi-quote-icon">
+                                <img src="assets/images/double-quote-serif-left.svg" class="ignyte-testi-quote-icon-img"
+                                    alt="double-quote-serif-left">
+                            </span>
+                            <p class="ignyte-testi-quote-text">
+                                I Had Tried Countless Diets Without Lasting Results. The Online Consultation Was Simple,
+                                My Provider
+                                Answered All My Questions, And Having Ongoing Support Kept Me Motivated. I've Never Felt
+                                More Confident
+                                In My Progress.
+                            </p>
+                        </div>
+
+                        <div class="ignyte-testi-rating-line">
+                            <img src="assets/images/star.svg">
+                            <img src="assets/images/star.svg">
+                            <img src="assets/images/star.svg">
+                            <img src="assets/images/star.svg">
+                            <img src="assets/images/star.svg">
+                            <span class="ignyte-testi-rating-score">4.7</span>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial Card 2: VIDEO CARD -->
+                    <div class="ignyte-testi-card ignyte-video-card">
+                        <div class="ignyte-testi-video-wrapper">
+                            <video class="ignyte-testi-video" poster="assets/images/testimonial-video-progress.png"
+                                playsinline loop muted autoplay>
+                                <source src="assets/videos/review.mp4" type="video/mp4">
+                            </video>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial Card 3 -->
+                    <div class="ignyte-testi-card">
+                        <div class="ignyte-testi-card-header">
+                            <div class="ignyte-testi-author-name">Jessica T.</div>
+                            <div class="ignyte-testi-weight-badge">-61 lbs in 32 wks</div>
+                        </div>
+
+                        <div class="ignyte-testi-images-grid">
+                            <div class="ignyte-testi-img-box">
+                                <img src="assets/images/Jessica-before.png" srcset="
+                  assets/images/Jessica-before.png 1x,
+                  assets/images/Jessica-before@2x.png 2x,
+                  assets/images/Jessica-before@4x.png 4x" alt="Jessica Before Weight Loss" class="ignyte-testi-img">
+                                <span class="ignyte-testi-tag">Before</span>
+                            </div>
+                            <div class="ignyte-testi-img-box">
+                                <img src="assets/images/Jessica-after.png" srcset="
+                  assets/images/Jessica-after.png 1x,
+                  assets/images/Jessica-after@2x.png 2x,
+                  assets/images/Jessica-after@4x.png 4x" alt="Jessica After Weight Loss" class="ignyte-testi-img">
+                                <span class="ignyte-testi-tag">After</span>
+                            </div>
+                        </div>
+
+                        <div class="ignyte-testi-quote-box">
+                            <span class="ignyte-testi-quote-icon">
+                                <img src="assets/images/double-quote-serif-left.svg" class="ignyte-testi-quote-icon-img"
+                                    alt="double-quote-serif-left">
+                            </span>
+                            <p class="ignyte-testi-quote-text">
+                                Managing My Weight Always Felt Overwhelming Until I Started This Program. The
+                                Personalized Treatment
+                                Plan Fit My Lifestyle, And The Care Team Checked In Regularly To Make Sure I Stayed On
+                                Track. It Truly
+                                Changed My Life.
+                            </p>
+                        </div>
+
+                        <div class="ignyte-testi-rating-line">
+                            <img src="assets/images/star.svg">
+                            <img src="assets/images/star.svg">
+                            <img src="assets/images/star.svg">
+                            <img src="assets/images/star.svg">
+                            <img src="assets/images/star.svg">
+                            <span class="ignyte-testi-rating-score">4.7</span>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial Card 4 -->
+                    <div class="ignyte-testi-card">
+                        <div class="ignyte-testi-card-header">
+                            <div class="ignyte-testi-author-name">Michael R.</div>
+                            <div class="ignyte-testi-weight-badge">-45 lbs in 24 wks</div>
+                        </div>
+
+                        <div class="ignyte-testi-images-grid">
+                            <div class="ignyte-testi-img-box">
+                                <img src="assets/images/Michele-before.png" srcset="
+                  assets/images/Michele-before.png 1x,
+                  assets/images/Michele-before@2x.png 2x,
+                  assets/images/Michele-before@4x.png 4x" alt="Michele Before Weight Loss" class="ignyte-testi-img">
+                                <span class="ignyte-testi-tag">Before</span>
+                            </div>
+                            <div class="ignyte-testi-img-box">
+                                <img src="assets/images/Michele-after.png" srcset="
+                  assets/images/Michele-after.png 1x,
+                  assets/images/Michele-after@2x.png 2x,
+                  assets/images/Michele-after@4x.png 4x" alt="Michael After Weight Loss" class="ignyte-testi-img">
+                                <span class="ignyte-testi-tag">After</span>
+                            </div>
+                        </div>
+
+                        <div class="ignyte-testi-quote-box">
+                            <span class="ignyte-testi-quote-icon"><img src="assets/images/double-quote-serif-left.svg"
+                                    class="ignyte-testi-quote-icon-img" alt="double-quote-serif-left"></span>
+                            <p class="ignyte-testi-quote-text">
+                                The progress has been incredible! Starting this physician-led weight loss journey was
+                                the best decision
+                                I ever made for my long term health and energy levels.
+                            </p>
+                        </div>
+
+                        <div class="ignyte-testi-rating-line">
+                            <img src="assets/images/star.svg">
+                            <img src="assets/images/star.svg">
+                            <img src="assets/images/star.svg">
+                            <img src="assets/images/star.svg">
+                            <img src="assets/images/star.svg">
+                            <span class="ignyte-testi-rating-score">5.0</span>
+                        </div>
+                    </div>
+                    <div class="ignyte-testi-card">
+                        <div class="ignyte-testi-card-header">
+                            <div class="ignyte-testi-author-name">Garland C.</div>
+                            <div class="ignyte-testi-weight-badge">-38 lbs in 20 wks</div>
+                        </div>
+
+                        <div class="ignyte-testi-images-grid">
+                            <div class="ignyte-testi-img-box">
+                                <img src="assets/images/Garland-before.png" srcset="
+                  assets/images/Garland-before.png 1x,
+                  assets/images/Garland-before@2x.png 2x,
+                  assets/images/Garland-before@4x.png 4x" alt="Garland Before Weight Loss" class="ignyte-testi-img">
+                                <span class="ignyte-testi-tag">Before</span>
+                            </div>
+                            <div class="ignyte-testi-img-box">
+                                <img src="assets/images/Garland-after.png" srcset="
+                  assets/images/Garland-after.png 1x,
+                  assets/images/Garland-after@2x.png 2x,
+                  assets/images/Garland-after@4x.png 4x" alt="Garland After Weight Loss" class="ignyte-testi-img">
+                                <span class="ignyte-testi-tag">After</span>
+                            </div>
+                        </div>
+
+                        <div class="ignyte-testi-quote-box">
+                            <span class="ignyte-testi-quote-icon"> <img src="assets/images/double-quote-serif-left.svg"
+                                    class="ignyte-testi-quote-icon-img" alt="double-quote-serif-left"></span>
+                            <p class="ignyte-testi-quote-text">
+                                I Had Tried Countless Diets Without Lasting Results. The Online Consultation Was Simple,
+                                My Provider
+                                Answered All My Questions, And Having Ongoing Support Kept Me Motivated. I've Never Felt
+                                More Confident
+                                In My Progress.
+                            </p>
+                        </div>
+
+                        <div class="ignyte-testi-rating-line">
+                            <img src="assets/images/star.svg">
+                            <img src="assets/images/star.svg">
+                            <img src="assets/images/star.svg">
+                            <img src="assets/images/star.svg">
+                            <img src="assets/images/star.svg">
+                            <span class="ignyte-testi-rating-score">4.7</span>
+                        </div>
+                    </div>
+                    <div class="ignyte-testi-card">
+                        <div class="ignyte-testi-card-header">
+                            <div class="ignyte-testi-author-name">Jessica T.</div>
+                            <div class="ignyte-testi-weight-badge">-61 lbs in 32 wks</div>
+                        </div>
+
+                        <div class="ignyte-testi-images-grid">
+                            <div class="ignyte-testi-img-box">
+                                <img src="assets/images/Jessica-before.png" srcset="
+                  assets/images/Jessica-before.png 1x,
+                  assets/images/Jessica-before@2x.png 2x,
+                  assets/images/Jessica-before@4x.png 4x" alt="Jessica Before Weight Loss" class="ignyte-testi-img">
+                                <span class="ignyte-testi-tag">Before</span>
+                            </div>
+                            <div class="ignyte-testi-img-box">
+                                <img src="assets/images/Jessica-after.png" srcset="
+                  assets/images/Jessica-after.png 1x,
+                  assets/images/Jessica-after@2x.png 2x,
+                  assets/images/Jessica-after@4x.png 4x" alt="Jessica After Weight Loss" class="ignyte-testi-img">
+                                <span class="ignyte-testi-tag">After</span>
+                            </div>
+                        </div>
+
+                        <div class="ignyte-testi-quote-box">
+                            <span class="ignyte-testi-quote-icon"> <img src="assets/images/double-quote-serif-left.svg"
+                                    class="ignyte-testi-quote-icon-img" alt="double-quote-serif-left"></span>
+                            <p class="ignyte-testi-quote-text">
+                                Managing My Weight Always Felt Overwhelming Until I Started This Program. The
+                                Personalized Treatment
+                                Plan Fit My Lifestyle, And The Care Team Checked In Regularly To Make Sure I Stayed On
+                                Track. It Truly
+                                Changed My Life.
+                            </p>
+                        </div>
+
+                        <div class="ignyte-testi-rating-line">
+                            <img src="assets/images/star.svg">
+                            <img src="assets/images/star.svg">
+                            <img src="assets/images/star.svg">
+                            <img src="assets/images/star.svg">
+                            <img src="assets/images/star.svg">
+                            <span class="ignyte-testi-rating-score">4.7</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Custom Horizontal Scrollbar Bar (Inside Container) -->
+            <div class="container position-relative z-2">
+                <div class="ignyte-testi-scrollbar-wrapper mt-4">
+                    <div class="ignyte-testi-scrollbar-track" id="ignyteTestiScrollTrack">
+                        <div class="ignyte-testi-scrollbar-thumb" id="ignyteTestiScrollThumb"></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================================================================
+       PURITY & QUALITY BADGES SECTION
+       ========================================================================== -->
+    <section class="ignyte-purity-badges-section" id="purityBadges">
+        <div class="container position-relative z-2">
+            <div class="row g-4 justify-content-center ignyte-badges-row">
+                <!-- Badge 1: Silicone Free -->
+                <div class="col-xl-2 col-lg-2 col-md-4 col-6">
+                    <div class="ignyte-purity-badge-card">
+                        <div class="ignyte-purity-icon">
+                            <img src="assets/images/funnel.svg" class="ignyte-feature-icon-img" alt="funnel">
+                        </div>
+                        <span class="ignyte-purity-label">Silicone Free</span>
+                    </div>
+                </div>
+
+                <!-- Badge 2: Eco Friendly -->
+                <div class="col-xl-2 col-lg-2 col-md-4 col-6">
+                    <div class="ignyte-purity-badge-card">
+                        <div class="ignyte-purity-icon">
+                            <img src="assets/images/tree.svg" class="ignyte-feature-icon-img" alt="tree">
+                        </div>
+                        <span class="ignyte-purity-label">Eco Friendly</span>
+                    </div>
+                </div>
+
+                <!-- Badge 3: Cruelty Free -->
+                <div class="col-xl-2 col-lg-2 col-md-4 col-6">
+                    <div class="ignyte-purity-badge-card">
+                        <div class="ignyte-purity-icon">
+                            <img src="assets/images/cruetly.svg" class="ignyte-feature-icon-img" alt="cruetly">
+                        </div>
+                        <span class="ignyte-purity-label">Cruelty Free</span>
+                    </div>
+                </div>
+
+                <!-- Badge 4: Gluten Free -->
+                <div class="col-xl-2 col-lg-2 col-md-4 col-6">
+                    <div class="ignyte-purity-badge-card">
+                        <div class="ignyte-purity-icon">
+                            <img src="assets/images/Gluten.svg" class="ignyte-feature-icon-img" alt="Gluten">
+                        </div>
+                        <span class="ignyte-purity-label">Gluten Free</span>
+                    </div>
+                </div>
+
+                <!-- Badge 5: Paraben Free -->
+                <div class="col-xl-2 col-lg-2 col-md-4 col-6">
+                    <div class="ignyte-purity-badge-card">
+                        <div class="ignyte-purity-icon">
+                            <img src="assets/images/Paraben.svg" class="ignyte-feature-icon-img" alt="Gluten">
+                        </div>
+                        <span class="ignyte-purity-label">Paraben Free</span>
+                    </div>
+                </div>
+
+                <!-- Badge 6: Sulphate Free -->
+                <div class="col-xl-2 col-lg-2 col-md-4 col-6">
+                    <div class="ignyte-purity-badge-card">
+                        <div class="ignyte-purity-icon">
+                            <img src="assets/images/Sulphate.svg" class="ignyte-feature-icon-img" alt="Gluten">
+                        </div>
+                        <span class="ignyte-purity-label">Sulphate Free</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================
+     ========================================================
+       STILL HAVE QUESTIONS (FAQ) SECTION
+       ========================================================================== -->
+    <section class="ignyte-faq-section" id="faq">
+        <div class="container position-relative z-2">
+            <div class="row g-5">
+
+                <!-- Left Column: Accordion Questions -->
+                <div class="col-lg-6">
+                    <div class="ignyte-results-badge d-inline-flex mb-3">
+                        <span class="ignyte-badge-dot">&bull;</span>
+                        <span>FAQ</span>
+                    </div>
+
+                    <h2 class="ignyte-faq-h2">
+                        Still have <span class="ignyte-gold-text">Questions ?</span>
+                    </h2>
+
+                    <p class="ignyte-faq-sub">
+                        Everything you need to know, answered honestly.
+                    </p>
+
+                    <!-- Accordion Container -->
+                    <div class="ignyte-faq-accordion mt-4" id="ignyteFaqAccordion">
+
+                        <!-- FAQ Item 1 -->
+                        <div class="ignyte-faq-item">
+                            <button class="ignyte-faq-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#faqCollapse1" aria-expanded="false" aria-controls="faqCollapse1">
+                                <span>What is medical weight loss treatment?</span>
+                                <span class="ignyte-faq-icon">
+                                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#CC9E36"
+                                        stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                        <polyline points="6 9 12 15 18 9"></polyline>
+                                    </svg>
+                                </span>
+                            </button>
+                            <div id="faqCollapse1" class="collapse" data-bs-parent="#ignyteFaqAccordion">
+                                <div class="ignyte-faq-body">
+                                    Medical weight loss is a physician-supervised program tailored to your body's unique
+                                    biology using
+                                    FDA-studied GLP-1 medications, lifestyle guidance, and ongoing clinical check-ins.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- FAQ Item 2 (Active/Expanded) -->
+                        <div class="ignyte-faq-item is-active">
+                            <button class="ignyte-faq-button" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#faqCollapse2" aria-expanded="true" aria-controls="faqCollapse2">
+                                <span>How does the treatment work?</span>
+                                <span class="ignyte-faq-icon">
+                                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#CC9E36"
+                                        stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                        <polyline points="6 9 12 15 18 9"></polyline>
+                                    </svg>
+                                </span>
+                            </button>
+                            <div id="faqCollapse2" class="collapse show" data-bs-parent="#ignyteFaqAccordion">
+                                <div class="ignyte-faq-body">
+                                    A personalized weight loss program that combines prescription medication with expert
+                                    medical
+                                    guidance.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- FAQ Item 3 -->
+                        <div class="ignyte-faq-item">
+                            <button class="ignyte-faq-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#faqCollapse3" aria-expanded="false" aria-controls="faqCollapse3">
+                                <span>Who is eligible for treatment?</span>
+                                <span class="ignyte-faq-icon">
+                                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#CC9E36"
+                                        stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                        <polyline points="6 9 12 15 18 9"></polyline>
+                                    </svg>
+                                </span>
+                            </button>
+                            <div id="faqCollapse3" class="collapse" data-bs-parent="#ignyteFaqAccordion">
+                                <div class="ignyte-faq-body">
+                                    Adults seeking sustainable weight loss who meet clinical criteria evaluated by our
+                                    licensed
+                                    physicians
+                                    during your initial online consultation.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- FAQ Item 4 -->
+                        <div class="ignyte-faq-item">
+                            <button class="ignyte-faq-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#faqCollapse4" aria-expanded="false" aria-controls="faqCollapse4">
+                                <span>How soon will I see results?</span>
+                                <span class="ignyte-faq-icon">
+                                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#CC9E36"
+                                        stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                        <polyline points="6 9 12 15 18 9"></polyline>
+                                    </svg>
+                                </span>
+                            </button>
+                            <div id="faqCollapse4" class="collapse" data-bs-parent="#ignyteFaqAccordion">
+                                <div class="ignyte-faq-body">
+                                    Most patients start noticing initial progress within 2 to 4 weeks of starting
+                                    treatment, with
+                                    continuous
+                                    improvements as dosage is optimized.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- FAQ Item 5 -->
+                        <div class="ignyte-faq-item">
+                            <button class="ignyte-faq-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#faqCollapse5" aria-expanded="false" aria-controls="faqCollapse5">
+                                <span>Are there any side effects?</span>
+                                <span class="ignyte-faq-icon">
+                                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#CC9E36"
+                                        stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                        <polyline points="6 9 12 15 18 9"></polyline>
+                                    </svg>
+                                </span>
+                            </button>
+                            <div id="faqCollapse5" class="collapse" data-bs-parent="#ignyteFaqAccordion">
+                                <div class="ignyte-faq-body">
+                                    Side effects are generally mild, such as temporary nausea, which typically subsides
+                                    as your body
+                                    adjusts.
+                                    Your medical team is available 24/7 to support you.
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Right Column: Doctor Consultation Image & Glass Card -->
+                <div class="col-lg-6">
+                    <div class="ignyte-faq-image-wrapper">
+                        <img src="assets/images/faq.png" srcset="
+                  assets/images/faq.png 1x,
+                  assets/images/faq@2x.png 2x,
+                  assets/images/faq@4x.png 4x" alt="Ignyte Medical Doctors Consultation" class="ignyte-faq-img">
+
+                        <!-- Floating Translucent Badge Card -->
+                        <div class="ignyte-faq-floating-badge">
+                            <div class="ignyte-faq-icon-circle">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#16110A"
+                                    stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                                    <circle cx="12" cy="11" r="1"></circle>
+                                    <circle cx="8" cy="11" r="1"></circle>
+                                    <circle cx="16" cy="11" r="1"></circle>
+                                </svg>
+                            </div>
+                            <h4 class="ignyte-faq-badge-title">Still Have Questions ?</h4>
+                            <p class="ignyte-faq-badge-desc">
+                                What question or topic would you like assistance with today?
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- ==========================================================================
+       FOOTER SECTION
+       ========================================================================== -->
+    <footer class="ignyte-footer" id="footer">
+        <div class="container position-relative z-2">
+
+            <!-- ====================================================================
+           DESKTOP FOOTER VIEW (d-none d-lg-block)
+           ==================================================================== -->
+            <div class="d-none d-lg-block ignyte-footer-desktop-view">
+                <div class="row g-4 align-items-start">
+
+                    <!-- Left Area: Logo + Popular + Have A Question + Help + Disclaimer -->
+                    <div class="col-lg-9">
+                        <div class="row g-4 mb-4 align-items-start">
+                            <!-- Brand Logo -->
+                            <div class="col-3">
+                                <div class="ignyte-footer-brand">
+                                    <img src="assets/images/logo.png" srcset="
+                    assets/images/logo.png 1x,
+                    assets/images/logo@2x.png 2x,
+                    assets/images/logo@4x.png 4x" alt="IGNYTE Health Logo" class="ignyte-footer-logo">
+                                </div>
+                            </div>
+
+                            <!-- Popular -->
+                            <div class="col-3">
+                                <h5 class="ignyte-footer-heading">Popular</h5>
+                                <ul class="ignyte-footer-links">
+                                    <li><a href="#medications">Injectable Semaglutide</a></li>
+                                    <li><a href="#medications">Injectable Tirzepatide</a></li>
+                                </ul>
+                            </div>
+
+                            <!-- Have a Question ? -->
+                            <div class="col-3">
+                                <h5 class="ignyte-footer-heading">Have a Question ?</h5>
+                                <ul class="ignyte-footer-links">
+                                    <li><a href="#">Member Login</a></li>
+                                    <li><a href="mailto:support@ignyte.com">support@ignyte.com</a></li>
+                                    <li><a href="#">Contact Us</a></li>
+                                </ul>
+                            </div>
+
+                            <!-- Help -->
+                            <div class="col-3">
+                                <h5 class="ignyte-footer-heading">Help</h5>
+                                <ul class="ignyte-footer-links">
+                                    <li><a href="#">Customer Support</a></li>
+                                    <li><a href="#how-it-works">How it Works</a></li>
+                                    <li><a href="#faq">FAQ</a></li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Disclaimer directly under the 4 columns on desktop -->
+                        <div class="ignyte-footer-disclaimer-wrapper mt-4 pt-2">
+                            <p class="ignyte-footer-disclaimer">
+                                <strong class="ignyte-gold-disclaimer">Disclaimer:</strong> Results vary based on
+                                individual health,
+                                starting weight, and program adherence. Weight and inch loss are not guaranteed and
+                                require following
+                                clinician
+                                guidance, a reduced-calorie diet, and regular physical activity. Medications are
+                                prescribed at the
+                                discretion of
+                                licensed providers and may not be suitable for everyone. Always consult a healthcare
+                                professional before
+                                starting
+                                any weight-loss or longevity program. Clinical references are based on published studies
+                                of GLP-1
+                                therapies
+                                combined with lifestyle changes. Pure One MD is not affiliated with, nor does it claim
+                                equivalence to,
+                                any
+                                FDA-approved branded medications. All trademarks belong to their respective owners.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Legal Column -->
+                    <div class="col-lg-2">
+                        <h5 class="ignyte-footer-heading">Legal</h5>
+                        <ul class="ignyte-footer-links">
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Returns &amp; Refund Policy</a></li>
+                            <li><a href="#">Terms Of Use</a></li>
+                            <li><a href="#">HIPAA Notice</a></li>
+                            <li><a href="#">CCPA Opt-Out</a></li>
+                            <li><a href="#">Partner Information</a></li>
+                            <li><a href="#">Tele Health Consent</a></li>
+                            <li><a href="#">Safety</a></li>
+                            <li><a href="#">States Available</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Badges Column -->
+                    <div class="col-lg-1 text-end">
+                        <div class="ignyte-footer-seals d-inline-flex flex-column align-items-end gap-3">
+                            <img src="assets/images/fda-approved.png" srcset="
+                assets/images/fda-approved.png 1x,
+                assets/images/fda-approved@2x.png 2x,
+                assets/images/fda-approved@4x.png 4x" alt="FDA Approved Seal" class="ignyte-seal-badge">
+                            <img src="assets/images/hipaa-compliant.png" srcset="
+                assets/images/hipaa-compliant.png 1x,
+                assets/images/hipaa-compliant@2x.png 2x,
+                assets/images/hipaa-compliant@4x.png 4x" alt="HIPAA Compliant Seal" class="ignyte-seal-badge">
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- ====================================================================
+           MOBILE FOOTER VIEW (d-block d-lg-none)
+           ==================================================================== -->
+            <div class="d-block d-lg-none ignyte-footer-mobile-view">
+                <!-- Centered Brand Logo -->
+                <div class="ignyte-footer-top-brand text-center mb-4 pb-3">
+                    <img src="assets/images/logo.png" srcset="
+            assets/images/logo.png 1x,
+            assets/images/logo@2x.png 2x,
+            assets/images/logo@4x.png 4x" alt="IGNYTE Health Logo" class="ignyte-footer-logo">
+                </div>
+
+                <!-- 2-Column Mobile Grid -->
+                <div class="row g-4 align-items-start">
+                    <!-- Left Column (Popular + Help + Badges) -->
+                    <div class="col-6">
+                        <div class="mb-4 pb-2">
+                            <h5 class="ignyte-footer-heading">Popular</h5>
+                            <ul class="ignyte-footer-links">
+                                <li><a href="#medications">Injectable Semaglutide</a></li>
+                                <li><a href="#medications">Injectable Tirzepatide</a></li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h5 class="ignyte-footer-heading">Help</h5>
+                            <ul class="ignyte-footer-links">
+                                <li><a href="#">Customer Support</a></li>
+                                <li><a href="#how-it-works">How It Works</a></li>
+                                <li><a href="#faq">FAQs</a></li>
+                            </ul>
+                            <div class="ignyte-footer-seals-mobile d-flex gap-3 mt-4 pt-2">
+                                <img src="assets/images/fda-approved.png" srcset="
+                  assets/images/fda-approved.png 1x,
+                  assets/images/fda-approved@2x.png 2x,
+                  assets/images/fda-approved@4x.png 4x" alt="FDA Approved Seal" class="ignyte-seal-badge">
+                                <img src="assets/images/hipaa-compliant.png" srcset="
+                  assets/images/hipaa-compliant.png 1x,
+                  assets/images/hipaa-compliant@2x.png 2x,
+                  assets/images/hipaa-compliant@4x.png 4x" alt="HIPAA Compliant Seal" class="ignyte-seal-badge">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column (Have a Question + Legal) -->
+                    <div class="col-6">
+                        <div class="mb-4 pb-2">
+                            <h5 class="ignyte-footer-heading">Have A Question?</h5>
+                            <ul class="ignyte-footer-links">
+                                <li><a href="#">Member Login</a></li>
+                                <li><a href="mailto:support@telemedirx.com">support@telemedirx.com</a></li>
+                                <li><a href="#">Contact Us</a></li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h5 class="ignyte-footer-heading">Legal</h5>
+                            <ul class="ignyte-footer-links">
+                                <li><a href="#">Privacy Policy</a></li>
+                                <li><a href="#">Returns &amp; Refund Policy</a></li>
+                                <li><a href="#">Terms Of Use</a></li>
+                                <li><a href="#">HIPAA Notice</a></li>
+                                <li><a href="#">CCPA Opt-Out</a></li>
+                                <li><a href="#">Partner Information</a></li>
+                                <li><a href="#">Tele Health Consent</a></li>
+                                <li><a href="#">Safety</a></li>
+                                <li><a href="#">States Available</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Full-Width Disclaimer on Mobile -->
+                <div class="ignyte-footer-disclaimer-wrapper mt-4 pt-3">
+                    <p class="ignyte-footer-disclaimer">
+                        <strong class="ignyte-gold-disclaimer">Disclaimer:</strong> Results vary based on individual
+                        health,
+                        starting weight, and program adherence. Weight and inch loss are not guaranteed and require
+                        following
+                        clinician
+                        guidance, a reduced-calorie diet, and regular physical activity. Medications are prescribed at
+                        the
+                        discretion of
+                        licensed providers and may not be suitable for everyone. Always consult a healthcare
+                        professional before
+                        starting
+                        any weight-loss or longevity program. Clinical references are based on published studies of
+                        GLP-1 therapies
+                        combined with lifestyle changes. Pure One MD is not affiliated with, nor does it claim
+                        equivalence to, any
+                        FDA-approved branded medications. All trademarks belong to their respective owners.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Bottom Horizontal Divider Line & Copyright -->
+            <div class="ignyte-footer-section-separator mt-4 pt-2">
+                <div class="ignyte-footer-section-divider-line"></div>
+            </div>
+            <div class="ignyte-footer-copyright-wrapper text-center">
+                <p class="ignyte-footer-copyright m-0">
+                    &copy; 2026 <strong>Ignyte</strong> | All Rights Reserved.
+                </p>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- ==========================================================================
+       PROFESSIONAL SEARCH OVERLAY MODAL
+       ========================================================================== -->
+    <div class="ignyte-search-overlay" id="ignyteSearchOverlay" role="dialog" aria-modal="true"
+        aria-label="Search IGNYTE Care Programs">
+        <div class="ignyte-search-card">
+            <button class="ignyte-search-close-btn" id="ignyteSearchClose" aria-label="Close Search">
+                <i class="bi bi-x-lg"></i>
+            </button>
+
+            <h3 class="ignyte-search-title">Search Treatments &amp; Care</h3>
+
+            <div class="ignyte-search-input-box">
+                <input type="text" class="ignyte-search-input-field" id="ignyteSearchInput"
+                    placeholder="Search Semaglutide, Tirzepatide, pricing, dosage..." autocomplete="off">
+                <button class="ignyte-search-submit-btn" aria-label="Submit Search">Search</button>
+            </div>
+
+            <div class="ignyte-popular-searches">
+                <span class="ignyte-popular-label">Popular Searches:</span>
+                <div class="ignyte-tags-list">
+                    <span class="ignyte-tag-item" data-tag="Semaglutide Injection">Semaglutide Injection</span>
+                    <span class="ignyte-tag-item" data-tag="Tirzepatide Program">Tirzepatide Program</span>
+                    <span class="ignyte-tag-item" data-tag="Physician Consultation">Physician Consultation</span>
+                    <span class="ignyte-tag-item" data-tag="Monthly Pricing">Monthly Pricing</span>
+                    <span class="ignyte-tag-item" data-tag="Lab Tests">Lab Tests</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 Bundle JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom Main JS -->
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>

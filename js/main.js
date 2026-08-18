@@ -95,6 +95,14 @@ document.addEventListener('DOMContentLoaded', () => {
         navBackdrop.classList.remove('is-active');
       }
       document.body.classList.remove('ignyte-nav-open');
+
+      // Reset any active dropdown states
+      const activeDropdowns = navMenuWrapper.querySelectorAll('.ignyte-nav-item.active-mobile, .ignyte-nav-item.is-open');
+      activeDropdowns.forEach((item) => {
+        item.classList.remove('active-mobile', 'is-open');
+        const link = item.querySelector('.ignyte-nav-link');
+        if (link) link.setAttribute('aria-expanded', 'false');
+      });
     }
   }
 
@@ -154,18 +162,38 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // Mobile toggle for treatments dropdown
-  if (dropdownNavItem) {
-    const dropdownLink = dropdownNavItem.querySelector('.ignyte-nav-link');
-    if (dropdownLink) {
-      dropdownLink.addEventListener('click', (e) => {
+  const dropdownNavItems = document.querySelectorAll('.ignyte-nav-item');
+  dropdownNavItems.forEach((item) => {
+    const panel = item.querySelector('.ignyte-dropdown-panel');
+    const triggerLink = item.querySelector('.ignyte-nav-link');
+
+    if (panel && triggerLink) {
+      triggerLink.addEventListener('click', (e) => {
         if (window.innerWidth <= 991) {
           e.preventDefault();
           e.stopPropagation();
-          dropdownNavItem.classList.toggle('active-mobile');
+          const isCurrentlyActive = item.classList.contains('active-mobile');
+
+          // Close any other open dropdowns
+          dropdownNavItems.forEach((other) => {
+            if (other !== item) {
+              other.classList.remove('active-mobile', 'is-open');
+              const otherLink = other.querySelector('.ignyte-nav-link');
+              if (otherLink) otherLink.setAttribute('aria-expanded', 'false');
+            }
+          });
+
+          if (isCurrentlyActive) {
+            item.classList.remove('active-mobile', 'is-open');
+            triggerLink.setAttribute('aria-expanded', 'false');
+          } else {
+            item.classList.add('active-mobile', 'is-open');
+            triggerLink.setAttribute('aria-expanded', 'true');
+          }
         }
       });
     }
-  }
+  });
 
   // --------------------------------------------------------------------------
   // SCROLL & LOAD PROGRESS BAR & NUMBER COUNTER ANIMATION

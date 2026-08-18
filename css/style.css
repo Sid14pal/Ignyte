@@ -268,11 +268,17 @@ h6 {
 
 .ignyte-dropdown-arrow {
   font-size: 1.4rem;
-  transition: transform 0.3s ease;
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
   color: #fff;
+  display: inline-block;
+  transform: rotate(0deg);
+  transform-origin: center center;
 }
 
-.ignyte-nav-item:hover .ignyte-dropdown-arrow {
+.ignyte-nav-item:hover>.ignyte-nav-link .ignyte-dropdown-arrow,
+.ignyte-nav-item.active-mobile>.ignyte-nav-link .ignyte-dropdown-arrow,
+.ignyte-nav-item.is-open>.ignyte-nav-link .ignyte-dropdown-arrow,
+.ignyte-nav-link[aria-expanded="true"] .ignyte-dropdown-arrow {
   transform: rotate(180deg);
 }
 
@@ -359,7 +365,7 @@ h6 {
   position: relative;
   background: var(--ignyte-btn-inner-bg) padding-box,
     var(--ignyte-border-gold-gradient) border-box;
-  border: 0.14rem solid transparent;
+  border: 0.17rem solid transparent;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -372,12 +378,12 @@ h6 {
 
 /* Sign In Button */
 .ignyte-btn-signin {
-  padding: 1.2rem 6.6rem;
+  padding: 1rem 5.6rem;
   border-radius: 5rem;
   position: relative;
   background: var(--ignyte-btn-inner-bg) padding-box,
     var(--ignyte-border-gold-gradient) border-box;
-  border: 0.14rem solid transparent;
+  border: 0.16rem solid transparent;
   color: #ffffff;
   font-size: 1.8rem;
   font-weight: 600;
@@ -970,11 +976,16 @@ h6 {
   .ignyte-dropdown-arrow {
     font-size: 1.4rem;
     color: #FFFFFF;
-    transition: transform 0.3s ease;
+    display: inline-block !important;
+    transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    transform: rotate(0deg);
+    transform-origin: center center;
   }
 
-  .ignyte-nav-item.active-mobile .ignyte-dropdown-arrow {
-    transform: rotate(180deg);
+  .ignyte-nav-item.active-mobile>.ignyte-nav-link .ignyte-dropdown-arrow,
+  .ignyte-nav-item.is-open>.ignyte-nav-link .ignyte-dropdown-arrow,
+  .ignyte-nav-link[aria-expanded="true"] .ignyte-dropdown-arrow {
+    transform: rotate(180deg) !important;
   }
 
   .ignyte-dropdown-panel {
@@ -1158,7 +1169,7 @@ h6 {
    -------------------------------------------------------------------------- */
 .ignyte-about-section {
   position: relative;
-  padding: 0rem 0 7rem 0;
+  padding: 0rem 0 5rem 0;
   background: var(--ignyte-dark-bg);
   overflow: hidden;
 }
@@ -3895,7 +3906,7 @@ h6 {
 
 .ignyte-testimonials-section {
   position: relative;
-  padding: 8rem 0 8rem;
+  padding: 6rem 0 8rem;
   background: var(--ignyte-dark-bg);
   overflow: hidden;
 }
@@ -4389,8 +4400,8 @@ h6 {
    TABLET
    ========================================================= */
 
-/* Tablet & iPad Air (769px to 1199px) */
-@media (min-width: 769px) and (max-width: 1199px) {
+/* Tablet, iPad Air & iPad Pro (769px to 1366px) */
+@media (min-width: 769px) and (max-width: 1366px) {
 
   .ignyte-testimonials-section {
     padding: 6rem 0 7rem;
@@ -4420,6 +4431,28 @@ h6 {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    height: 44rem;
+    min-height: 44rem;
+    max-height: 44rem;
+    padding: 2.2rem 2rem 2rem;
+  }
+
+  .ignyte-video-card {
+    height: 44rem;
+    min-height: 44rem;
+    max-height: 44rem;
+    padding: 1.6rem;
+  }
+
+  .ignyte-video-card .ignyte-testi-video-wrapper {
+    height: 100%;
+    max-height: 100%;
+  }
+
+  .ignyte-video-card .ignyte-testi-video {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
   }
 
   .ignyte-testi-card-header {
@@ -4427,7 +4460,7 @@ h6 {
     align-items: center;
     justify-content: space-between;
     gap: 0.6rem;
-    margin-bottom: 1.4rem;
+    margin-bottom: 1.2rem;
   }
 
   .ignyte-testi-author-name {
@@ -4456,15 +4489,15 @@ h6 {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 0.8rem;
-    margin-bottom: 1.4rem;
+    margin-bottom: 1.2rem;
     width: 100%;
   }
 
   .ignyte-testi-img-box {
     position: relative;
     width: 100%;
-    height: auto;
-    aspect-ratio: 1 / 1;
+    height: 13.5rem;
+    aspect-ratio: auto;
     border-radius: 1.2rem;
     overflow: hidden;
   }
@@ -4478,13 +4511,13 @@ h6 {
   }
 
   .ignyte-testi-quote-box {
-    margin-bottom: 1rem;
+    margin-bottom: 0.8rem;
     flex: 1;
-    min-height: 6rem;
+    min-height: auto;
   }
 
   .ignyte-testi-quote-text {
-    font-size: 1.3rem;
+    font-size: 1.35rem;
     line-height: 1.5;
     color: var(--ignyte-body-text);
   }
@@ -4492,6 +4525,7 @@ h6 {
   .ignyte-testi-rating-line {
     padding-top: 0.6rem;
     gap: 0.4rem;
+    margin-top: auto;
   }
 
   .ignyte-testi-rating-score {
@@ -4518,14 +4552,11 @@ h6 {
     flex: 0 0 calc((100vw - 6.8rem) / 2);
     width: calc((100vw - 6.8rem) / 2);
     max-width: calc((100vw - 6.8rem) / 2);
-    height: auto;
-    min-height: 41rem;
-    padding: 2rem 1.6rem 1.8rem;
   }
 }
 
-/* iPad Air Landscape & Larger Tablets (992px to 1199px) - Exactly 3 full cards in view */
-@media (min-width: 992px) and (max-width: 1199px) {
+/* iPad Air Landscape & iPad Pro (992px to 1366px) - Exactly 3 full cards in view */
+@media (min-width: 992px) and (max-width: 1366px) {
   .ignyte-testi-slider-track {
     padding-left: 3rem;
     padding-right: 3rem;
@@ -4537,9 +4568,6 @@ h6 {
     flex: 0 0 calc((100vw - 10.8rem) / 3);
     width: calc((100vw - 10.8rem) / 3);
     max-width: calc((100vw - 10.8rem) / 3);
-    height: auto;
-    min-height: 41rem;
-    padding: 2rem 1.8rem 1.8rem;
   }
 }
 
@@ -5154,7 +5182,7 @@ h6 {
 
 .ignyte-prod-showcase-section {
   position: relative;
-  padding: 3rem 0 10rem;
+  padding: 4rem 0 10rem;
 }
 
 /* Background Atmosphere & Decorative Gradients */
@@ -6793,5 +6821,390 @@ h6 {
   .ignyte-purity-badge-card {
     padding: 2.5rem 1.4rem;
     min-height: 16rem;
+  }
+}
+
+/* ==========================================================================
+   IGNYTE LOGIN PAGE STYLES
+   ========================================================================== */
+.ignyte-login-page-wrapper {
+  min-height: 100vh;
+  background: var(--ignyte-dark-bg);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow-x: clip;
+}
+
+.ignyte-login-header {
+  position: relative;
+  z-index: 100;
+  padding-top: 3rem;
+  padding-bottom: 2rem;
+}
+
+.ignyte-login-navbar-pill {
+  background: #161310;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 9rem;
+  backdrop-filter: blur(0.8rem);
+  -webkit-backdrop-filter: blur(0.8rem);
+  padding: 1.2rem 3.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 9.5rem;
+}
+
+.ignyte-return-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.9rem;
+  color: #FFFFFF;
+  font-size: 1.45rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.ignyte-return-link:hover {
+  color: var(--ignyte-gold-light);
+}
+
+.ignyte-return-link .ignyte-return-arrow {
+  font-size: 1.7rem;
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+.ignyte-return-link:hover .ignyte-return-arrow {
+  transform: translateX(-4px);
+}
+
+.ignyte-login-main-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2.5rem 1.5rem 5rem;
+  position: relative;
+  z-index: 10;
+  width: 100%;
+}
+
+.ignyte-login-card-container {
+  width: 100%;
+  max-width: 55rem;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.ignyte-login-card {
+  width: 100%;
+  background: linear-gradient(45deg, #0C0C0C 0%, #332A17 100%) padding-box, linear-gradient(135deg, #312C24 0%, #97886F 100%) border-box;
+  border: 0.17rem solid transparent;
+  border-radius: 2.4rem;
+  padding: 4.4rem 4.6rem 4.4rem;
+  box-shadow: 0 2.5rem 6rem rgba(0, 0, 0, 0.65);
+}
+
+.ignyte-login-title {
+  font-size: 3.5rem;
+  font-weight: 600;
+  color: var(--ignyte-text-muted);
+  margin-bottom: 0.8rem;
+  line-height: 1.2;
+}
+
+.ignyte-login-subtitle {
+  font-size: 1.5rem;
+  color: #C6C6C6;
+  margin-bottom: 2.8rem;
+  font-weight: 400;
+}
+
+.ignyte-login-form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.ignyte-form-group {
+  margin-bottom: 2rem;
+}
+
+.ignyte-form-label {
+  display: block;
+  font-size: 1.4rem;
+  font-weight: 500;
+  color: #D1D5DB;
+  margin-bottom: 0.8rem;
+}
+
+.ignyte-form-input {
+  width: 100%;
+  background: #0e0c0900;
+  border: 1px solid #97886F;
+  border-radius: 0.8rem;
+  padding: 1.3rem 1.6rem;
+  font-size: 1.45rem;
+  color: #C6C6C6;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.ignyte-form-input::placeholder {
+  color: #554D43;
+}
+
+.ignyte-form-input:focus {
+  border-color: var(--ignyte-gold);
+  box-shadow: 0 0 0 3px rgba(204, 158, 54, 0.15);
+}
+
+.ignyte-password-input-wrap {
+  position: relative;
+  width: 100%;
+}
+
+.ignyte-password-input-wrap .ignyte-form-input {
+  padding-right: 4.8rem;
+}
+
+.ignyte-password-toggle-btn {
+  position: absolute;
+  right: 1.2rem;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  color: #9CA3AF;
+  cursor: pointer;
+  padding: 0.4rem 0.6rem;
+  font-size: 1.8rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s ease;
+}
+
+.ignyte-password-toggle-btn:hover {
+  color: #FFFFFF;
+}
+
+.ignyte-login-options-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 1.8rem;
+  margin-bottom: 2.8rem;
+  font-size: 1.4rem;
+  width: 100%;
+}
+
+.ignyte-custom-checkbox-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.9rem;
+  cursor: pointer;
+  user-select: none;
+}
+
+.ignyte-custom-checkbox-wrap input[type="checkbox"] {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+  height: 0;
+  width: 0;
+}
+
+.ignyte-checkbox-box {
+  width: 1.8rem;
+  height: 1.8rem;
+  border-radius: 0.4rem;
+  background: var(--ignyte-gold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #090503;
+  font-size: 1.2rem;
+  font-weight: 700;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+
+.ignyte-custom-checkbox-wrap input[type="checkbox"]:not(:checked)~.ignyte-checkbox-box {
+  background: #0E0C09;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: transparent;
+}
+
+.ignyte-checkbox-label {
+  color: #C6C6C6;
+  font-size: 1.5rem;
+  font-weight: 400;
+}
+
+.ignyte-forgot-pass-link {
+  color: #C6C6C6;
+  font-size: 1.5rem;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.ignyte-forgot-pass-link:hover {
+  color: var(--ignyte-gold);
+}
+
+.ignyte-verify-help-text {
+  font-size: 1.45rem;
+  color: #C6C6C6;
+  line-height: 1.5;
+  margin-top: 1.8rem;
+  margin-bottom: 2.8rem;
+  font-weight: 400;
+}
+
+.ignyte-gold-link {
+  color: var(--ignyte-gold);
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.ignyte-gold-link:hover {
+  color: var(--ignyte-gold-light);
+  text-decoration: underline;
+}
+
+.ignyte-login-back-wrapper {
+  margin-top: 2.8rem;
+  width: 100%;
+  display: flex;
+}
+
+.ignyte-login-back-btn {
+  background: #FFFFFF;
+  color: #0E0A07;
+  font-size: 1.45rem;
+  font-weight: 600;
+  padding: 1rem 3.8rem;
+  border-radius: 999rem;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0.4rem 1.6rem rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+.ignyte-login-back-btn:hover {
+  background: #E8E8E8;
+  color: #000000;
+  transform: translateY(-2px);
+  box-shadow: 0 0.6rem 2rem rgba(0, 0, 0, 0.4);
+}
+
+@media (max-width: 768px) {
+  .ignyte-login-header {
+    padding-top: 2rem;
+    padding-bottom: 1rem;
+  }
+
+  .ignyte-login-navbar-pill {
+    padding: 1rem 2.2rem;
+    min-height: 7.5rem;
+  }
+
+  .ignyte-login-main-section {
+    padding: 1.5rem 1.5rem 4rem;
+  }
+
+  .ignyte-login-card {
+    padding: 3.5rem 2.6rem;
+    border-radius: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .ignyte-login-header {
+    padding-top: 1.5rem;
+    padding-bottom: 0.8rem;
+  }
+
+  .ignyte-login-navbar-pill {
+    padding: 0.8rem 1.6rem;
+    min-height: 6.2rem;
+    border-radius: 999rem;
+  }
+
+  .ignyte-brand-logo {
+    max-width: 7.8rem;
+    gap: 0.8rem;
+  }
+
+  .ignyte-return-link {
+    font-size: 1.35rem;
+    gap: 0.6rem;
+  }
+
+  .ignyte-login-main-section {
+    padding: 1rem 1.5rem 3.5rem;
+  }
+
+  .ignyte-login-card {
+    padding: 3rem 2rem 2.8rem;
+    border-radius: 2rem;
+  }
+
+  .ignyte-login-title {
+    font-size: 2.8rem;
+  }
+
+  .ignyte-login-subtitle {
+    font-size: 1.35rem;
+    margin-bottom: 2.2rem;
+  }
+
+  .ignyte-form-group {
+    margin-bottom: 1.6rem;
+  }
+
+  .ignyte-form-input {
+    padding: 1.15rem 1.4rem;
+    font-size: 1.4rem;
+  }
+
+  .ignyte-login-options-row {
+    margin-top: 1.4rem;
+    margin-bottom: 2.4rem;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.8rem;
+  }
+
+  .ignyte-checkbox-label {
+    font-size: 1.35rem;
+    white-space: nowrap;
+  }
+
+  .ignyte-forgot-pass-link {
+    font-size: 1.35rem;
+    white-space: nowrap;
+  }
+
+  .ignyte-login-back-wrapper {
+    margin-top: 2.2rem;
+  }
+
+  .ignyte-login-back-btn {
+    padding: 0.85rem 3.2rem;
+    font-size: 1.4rem;
   }
 }
